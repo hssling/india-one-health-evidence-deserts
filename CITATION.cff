@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, its outputs or its analysis plan, please cite it as below."
+title: "Where India's One Health antimicrobial resistance research is done, and where the burden lies"
+type: software
+version: "0.0.0"
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
+    affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+  - family-names: "Masali"
+    given-names: "Preethi Ashok"
+    orcid: "https://orcid.org/0009-0009-8996-0027"
+    affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+license: MIT
+repository-code: "https://github.com/hssling/india-one-health-evidence-deserts"
+keywords:
+  - "antimicrobial resistance"
+  - "One Health"
+  - "research priorities"
+  - "evidence map"
+  - "India"
