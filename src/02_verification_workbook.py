@@ -34,7 +34,7 @@ def safe(v):
 def guard():
     if os.path.exists(OUT):
         old = pd.read_excel(OUT, dtype=str, keep_default_na=False).fillna("")
-        if any((old.get(c, pd.Series(dtype=str, keep_default_na=False)).str.strip() != "").any() for c in AUTHOR_COLS):
+        if any((old.get(c, pd.Series(dtype=str)).str.strip() != "").any() for c in AUTHOR_COLS):
             raise SystemExit(f"{OUT} already holds author decisions; not overwritten")
 
 

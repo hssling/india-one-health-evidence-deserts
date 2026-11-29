@@ -148,6 +148,7 @@ def main():
                       pd.read_csv(os.path.join(REPO, "data_local", "update", "new_gate_passing.csv"), dtype=str, keep_default_na=False)[["dedup_key", "title", "abstract"]]]
                      ).fillna("").drop_duplicates("dedup_key").set_index("dedup_key")
     l2_changed = []
+    campus_fix = []
     unmapped = set()
     rows = []
     for _, r in R.iterrows():
@@ -155,6 +156,8 @@ def main():
         l1, first, any_inst, foreign = [], "", False, False
         if w:
             for a in w.get("authorships") or []:
+                ins_in = [i for i in a.get("institutions", []) if i.get("country_code") == "IN"]
+                raw_hit = M.units_in_affiliation(" ; ".join(a.get("raw_affiliation_strings") or []))
                 for i in a.get("institutions", []):
                     any_inst = True
                     if i.get("country_code") != "IN":
@@ -165,6 +168,11 @@ def main():
                     if not u:
                         unmapped.add(reg)
                         continue
+                    # D7: OpenAlex places multi-campus bodies at headquarters; when a single-institution authorship's
+                    # own affiliation text names exactly one other State/UT (or mapped city), use that place
+                    if len(ins_in) == 1 and len(raw_hit) == 1 and raw_hit[0] != u:
+                        u = raw_hit[0]
+                        campus_fix.append(r["dedup_key"])
                     l1.append(u)
                     first = first or u
         l1u = sorted(set(l1))
@@ -173,6 +181,8 @@ def main():
             pm = r["pmid"] or str(((w or {}).get("ids") or {}).get("pmid", "")).rsplit("/", 1)[-1]
             affs = fb.raw_affiliations(w) + pub.get(pm, [])
             hits = [M.units_in_affiliation(a) for a in affs]
+            if r["year"] and int(r["year"]) <= 2014:          # pre-bifurcation Andhra Pradesh (plan s3) on affiliation text
+                hits = [fb.split_old_andhra(a, h) if "Andhra Pradesh" in h else h for a, h in zip(affs, hits)]
             l1u = sorted({u for h in hits for u in h})
             first = next((h[0] for h in hits if h), "")
             if l1u:
@@ -203,7 +213,9 @@ def main():
         raise SystemExit(f"names without a unit - add them to data/state_units.csv: L1 {sorted(unmapped - {''})} L2 {bad}")
     out.to_csv(os.path.join(LOC, "record_locations.csv"), index=False)
     pd.DataFrame(l2_changed, columns=["dedup_key", "l2_parent_rule", "l2_after_D3"]).to_csv(os.path.join(LOC, "l2_changed_by_D3.csv"), index=False)
-    print(f"L2 changed by D3 masking: {len(l2_changed)} records; L1 by method: {out['l1_method'].value_counts().to_dict()}")
+    print(f"L2 changed by D3 masking: {len(l2_changed)} records; L1 by method: {out['l1_method'].value_counts().to_dict()}; "
+          f"D7 campus placements: {len(campus_fix)} authorships in {len(set(campus_fix))} records")
+    pd.Series(sorted(set(campus_fix)), name="dedup_key").to_csv(os.path.join(LOC, "d7_campus_records.csv"), index=False)
     print(f"records {len(out)} | OpenAlex matched {(out.openalex_matched == 'yes').sum()} | "
           f"L1 located {(out.l1_status == 'located').sum()} | L2 located {(out.l2_status == 'located').sum()} | {KEYS.status()}")
 

@@ -35,6 +35,11 @@ records. The plan's rule for pre-2014 records naming Andhra Pradesh (assignment 
 implemented with publication year up to 2014 (month is not available); no such record names Andhra Pradesh as a study
 site, so the rule has no effect.
 
+**N5 (30 November 2026). OpenAlex keys.** After N2 was written, the author supplied OpenAlex API keys (local file, never
+committed or printed). The update search's final OpenAlex retrieval used numbered pages with the first key; the
+location coding (src/03_locate.py) and the capacity covariate (src/burden/b3_capacity.py, which pages institutions with
+cursors) used the keys. Keys are sent only to api.openalex.org.
+
 ## Deviations
 
 **D1 (29 November 2026, before any location was coded or any burden layer obtained). Analysis units: 35, not 34.**
@@ -84,4 +89,27 @@ works with at least one author at an institution in the State, once per State. O
 IDs in one filter, so each State's institutions (sorted by output, largest together) are queried in chunks of up to 100;
 a work linking institutions in two chunks of the same State is counted twice. The per-institution sum of all-years works
 (an upper bound) is kept for comparison. Capacity enters the analysis on the log scale as a covariate only.
+
+**D7 (30 November 2026, found by the independent methods audit AFTER the first outputs were produced; logged before the
+corrected analysis was run). Campus placement.** OpenAlex places multi-campus bodies at their headquarters: Central
+Agricultural University (Imphal) for its Mizoram, Meghalaya and Tripura colleges; the Indian Council of Medical Research
+(Delhi) for institutes in Kolkata and Bhubaneswar; the Indian Veterinary Research Institute (Uttar Pradesh) for its
+Kolkata and Bengaluru stations. Where a single-institution authorship's own affiliation text names exactly one State,
+Union Territory or mapped city that differs from the institution's OpenAlex region, that place is used (225 authorships
+in 77 records). Effect: Manipur is no longer a hub and Mizoram becomes one; the desert list is unchanged; the share of
+records studying only States outside their affiliation States falls from 13.1% to 9.6%. Both versions are reported. The
+pre-2014 Andhra Pradesh rule is also applied to fallback affiliation text (one record moves to Telangana).
+
+**D8 (same timing). 'Doubly neglected' read as a subset of deserts.** The plan defines doubly neglected as RRI below
+0.5 for both L1 and L2, listed with the desert definition. Applied literally, without the desert's burden floor, it
+labels near-zero-burden units with no L2 record. The primary reading is an evidence desert whose L2 RRI is also below
+0.5; the literal version is reported alongside.
+
+**D9 (same timing). 'Records naming more than two States'.** The plan's sensitivity analysis excluding records naming
+more than two States was first implemented on affiliation States (L1). 'Naming' refers to the title and abstract, so the
+specified analysis now excludes records with more than two study-site States (L2); the L1 version is kept as an
+additional analysis. Other audit corrections with no effect on any classification: the desert threshold uses the number
+of units in each re-unitised sensitivity analysis (34 excluding Delhi, 28 with the Northeast pooled); per-era shares and
+bootstrap intervals are added; elasticity influence checks are added; a burden floor for hubs (composite share at least
+0.5%) is reported as a post hoc check, because six of the ten hubs are very small units.
 

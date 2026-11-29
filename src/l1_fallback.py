@@ -11,7 +11,7 @@ import urllib.parse
 
 import pandas as pd
 
-INDIA_RX = re.compile(r"\bIndia\b|\bIND\b")
+INDIA_RX = re.compile(r"\b[Ii][Nn][Dd][Ii][Aa]\b|\bIND\b")
 NDM_RX = re.compile(r"new\s+delhi[\s-]+metallo", re.I)
 
 

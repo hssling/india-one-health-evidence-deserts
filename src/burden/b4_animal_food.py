@@ -126,6 +126,7 @@ def main():
     L["unit"] = L["name"].map(um)
     assert L["unit"].notna().all(), L[L["unit"].isna()]["name"].tolist()
     L = L.groupby("unit", as_index=False)[list(LU)].sum()
+    assert len(L) == 35, len(L)
     L["livestock_units"] = sum(L[c] * k for c, k in LU.items())
     L.to_csv(os.path.join(REPO, "data", "burden", "livestock_2019.csv"), index=False)
     parts = [production(doc, "Table 2: State-wise Estimates of Milk Production During 2016-17 to 2022-23", "milk_000t"),
@@ -136,6 +137,7 @@ def main():
         d["unit"] = d["name"].map(um)
         assert d["unit"].notna().all(), d[d["unit"].isna()]["name"].tolist()
         d = d.groupby("unit", as_index=False).sum(numeric_only=True)
+        assert len(d) == 35, (list(d.columns), len(d))                          # no small UT may drop out silently
         P = d if P is None else P.merge(d, on="unit", how="outer")
     P = P.fillna(0.0)
     P.to_csv(os.path.join(REPO, "data", "burden", "production_2022_23.csv"), index=False)

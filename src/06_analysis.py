@@ -69,8 +69,9 @@ def gini(x):
 
 
 def conc_index(research, burden_share):
-    """Concentration index of research with units ranked by burden (ascending): 2*cov(r, fractional rank)/mean(r),
-    each unit weighted by its burden share; > 0 means research concentrates in high-burden units."""
+    """Burden-weighted concentration index of research per unit burden, units ranked by burden (ascending);
+    equals 1 - 2 x area under the curve of cumulative research against cumulative burden. > 0: research concentrates
+    in high-burden units; < 0: in low-burden units."""
     o = np.argsort(burden_share)
     w = burden_share[o] / burden_share.sum()
     r = research[o] / research.sum()
@@ -84,7 +85,9 @@ def classify(rs, bs, rs2=None, n_units=35):
     rri = np.divide(rs, bs)
     out = {"desert": (bs >= 1 / n_units) & (rri < 0.5), "hub": rri > 2}
     if rs2 is not None:
-        out["doubly_neglected"] = (rri < 0.5) & (np.divide(rs2, bs) < 0.5)
+        rri2 = np.divide(rs2, bs)
+        out["doubly_neglected"] = out["desert"] & (rri2 < 0.5)                 # D8: a desert whose L2 RRI is also < 0.5
+        out["doubly_neglected_literal"] = (rri < 0.5) & (rri2 < 0.5)           # literal plan wording, no burden floor
     return rri, out
 
 
@@ -93,7 +96,9 @@ def qpoisson(y, X):
     return m
 
 
-def measures(recs, units, Bd, col="l1_units", **kw):
+def measures(recs, units, Bd, col="l1_units", l2_max=None, **kw):
+    if l2_max is not None:                                                     # drop records naming > l2_max study-site units
+        recs = recs[recs["l2_units"].apply(lambda x: len(split(x)) <= l2_max)].reset_index(drop=True)
     M = weight_matrix(recs, col, units, **kw)
     rs = shares(M)
     bs = Bd["composite"].to_numpy()
@@ -101,7 +106,7 @@ def measures(recs, units, Bd, col="l1_units", **kw):
     return {"records_located": int((M.sum(1) > 0).sum()), "gini": gini(rs), "conc_index": conc_index(rs, bs),
             "top5_research_share": float(rs[top5].sum()), "top5_burden_share": float(bs[top5].sum()),
             "spearman_rho": float(spearmanr(M.sum(0), bs).correlation),
-            "deserts": [units[i] for i in np.where(classify(rs, bs)[1]["desert"])[0]]}
+            "deserts": [units[i] for i in np.where(classify(rs, bs, n_units=len(units))[1]["desert"])[0]]}
 
 
 def main():
@@ -123,9 +128,10 @@ def main():
 
     # bootstrap over records: probability of each classification; CIs for concentration measures
     rng = np.random.default_rng(SEED)
-    n = len(P)
-    cnt = {k: np.zeros(len(units)) for k in ("desert", "hub", "doubly_neglected")}
     boot = {"gini": [], "conc_index": [], "top5_research_share": []}
+    n = len(P)
+    cnt = {k: np.zeros(len(units)) for k in ("desert", "hub", "doubly_neglected", "doubly_neglected_literal")}
+    boot["gini_L2"], boot["conc_index_L2"] = [], []
     for _ in range(NBOOT):
         ix = rng.integers(0, n, n)
         b1, b2 = shares(M1[ix]), shares(M2[ix])
@@ -135,24 +141,32 @@ def main():
         boot["gini"].append(gini(b1))
         boot["conc_index"].append(conc_index(b1, bs))
         boot["top5_research_share"].append(b1[np.argsort(-b1)[:5]].sum())
+        boot["gini_L2"].append(gini(b2))
+        boot["conc_index_L2"].append(conc_index(b2, bs))
 
     T = pd.DataFrame({"unit": units, "research_share_L1": r1, "research_share_L2": r2, "records_L1": M1.sum(0),
                       "records_L2": M2.sum(0), **{f"burden_{k}": Bd[k].to_numpy() for k in ("H", "A", "F", "composite")},
                       "RRI_L1": rri1, "RRI_L2": r2 / bs, "RRI_H": r1 / Bd["H"].to_numpy(), "RRI_A": r1 / Bd["A"].to_numpy(),
                       "RRI_F": r1 / Bd["F"].to_numpy(), "RRI_human_vs_H": comp["human"], "RRI_animal_vs_A": comp["animal"],
                       "RRI_food_vs_F": comp["food"], "desert": cls["desert"], "hub": cls["hub"],
-                      "doubly_neglected": cls["doubly_neglected"],
+                      "doubly_neglected": cls["doubly_neglected"], "doubly_neglected_literal": cls["doubly_neglected_literal"],
+                      "burden_H_abx": Bd["H_abx"].to_numpy(), "burden_H_diar": Bd["H_diar"].to_numpy(),
+                      "capacity_share": Bd["capacity"].to_numpy(),
                       **{f"p_{k}": cnt[k] / NBOOT for k in cnt}})
     T.sort_values("burden_composite", ascending=False).to_csv(os.path.join(OUT, "state_table.csv"), index=False)
-    T[["unit", "burden_composite", "RRI_L1", "RRI_L2", "desert", "p_desert", "hub", "p_hub", "doubly_neglected",
-       "p_doubly_neglected"]].to_csv(os.path.join(OUT, "classification.csv"), index=False)
+    T["hub_burden_floor_posthoc"] = T["hub"] & (T["burden_composite"] >= 0.005)          # post hoc (audit): small units
+    T[["unit", "burden_composite", "RRI_L1", "RRI_L2", "desert", "p_desert", "hub", "p_hub", "hub_burden_floor_posthoc",
+       "doubly_neglected", "p_doubly_neglected", "doubly_neglected_literal", "p_doubly_neglected_literal"]].to_csv(
+        os.path.join(OUT, "classification.csv"), index=False)
 
     ci = lambda v: [float(np.percentile(v, 2.5)), float(np.percentile(v, 97.5))]          # noqa: E731
     top5 = np.argsort(-r1)[:5]
     conc = {"gini_L1": gini(r1), "gini_L1_ci": ci(boot["gini"]), "conc_index_L1": conc_index(r1, bs),
             "conc_index_L1_ci": ci(boot["conc_index"]), "top5_units": [units[i] for i in top5],
             "top5_research_share": float(r1[top5].sum()), "top5_research_share_ci": ci(boot["top5_research_share"]),
-            "top5_burden_share": float(bs[top5].sum()), "gini_L2": gini(r2), "conc_index_L2": conc_index(r2, bs)}
+            "top5_burden_share": float(bs[top5].sum()), "gini_L2": gini(r2), "gini_L2_ci": ci(boot["gini_L2"]),
+            "conc_index_L2": conc_index(r2, bs), "conc_index_L2_ci": ci(boot["conc_index_L2"]),
+            "top5_ci_note": "the top five are re-selected in each resample, so this interval is biased upward"}
     pd.DataFrame([conc]).to_csv(os.path.join(OUT, "concentration.csv"), index=False)
 
     # association
@@ -169,6 +183,24 @@ def main():
          "hi": m2.conf_int()[1][1], "p": m2.pvalues[1]},
         {"model": "quasi-Poisson + capacity", "term": "log capacity", "estimate": m2.params[2], "lo": m2.conf_int()[2][0],
          "hi": m2.conf_int()[2][1], "p": m2.pvalues[2]}])
+    infl = []
+    for lab_, keep in (("units with composite burden >= 0.5%", bs >= 0.005),
+                       ("excluding Delhi", np.array([u != "Delhi" for u in units])),
+                       ("excluding Lakshadweep and DNH&DD", np.array([u not in ("Lakshadweep",
+                        "Dadra and Nagar Haveli and Daman and Diu") for u in units]))):
+        a_ = qpoisson(y[keep], np.log(bs[keep]))
+        b_ = qpoisson(y[keep], np.column_stack([np.log(bs[keep]), np.log(capv[keep])]))
+        infl.append({"model": "quasi-Poisson [" + lab_ + "]", "term": "log burden", "estimate": a_.params[1],
+                     "lo": a_.conf_int()[1][0], "hi": a_.conf_int()[1][1], "p": a_.pvalues[1]})
+        infl.append({"model": "quasi-Poisson + capacity [" + lab_ + "]", "term": "log burden", "estimate": b_.params[1],
+                     "lo": b_.conf_int()[1][0], "hi": b_.conf_int()[1][1], "p": b_.pvalues[1]})
+    loo = [qpoisson(np.delete(y, i), np.log(np.delete(bs, i))).params[1] for i in range(len(units))]
+    infl.append({"model": "quasi-Poisson leave-one-unit-out (range)", "term": "log burden", "lo": min(loo), "hi": max(loo)})
+    loo2 = [qpoisson(np.delete(y, i), np.column_stack([np.log(np.delete(bs, i)), np.log(np.delete(capv, i))])).params[1]
+            for i in range(len(units))]
+    infl.append({"model": "quasi-Poisson + capacity leave-one-unit-out (range)", "term": "log burden", "lo": min(loo2),
+                 "hi": max(loo2)})
+    assoc = pd.concat([assoc, pd.DataFrame(infl)], ignore_index=True)
     assoc.to_csv(os.path.join(OUT, "association.csv"), index=False)
 
     # flows: records with both L1 and L2 located
@@ -191,10 +223,23 @@ def main():
     fl.to_csv(os.path.join(OUT, "flows_summary.csv"), index=False)
 
     # time
-    tm = []
+    tm, tshare = [], {"unit": units}
     for era, g in P.groupby("era"):
-        tm.append({"era": era, **{k: v for k, v in measures(g.reset_index(drop=True), units, Bd).items() if k != "deserts"}})
+        g = g.reset_index(drop=True)
+        Me = weight_matrix(g, "l1_units", units)
+        re_ = shares(Me)
+        tshare[f"share_{era}"] = re_
+        bg, bc = [], []
+        for _ in range(NBOOT):
+            ix = rng.integers(0, len(g), len(g))
+            be = shares(Me[ix])
+            bg.append(gini(be))
+            bc.append(conc_index(be, bs))
+        mm = measures(g, units, Bd)
+        tm.append({"era": era, **{k: v for k, v in mm.items() if k != "deserts"}, "deserts": ", ".join(mm["deserts"]),
+                   "gini_ci": ci(bg), "conc_index_ci": ci(bc)})
     pd.DataFrame(tm).to_csv(os.path.join(OUT, "time.csv"), index=False)
+    pd.DataFrame(tshare).to_csv(os.path.join(OUT, "time_state_shares.csv"), index=False)
 
     # sensitivity analyses (plan section 5)
     def alt(Bcol):
@@ -207,7 +252,8 @@ def main():
          ("H = NFHS-5 antibiotics for diarrhoea (D4)", measures(P, units, alt("H_abx"))),
          ("H = NFHS-5 diarrhoea", measures(P, units, alt("H_diar"))),
          ("animal burden only", measures(P, units, alt("A"))),
-         ("records with at most two affiliation States", measures(P, units, Bd, max_units=2)),
+         ("excluding records naming more than two States (study site, L2; as specified)", measures(P, units, Bd, l2_max=2)),
+         ("excluding records with more than two affiliation States (L1; additional)", measures(P, units, Bd, max_units=2)),
          ("parent set only (no update records)", measures(P[P["source"] == "parent"].reset_index(drop=True), units, Bd)),
          ("secondary set (all records)", measures(R, units, Bd))]
     keep = [i for i, u in enumerate(units) if u != "Delhi"]                               # excluding Delhi
@@ -233,10 +279,14 @@ def main():
                   "location_quotient": r1 / capv}).sort_values("location_quotient").to_csv(
         os.path.join(OUT, "location_quotient.csv"), index=False)
 
-    summ = {"records_primary": len(P), "records_all": len(R), "located_L1": int((M1.sum(1) > 0).sum()),
+    summ = {"L1_status_primary": P["l1_status"].value_counts().to_dict(),
+            "L2_status_primary": P["l2_status"].value_counts().to_dict(),
+            "records_primary": len(P), "records_all": len(R), "located_L1": int((M1.sum(1) > 0).sum()),
             "located_L2": int((M2.sum(1) > 0).sum()), "units": len(units),
             "deserts": T.loc[T["desert"], "unit"].tolist(), "hubs": T.loc[T["hub"], "unit"].tolist(),
-            "doubly_neglected": T.loc[T["doubly_neglected"], "unit"].tolist(), **conc,
+            "doubly_neglected": T.loc[T["doubly_neglected"], "unit"].tolist(),
+            "doubly_neglected_literal": T.loc[T["doubly_neglected_literal"], "unit"].tolist(),
+            "hubs_burden_floor_posthoc": T.loc[T["hub_burden_floor_posthoc"], "unit"].tolist(), **conc,
             "spearman_rho": float(rho.correlation), "spearman_p": float(rho.pvalue),
             "elasticity_burden": float(m1.params[1]), "elasticity_burden_ci": list(map(float, m1.conf_int()[1])),
             "elasticity_burden_adj_capacity": float(m2.params[1]),

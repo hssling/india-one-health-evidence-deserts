@@ -1,4 +1,15 @@
 {
+ "L1_status_primary": {
+  "located": 853,
+  "no_institution": 90,
+  "foreign_only": 39,
+  "not_in_openalex": 4
+ },
+ "L2_status_primary": {
+  "none": 564,
+  "located": 419,
+  "multi_state": 3
+ },
  "records_primary": 986,
  "records_all": 1008,
  "located_L1": 853,
@@ -18,12 +29,18 @@
   "Goa",
   "Himachal Pradesh",
   "Kerala",
-  "Manipur",
   "Meghalaya",
+  "Mizoram",
   "Puducherry",
   "Sikkim"
  ],
  "doubly_neglected": [
+  "Bihar",
+  "Madhya Pradesh",
+  "Rajasthan",
+  "Telangana"
+ ],
+ "doubly_neglected_literal": [
   "Arunachal Pradesh",
   "Bihar",
   "Dadra and Nagar Haveli and Daman and Diu",
@@ -32,51 +49,64 @@
   "Madhya Pradesh",
   "Nagaland",
   "Rajasthan",
-  "Telangana",
-  "Tripura"
+  "Telangana"
  ],
- "gini_L1": 0.5981589853604591,
+ "hubs_burden_floor_posthoc": [
+  "Delhi",
+  "Himachal Pradesh",
+  "Kerala"
+ ],
+ "gini_L1": 0.5884490646590798,
  "gini_L1_ci": [
-  0.5825992016424498,
-  0.6240278857723398
+  0.574011308666847,
+  0.6155615775920676
  ],
- "conc_index_L1": -0.28500671668775374,
+ "conc_index_L1": -0.2767363630350023,
  "conc_index_L1_ci": [
-  -0.321208229510571,
-  -0.24866883705342538
+  -0.31229712601883225,
+  -0.24040721403350943
  ],
  "top5_units": [
   "Delhi",
   "Tamil Nadu",
-  "Uttar Pradesh",
   "Karnataka",
+  "Uttar Pradesh",
   "West Bengal"
  ],
- "top5_research_share": 0.49613037086659595,
+ "top5_research_share": 0.49457749492919484,
  "top5_research_share_ci": [
-  0.46902775491753923,
-  0.5275482932176097
+  0.46560606483030376,
+  0.526359930798821
  ],
  "top5_burden_share": 0.33336580527969767,
  "gini_L2": 0.5173496988294124,
+ "gini_L2_ci": [
+  0.4978347365089413,
+  0.566069207819126
+ ],
  "conc_index_L2": -0.37726940569491313,
- "spearman_rho": 0.6783412986921843,
- "spearman_p": 7.532435553497263e-06,
- "elasticity_burden": 0.41548138091729836,
+ "conc_index_L2_ci": [
+  -0.4287479823125252,
+  -0.3225262479877008
+ ],
+ "top5_ci_note": "the top five are re-selected in each resample, so this interval is biased upward",
+ "spearman_rho": 0.7080006230077716,
+ "spearman_p": 1.961558207663918e-06,
+ "elasticity_burden": 0.4163706552190972,
  "elasticity_burden_ci": [
-  0.16490163670483154,
-  0.6660611251297652
+  0.17638364431106518,
+  0.6563576661271293
  ],
- "elasticity_burden_adj_capacity": -0.07749139553438139,
+ "elasticity_burden_adj_capacity": -0.06168384751645983,
  "elasticity_burden_adj_capacity_ci": [
-  -0.20923800750000132,
-  0.05425521643123854
+  -0.2052567848544438,
+  0.08188908982152412
  ],
- "elasticity_capacity": 0.9315608631860497,
+ "elasticity_capacity": 0.8891358583428215,
  "elasticity_capacity_ci": [
-  0.7356078399384466,
-  1.1275138864336527
+  0.67909629027899,
+  1.0991754264066531
  ],
  "flows_records_both": 374,
- "flows_share_outside": 0.13101604278074866
+ "flows_share_outside": 0.0962566844919786
 }

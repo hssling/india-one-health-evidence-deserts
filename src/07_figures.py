@@ -220,8 +220,7 @@ def fig_flows(F, T):
 
 def main():
     T = pd.read_csv(os.path.join(REPO, "outputs", "state_table.csv"))
-    cap = pd.read_csv(os.path.join(REPO, "outputs", "location_quotient.csv"))[["unit", "capacity_share"]]
-    T = T.merge(cap, on="unit")
+    assert "capacity_share" in T                                             # written by src/06_analysis.py
     conc = pd.read_csv(os.path.join(REPO, "outputs", "concentration.csv")).iloc[0]
     conc = {"conc_index_L1": conc["conc_index_L1"], "conc_index_L1_ci": ast.literal_eval(conc["conc_index_L1_ci"])}
     F = pd.read_csv(os.path.join(REPO, "outputs", "flow_matrix.csv"), index_col=0)
