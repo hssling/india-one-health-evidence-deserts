@@ -3,6 +3,7 @@ message: "If you use this analysis plan, code or outputs, please cite it as belo
 title: "Where India's One Health antimicrobial resistance research is done, and where the burden lies (analysis plan)"
 type: software
 version: "0.1.0"
+doi: "10.5281/zenodo.24657912"
 date-released: "2026-11-29"
 authors:
   - family-names: "Siddalingaiah"

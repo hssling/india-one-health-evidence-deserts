@@ -7,6 +7,8 @@ Analysis plan, search strategy and (later) code and outputs for a study by Sidda
 had been set against any burden measure. Released as v0.1.0 with a Zenodo DOI before any analysis. Departures from the
 plan will be logged in `docs/DEVIATIONS.md` before the affected analysis is run.
 
+**Archived:** analysis plan v0.1.0, doi:[10.5281/zenodo.24657913](https://doi.org/10.5281/zenodo.24657913) (concept DOI: [10.5281/zenodo.24657912](https://doi.org/10.5281/zenodo.24657912)).
+
 ## Design in brief
 
 The study reuses the author-verified record set of the parent scoping review (Siddalingaiah and Masali, under review,
@@ -37,4 +39,4 @@ Code: MIT (`LICENSE`). Data and outputs: CC BY 4.0 (`LICENSE-DATA`).
 
 ## Citation
 
-See `CITATION.cff`. The DOI is added at the first release.
+See `CITATION.cff`.
