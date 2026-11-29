@@ -63,3 +63,9 @@ primary H layer) multiplied by the weighted share of de facto household members 
 household file (2019-21). Only State shares enter the analysis, so this affects the secondary measures only through
 differences in age structure between States, which the NFHS-5 share measures directly.
 
+**D6 (30 November 2026, before capacity was set against research). Research capacity counted in chunks.** The plan counts
+works with at least one author at an institution in the State, once per State. OpenAlex accepts at most 100 institution
+IDs in one filter, so each State's institutions (sorted by output, largest together) are queried in chunks of up to 100;
+a work linking institutions in two chunks of the same State is counted twice. The per-institution sum of all-years works
+(an upper bound) is kept for comparison. Capacity enters the analysis on the log scale as a covariate only.
+
