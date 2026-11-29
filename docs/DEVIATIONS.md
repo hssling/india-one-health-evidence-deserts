@@ -49,3 +49,17 @@ case, with or without hyphen) is masked. No other change to the L2 rule: the aut
 as naming no State or UT, while the parent rule matches "Andaman"; the rule is kept as specified and the reported
 L2 accuracy uses the author's stricter judgement.
 
+**D4 (30 November 2026, before any burden layer was set against research). Secondary human measure: antibiotics for
+diarrhoea only.** The plan's secondary measure counts children under five with diarrhoea or symptoms of acute
+respiratory infection who were given antibiotics. In the NFHS-5 children's file the antibiotic items for fever or cough
+(H37I pill or syrup, H37J injection) are labelled "na": they were not asked. The measure is therefore children under
+five with diarrhoea in the past two weeks who were given an antibiotic pill, syrup or injection (H15 or H15B). The other
+secondary measure (diarrhoea in the past two weeks) is unchanged.
+
+**D5 (same timing). Under-five population for the NFHS-5 counts.** The plan multiplies each weighted NFHS-5 prevalence by
+the projected under-five population. The age tables of the projections report (Table 18) do not extract reliably as
+text, so the under-five population of each unit is taken as its projected 1 July 2021 population (Table 11, the
+primary H layer) multiplied by the weighted share of de facto household members aged under five in the NFHS-5
+household file (2019-21). Only State shares enter the analysis, so this affects the secondary measures only through
+differences in age structure between States, which the NFHS-5 share measures directly.
+
