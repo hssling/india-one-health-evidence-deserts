@@ -26,6 +26,15 @@ total). Same figures, same source agency; no change to the measure. Data note: B
 as 0.00 for every year and its 2022-23 meat production as 0.00; these are used as printed, so Delhi's food share rests
 on milk. Later BAHS editions (2024-2026) supplied by the author are image-only and are not used (the plan fixes 2023).
 
+**N4 (30 November 2026, found while reconciling counts before the results were interpreted).** The plan and the
+feasibility note give 869 Indian base-set records with an AMR link. That count was produced by software that read the
+arm code "NA" (nutrition-AMR) as a missing value, dropping the 20 records coded "NA" only. With the code read as text,
+889 of the 911 Indian base-set records have an AMR link (arm ZA or NA); the definition in the plan is unchanged. All
+text inputs are now read with missing-value conversion switched off, and the primary analysis set is 889 + 97 = 986
+records. The plan's rule for pre-2014 records naming Andhra Pradesh (assignment by named district or city) is
+implemented with publication year up to 2014 (month is not available); no such record names Andhra Pradesh as a study
+site, so the rule has no effect.
+
 ## Deviations
 
 **D1 (29 November 2026, before any location was coded or any burden layer obtained). Analysis units: 35, not 34.**

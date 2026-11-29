@@ -59,10 +59,10 @@ def oa(url):
 
 
 def records():
-    m = pd.read_excel(PARENT, sheet_name="S1f_evidence_map", header=1, dtype=str).fillna("")
+    m = pd.read_excel(PARENT, sheet_name="S1f_evidence_map", header=1, dtype=str, keep_default_na=False).fillna("")
     m = m[m["setting"] == "India"].assign(source="parent")
     if os.path.exists(UPDATE):
-        u = pd.read_csv(UPDATE, dtype=str).fillna("").assign(source="update")
+        u = pd.read_csv(UPDATE, dtype=str, keep_default_na=False).fillna("").assign(source="update")
         m = pd.concat([m, u[[c for c in m.columns if c in u.columns]]], ignore_index=True)
     return m
 
@@ -144,8 +144,8 @@ def main():
     _sp = _iu.spec_from_file_location("chart", os.path.join(REPO, "search", "jhsr_code", "chart.py"))
     chart = _iu.module_from_spec(_sp)
     _sp.loader.exec_module(chart)
-    abst = pd.concat([pd.read_csv(JHSR_INCLUDED, dtype=str, encoding="utf-8-sig")[["dedup_key", "title", "abstract"]],
-                      pd.read_csv(os.path.join(REPO, "data_local", "update", "new_gate_passing.csv"), dtype=str)[["dedup_key", "title", "abstract"]]]
+    abst = pd.concat([pd.read_csv(JHSR_INCLUDED, dtype=str, encoding="utf-8-sig", keep_default_na=False)[["dedup_key", "title", "abstract"]],
+                      pd.read_csv(os.path.join(REPO, "data_local", "update", "new_gate_passing.csv"), dtype=str, keep_default_na=False)[["dedup_key", "title", "abstract"]]]
                      ).fillna("").drop_duplicates("dedup_key").set_index("dedup_key")
     l2_changed = []
     unmapped = set()
@@ -183,6 +183,8 @@ def main():
         if r["dedup_key"] in abst.index:
             t = abst.loc[r["dedup_key"]]
             l2u = fb.l2_units(t["title"] + ". " + t["abstract"], chart, units)
+            if "Andhra Pradesh" in l2u and r["year"] and int(r["year"]) <= 2014:   # plan s3: pre-bifurcation Andhra Pradesh
+                l2u = fb.split_old_andhra(t["title"] + ". " + t["abstract"], l2u)
             if l2u != old_l2:
                 l2_changed.append((r["dedup_key"], "; ".join(old_l2), "; ".join(l2u)))
         else:

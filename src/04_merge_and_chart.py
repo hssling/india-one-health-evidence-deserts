@@ -35,7 +35,7 @@ def kappa(a, b):
 
 
 def main():
-    w = pd.read_excel(os.path.join(REPO, "data_local", "UPDATE_SCREENING_for_author.xlsx"), sheet_name="verify", dtype=str).fillna("")
+    w = pd.read_excel(os.path.join(REPO, "data_local", "UPDATE_SCREENING_for_author.xlsx"), sheet_name="verify", dtype=str, keep_default_na=False).fillna("")
     w["author_decision"] = w["author_decision"].str.strip().str.lower()
     w["author_code"] = w["author_code"].str.strip().str.upper()
     assert set(w["author_decision"]) <= {"include", "exclude"} and (w["author_decision"] != "").all(), "workbook incomplete"
@@ -48,7 +48,7 @@ def main():
     # exact one-sided 95% upper bound (Clopper-Pearson)
     from scipy.stats import beta
     ub = 1.0 if missed == n else float(beta.ppf(0.95, missed + 1, n - missed))
-    fs = pd.read_csv(os.path.join(REPO, "search", "update_first_screen.csv"), dtype=str).fillna("")
+    fs = pd.read_csv(os.path.join(REPO, "search", "update_first_screen.csv"), dtype=str, keep_default_na=False).fillna("")
     summ = {
         "gate_passing": len(fs), "first_screen_include": int((fs["decision"].str.lower() == "include").sum()),
         "first_screen_exclude": int((fs["decision"].str.lower() == "exclude").sum()),
@@ -62,7 +62,7 @@ def main():
         "flagged_borderline_overturned": int(((w["why_in_workbook"].str.startswith("borderline")) & (w["author_decision"] == "include")).sum()),
     }
     inc_keys = set(w.loc[w["author_decision"] == "include", "dedup_key"])
-    recs = pd.read_csv(os.path.join(UPD, "new_gate_passing.csv"), dtype=str).fillna("")
+    recs = pd.read_csv(os.path.join(UPD, "new_gate_passing.csv"), dtype=str, keep_default_na=False).fillna("")
     inc = recs[recs["dedup_key"].isin(inc_keys)]
     assert len(inc) == len(inc_keys)
     charted = pd.DataFrame([chart.chart_record(r, False) for r in inc.to_dict("records")])

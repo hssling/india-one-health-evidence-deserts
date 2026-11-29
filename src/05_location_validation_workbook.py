@@ -26,15 +26,15 @@ def safe(v):
 
 def main():
     if os.path.exists(OUT):
-        old = pd.read_excel(OUT, sheet_name="validate", dtype=str).fillna("")
+        old = pd.read_excel(OUT, sheet_name="validate", dtype=str, keep_default_na=False).fillna("")
         if any((old[c].str.strip() != "").any() for c in AUTHOR if c in old):
             raise SystemExit(f"{OUT} already holds author entries; not overwritten")
-    L = pd.read_csv(os.path.join(LOC, "record_locations.csv"), dtype=str).fillna("")
+    L = pd.read_csv(os.path.join(LOC, "record_locations.csv"), dtype=str, keep_default_na=False).fillna("")
     works = json.load(open(os.path.join(LOC, "works.json")))
     inst = json.load(open(os.path.join(LOC, "institutions.json")))
     titles = pd.concat([pd.read_excel(os.path.join(REPO, "data_raw", "JHSR_Data_File_S1.xlsx"), sheet_name="S1f_evidence_map",
-                                      header=1, dtype=str)[["dedup_key", "title"]],
-                        pd.read_csv(os.path.join(REPO, "data_local", "update", "charted_update.csv"), dtype=str)[["dedup_key", "title"]]])
+                                      header=1, dtype=str, keep_default_na=False)[["dedup_key", "title"]],
+                        pd.read_csv(os.path.join(REPO, "data_local", "update", "charted_update.csv"), dtype=str, keep_default_na=False)[["dedup_key", "title"]]])
     L = L.merge(titles.drop_duplicates("dedup_key"), on="dedup_key", how="left")
     idx = sorted(random.Random(SEED).sample(range(len(L)), N))
     rows = []

@@ -178,7 +178,7 @@ def main():
         r["blocks"], r["n_domains"], r["india"] = "+".join(sorted(b)), len(b & {"NUT", "ZOO", "AMR"}), "Y" if "IND" in b else "N"
 
     # NEW = not in the parent pool
-    P = pd.read_excel(PARENT, sheet_name="S1a_unique_records", header=1, dtype=str).fillna("")
+    P = pd.read_excel(PARENT, sheet_name="S1a_unique_records", header=1, dtype=str, keep_default_na=False).fillna("")
     pdoi = set(P["doi"].str.lower().str.strip()) - {""}
     ppmid = set(P["pmid"].str.strip()) - {""}
     pty = {(ntitle(t), y) for t, y in zip(P["title"], P["year"])}
@@ -186,7 +186,7 @@ def main():
                                     or (ntitle(r["title"]), r["year"]) in pty)]
 
     # parent gates (screen.py logic, unchanged) and stage-2 deterministic rules
-    M = pd.read_excel(PARENT, sheet_name="S1f_evidence_map", header=1, dtype=str).fillna("")
+    M = pd.read_excel(PARENT, sheet_name="S1f_evidence_map", header=1, dtype=str, keep_default_na=False).fillna("")
     map_titles = [ntitle(t) for t in M["title"]]
     kept_titles = []
     for r in new:

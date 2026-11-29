@@ -33,15 +33,15 @@ def safe(v):
 
 def guard():
     if os.path.exists(OUT):
-        old = pd.read_excel(OUT, dtype=str).fillna("")
-        if any((old.get(c, pd.Series(dtype=str)).str.strip() != "").any() for c in AUTHOR_COLS):
+        old = pd.read_excel(OUT, dtype=str, keep_default_na=False).fillna("")
+        if any((old.get(c, pd.Series(dtype=str, keep_default_na=False)).str.strip() != "").any() for c in AUTHOR_COLS):
             raise SystemExit(f"{OUT} already holds author decisions; not overwritten")
 
 
 def main():
     guard()
-    recs = pd.read_csv(os.path.join(UPD, "new_gate_passing.csv"), dtype=str).fillna("")
-    fs = pd.concat([pd.read_csv(f, dtype=str) for f in sorted(glob.glob(os.path.join(UPD, "screen", "first_screen_batch_*.csv")))]).fillna("")
+    recs = pd.read_csv(os.path.join(UPD, "new_gate_passing.csv"), dtype=str, keep_default_na=False).fillna("")
+    fs = pd.concat([pd.read_csv(f, dtype=str, keep_default_na=False) for f in sorted(glob.glob(os.path.join(UPD, "screen", "first_screen_batch_*.csv")))]).fillna("")
     fs["decision"] = fs["decision"].str.strip().str.lower()
     assert set(fs["decision"]) <= {"include", "exclude"}, set(fs["decision"])
     assert fs["dedup_key"].is_unique and set(fs["dedup_key"]) == set(recs["dedup_key"]), "first screen does not cover every record once"
@@ -51,7 +51,7 @@ def main():
     exc = m[m["decision"] == "exclude"]
     k = round(0.2 * len(exc))
     sample = exc.loc[sorted(random.Random(SEED).sample(list(exc.index), k))]
-    fl = pd.read_csv(os.path.join(UPD, "screen", "flags.csv"), dtype=str) if os.path.exists(os.path.join(UPD, "screen", "flags.csv"))         else pd.DataFrame(columns=["dedup_key", "ai_flag"])
+    fl = pd.read_csv(os.path.join(UPD, "screen", "flags.csv"), dtype=str, keep_default_na=False) if os.path.exists(os.path.join(UPD, "screen", "flags.csv"))         else pd.DataFrame(columns=["dedup_key", "ai_flag"])
     flagged_exc = exc[exc["dedup_key"].isin(fl["dedup_key"]) & ~exc.index.isin(sample.index)]
     wb = pd.concat([inc.assign(why_in_workbook="proposed include"),
                     sample.assign(why_in_workbook="random 20% of proposed excludes"),

@@ -87,3 +87,24 @@ def l2_units(text, chart, units):
     t = NDM_RX.sub(" ", text or "")
     names = {chart.STATE_ALIAS.get(s, s) for s in chart.STATES if re.search(r"\b" + re.escape(s) + r"\b", t, re.I)}
     return sorted({units.get(n, "?" + n) for n in names})
+
+
+TELANGANA_PLACES = ["Hyderabad", "Secunderabad", "Warangal", "Karimnagar", "Rajendranagar", "Nalgonda", "Khammam",
+                    "Nizamabad", "Mahbubnagar", "Mahabubnagar", "Medak", "Adilabad", "Ranga Reddy", "Rangareddy"]
+ANDHRA_PLACES = ["Visakhapatnam", "Vijayawada", "Guntur", "Tirupati", "Nellore", "Kurnool", "Kakinada", "Anantapur",
+                 "Rajahmundry", "Gannavaram", "Ongole", "Eluru", "Srikakulam", "Kadapa", "Chittoor", "Krishna district",
+                 "Godavari"]
+
+
+def split_old_andhra(text, l2u):
+    """Records from before the June 2014 bifurcation that name Andhra Pradesh: assigned by the named district or
+    city where one is given (Telangana places -> Telangana; both -> both), otherwise kept as Andhra Pradesh. Year is
+    the only date available, so the rule applies to records published up to 2014."""
+    tg = any(re.search(r"" + re.escape(p) + r"", text) for p in TELANGANA_PLACES)
+    ap = any(re.search(r"" + re.escape(p) + r"", text) for p in ANDHRA_PLACES)
+    if tg and not ap:
+        return sorted((set(l2u) - {"Andhra Pradesh"}) | {"Telangana"})
+    if tg and ap:
+        return sorted(set(l2u) | {"Telangana"})
+    return l2u
+
