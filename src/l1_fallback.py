@@ -100,8 +100,8 @@ def split_old_andhra(text, l2u):
     """Records from before the June 2014 bifurcation that name Andhra Pradesh: assigned by the named district or
     city where one is given (Telangana places -> Telangana; both -> both), otherwise kept as Andhra Pradesh. Year is
     the only date available, so the rule applies to records published up to 2014."""
-    tg = any(re.search(r"" + re.escape(p) + r"", text) for p in TELANGANA_PLACES)
-    ap = any(re.search(r"" + re.escape(p) + r"", text) for p in ANDHRA_PLACES)
+    tg = any(re.search(r"\b" + re.escape(p) + r"\b", text) for p in TELANGANA_PLACES)
+    ap = any(re.search(r"\b" + re.escape(p) + r"\b", text) for p in ANDHRA_PLACES)
     if tg and not ap:
         return sorted((set(l2u) - {"Andhra Pradesh"}) | {"Telangana"})
     if tg and ap:
