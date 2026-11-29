@@ -28,3 +28,24 @@ since 26 January 2020 and is already one of the 36, so only one combination is n
 (Jammu and Kashmir with Ladakh as one unit). Sources that report Dadra and Nagar Haveli and Daman and Diu separately are
 summed. The name-to-unit table is `data/state_units.csv`. The equal-share threshold of the evidence-desert definition
 becomes 1/35.
+
+**D2 (30 November 2026, after the location validation and before any research share was computed or set against any
+burden measure). L1 fallback for records without an Indian institution in OpenAlex.** In the author's validation of 60
+records, L1 was correct for 51 (85%). Of the 9 errors, 8 were records left unlocated because OpenAlex held no matched
+institution or no record, although the article named Indian affiliations. Such records come disproportionately from
+smaller Indian journals, so leaving them out could bias research shares towards the established hubs. For records
+without an Indian institution in OpenAlex, L1 is now completed in this order: (a) records not in OpenAlex are looked up
+by title (normalised title similarity at least 0.90, publication year within one year); (b) the raw affiliation strings
+in OpenAlex authorships and, for records with a PMID, the PubMed affiliation fields are read; an affiliation counts as
+Indian only if it contains "India", "IND" or an Indian State or Union Territory name; within it, State and UT names
+(`data/state_units.csv`) are matched first and, failing those, a fixed table of 235 cities and towns
+(`data/city_units.csv`; names shared by several States left out). Fractional weights are unchanged. Records whose
+affiliations are all non-Indian stay foreign-only. Accuracy is reported for the rule as planned (51/60) and, as a
+diagnostic, for the completed rule on the same 60 records, labelled as optimistic because the sample informed the change.
+
+**D3 (30 November 2026, same timing). L2: "New Delhi" in an enzyme name.** The validation found Delhi coded as a study
+site because an abstract named the New Delhi metallo-beta-lactamase. Before name matching, "New Delhi metallo" (any
+case, with or without hyphen) is masked. No other change to the L2 rule: the author judged one "South Andaman" abstract
+as naming no State or UT, while the parent rule matches "Andaman"; the rule is kept as specified and the reported
+L2 accuracy uses the author's stricter judgement.
+

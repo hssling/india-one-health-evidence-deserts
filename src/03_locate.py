@@ -31,6 +31,8 @@ PARENT = os.path.join(REPO, "data_raw", "JHSR_Data_File_S1.xlsx")
 UPDATE = os.path.join(REPO, "data_local", "update", "charted_update.csv")
 sys.path.insert(0, HERE)
 from oa_keys import KeyRing, open_url  # noqa: E402
+import l1_fallback as fb  # noqa: E402  deviations D2 and D3
+JHSR_INCLUDED = r"D:/AI Book and Content Writer/One_Health_Nutrition_AMR_Manuscript/jhsr/search/included_records.csv"  # parent abstracts (local)
 
 KEYS = KeyRing()
 UA = {"User-Agent": "india-one-health-evidence-deserts/0.1 (locations)"}
@@ -104,13 +106,52 @@ def main():
     R = records()
     units = pd.read_csv(os.path.join(REPO, "data", "state_units.csv")).set_index("name")["unit"].to_dict()
     works = fetch_works(R)
+
+    def work_of(r):
+        w = works.get("doi:" + r["doi"].lower()) if r["doi"] else works.get("pmid:" + r["pmid"]) if r["pmid"] else None
+        return w or works.get("title:" + r["dedup_key"]) or None
+
+    # D2(a): records not in OpenAlex by DOI/PMID are looked up by title (cached, including misses)
+    for _, r in R.iterrows():
+        if not work_of(r) and ("title:" + r["dedup_key"]) not in works:
+            works["title:" + r["dedup_key"]] = fb.title_lookup(r.get("title", ""), r["year"], oa) or {}
+            time.sleep(0.2)
+    json.dump(works, open(os.path.join(LOC, "works.json"), "w"))
     ind_ids = {i["id"] for w in works.values() for a in (w.get("authorships") or []) for i in a.get("institutions", [])
                if i.get("country_code") == "IN"}
     inst = fetch_institutions(ind_ids)
+    M = fb.Matcher(os.path.join(REPO, "data", "state_units.csv"), os.path.join(REPO, "data", "city_units.csv"))
+
+    # D2(b): PubMed affiliations for records without an Indian institution in OpenAlex (cached)
+    def has_in(w):
+        return any(i.get("country_code") == "IN" for a in (w or {}).get("authorships") or [] for i in a.get("institutions", []))
+    pa_path = os.path.join(LOC, "pubmed_affiliations.json")
+    pub = json.load(open(pa_path)) if os.path.exists(pa_path) else {}
+    need = sorted({r["pmid"] or str(((work_of(r) or {}).get("ids") or {}).get("pmid", "")).rsplit("/", 1)[-1]
+                   for _, r in R.iterrows() if not has_in(work_of(r))} - set(pub) - {""})
+
+    def ncbi_post(url, fields):
+        req = urllib.request.Request(url, data=urllib.parse.urlencode(fields).encode(), headers=UA)   # no key to NCBI
+        return urllib.request.urlopen(req, timeout=120).read().decode("utf-8", "replace")
+    if need:
+        got = fb.pubmed_affiliations(need, ncbi_post)
+        pub.update({p_: got.get(p_, []) for p_ in need})
+        json.dump(pub, open(pa_path, "w"))
+
+    # D3: L2 recomputed from title and abstract with the parent rule after masking 'New Delhi metallo'
+    sys.path.insert(0, os.path.join(REPO, "search", "jhsr_code"))
+    import importlib.util as _iu
+    _sp = _iu.spec_from_file_location("chart", os.path.join(REPO, "search", "jhsr_code", "chart.py"))
+    chart = _iu.module_from_spec(_sp)
+    _sp.loader.exec_module(chart)
+    abst = pd.concat([pd.read_csv(JHSR_INCLUDED, dtype=str, encoding="utf-8-sig")[["dedup_key", "title", "abstract"]],
+                      pd.read_csv(os.path.join(REPO, "data_local", "update", "new_gate_passing.csv"), dtype=str)[["dedup_key", "title", "abstract"]]]
+                     ).fillna("").drop_duplicates("dedup_key").set_index("dedup_key")
+    l2_changed = []
     unmapped = set()
     rows = []
     for _, r in R.iterrows():
-        w = works.get("doi:" + r["doi"].lower()) if r["doi"] else works.get("pmid:" + r["pmid"]) if r["pmid"] else None
+        w = work_of(r)
         l1, first, any_inst, foreign = [], "", False, False
         if w:
             for a in w.get("authorships") or []:
@@ -127,12 +168,30 @@ def main():
                     l1.append(u)
                     first = first or u
         l1u = sorted(set(l1))
-        l2u = sorted({units.get(s.strip(), "?" + s.strip()) for s in r["states"].split(";") if s.strip()})
+        method = "institution" if l1u else ""
+        if not l1u:                                       # D2(b): affiliation text, OpenAlex raw strings then PubMed
+            pm = r["pmid"] or str(((w or {}).get("ids") or {}).get("pmid", "")).rsplit("/", 1)[-1]
+            affs = fb.raw_affiliations(w) + pub.get(pm, [])
+            hits = [M.units_in_affiliation(a) for a in affs]
+            l1u = sorted({u for h in hits for u in h})
+            first = next((h[0] for h in hits if h), "")
+            if l1u:
+                method = "affiliation_text"
+            elif affs and not any(M.is_indian(a) for a in affs):
+                foreign = True
+        old_l2 = sorted({units.get(s.strip(), "?" + s.strip()) for s in r["states"].split(";") if s.strip()})
+        if r["dedup_key"] in abst.index:
+            t = abst.loc[r["dedup_key"]]
+            l2u = fb.l2_units(t["title"] + ". " + t["abstract"], chart, units)
+            if l2u != old_l2:
+                l2_changed.append((r["dedup_key"], "; ".join(old_l2), "; ".join(l2u)))
+        else:
+            l2u = old_l2
         rows.append({"dedup_key": r["dedup_key"], "source": r["source"], "doi": r["doi"], "pmid": r["pmid"],
                      "year": r["year"], "era": r["era"], "arms": r["arms"], "compartments": r["compartments"],
                      "amr_linked": "yes" if ("ZA" in r["arms"] or "NA" in r["arms"]) else "no",
                      "openalex_matched": "yes" if w else "no",
-                     "l1_units": "; ".join(l1u), "l1_n": len(l1u), "l1_first_unit": first,
+                     "l1_units": "; ".join(l1u), "l1_n": len(l1u), "l1_first_unit": first, "l1_method": method,
                      "l1_status": "located" if l1u else ("foreign_only" if foreign else ("no_institution" if w else "not_in_openalex")),
                      "l2_units": "; ".join(l2u), "l2_n": len(l2u),
                      "l2_status": "none" if not l2u else ("multi_state" if len(l2u) > 5 else "located")})
@@ -141,6 +200,8 @@ def main():
     if unmapped - {""} or bad:
         raise SystemExit(f"names without a unit - add them to data/state_units.csv: L1 {sorted(unmapped - {''})} L2 {bad}")
     out.to_csv(os.path.join(LOC, "record_locations.csv"), index=False)
+    pd.DataFrame(l2_changed, columns=["dedup_key", "l2_parent_rule", "l2_after_D3"]).to_csv(os.path.join(LOC, "l2_changed_by_D3.csv"), index=False)
+    print(f"L2 changed by D3 masking: {len(l2_changed)} records; L1 by method: {out['l1_method'].value_counts().to_dict()}")
     print(f"records {len(out)} | OpenAlex matched {(out.openalex_matched == 'yes').sum()} | "
           f"L1 located {(out.l1_status == 'located').sum()} | L2 located {(out.l2_status == 'located').sum()} | {KEYS.status()}")
 
