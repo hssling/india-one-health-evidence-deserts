@@ -54,6 +54,82 @@ rs.MAIL = ""                                                      # never send a
 rs.UA = {"User-Agent": "india-one-health-evidence-deserts/0.1 (update search)"}
 rs.RAW = os.path.join(UPD, "raw")
 rs.REFRESH = False
+_get = rs.get
+
+
+def get_complete(url, tries=3):
+    """The parent fetch retries network errors but not truncated bodies; large OpenAlex pages sometimes arrive cut
+    off, so retry until the body parses as JSON (the parent functions then parse it again, unchanged)."""
+    import time
+    import urllib.error
+    for k in range(6):
+        try:
+            body = _get(url, tries)
+        except urllib.error.HTTPError as e:                # keyless OpenAlex throttles long bursts (401/429/503)
+            body_ = e.read()[:600]
+            print(f"      HTTP {e.code} body: {body_!r} | url: {url[:60]}...{url[-80:]}")
+            if e.code == 401:
+                raise SystemExit("OpenAlex refused the request (401); see the body above")
+            if e.code not in (429, 503) or k == 5:
+                raise
+            print(f"      HTTP {e.code}, backing off {30 * (k + 1)} s")
+            time.sleep(30 * (k + 1))
+            continue
+        try:
+            json.loads(body)
+            return body
+        except json.JSONDecodeError:
+            print(f"      truncated response, retry {k + 1}")
+            time.sleep(3 + 3 * k)
+    raise SystemExit("OpenAlex returned truncated JSON six times: " + url[:120])
+
+
+rs.get = get_complete
+
+
+def openalex_paged(qid, phrase):
+    """The parent openalex() pages with cursor=, which OpenAlex now allows only with an API key (since late 2026).
+    Without a key, page=1, 2, ... reaches the first 10,000 results, more than any parent query returns. Same query,
+    same filter, same record fields (built exactly as in the parent function); only the paging mechanism differs
+    (docs/DEVIATIONS.md, N2)."""
+    import urllib.parse
+
+    def fetch():
+        recs, total, page = [], None, 1
+        while True:
+            url = ("https://api.openalex.org/works?per-page=200&page=" + str(page)
+                   + "&select=ids,doi,title,abstract_inverted_index,publication_year,primary_location,authorships,type"
+                   + "&filter=" + urllib.parse.quote(
+                       f"from_publication_date:{sb.YEAR_FROM}-01-01,to_publication_date:{sb.YEAR_TO}-12-31,"
+                       f"title_and_abstract.search:{phrase}"))
+            pc = os.path.join(rs.RAW, f"openalex_{qid}_page{page:03d}.json")   # page cache: OpenAlex budget is daily
+            if os.path.exists(pc):
+                j = json.load(open(pc, encoding="utf-8"))
+            else:
+                j = json.loads(rs.get(url))
+                json.dump(j, open(pc, "w", encoding="utf-8"))
+            total = j["meta"]["count"] if total is None else total
+            if total > 10000:
+                raise SystemExit(f"{qid}: {total} results exceed the 10,000 reachable without a key")
+            for w in j.get("results", []):
+                recs.append({
+                    "pmid": (w.get("ids", {}).get("pmid", "") or "").rsplit("/", 1)[-1],
+                    "doi": (w.get("doi") or "").replace("https://doi.org/", "").lower(),
+                    "title": w.get("title") or "",
+                    "abstract": rs.invert(w.get("abstract_inverted_index")),
+                    "year": str(w.get("publication_year") or ""),
+                    "journal": ((w.get("primary_location") or {}).get("source") or {}).get("display_name", "") or "",
+                    "authors": "; ".join((a.get("author") or {}).get("display_name", "") for a in (w.get("authorships") or [])[:8]),
+                    "ptype": w.get("type", "") or "",
+                })
+            if not j.get("results") or len(recs) >= total:
+                break
+            page += 1
+            import time
+            time.sleep(rs.PAUSE)
+        return {"count": total, "retrieved": len(recs), "records": recs}
+    return rs.cached("openalex_" + qid, fetch)
+rs.PAUSE = 1.0                                                     # gentler pacing than the parent's 0.34 s
 
 
 def ntitle(t):
@@ -64,7 +140,7 @@ def main():
     os.makedirs(rs.RAW, exist_ok=True)
     plans = [("pubmed", {k: v for k, v in sb.PUBMED_QUERIES.items() if not k.startswith("P5")}, rs.pubmed),
              ("europepmc", sb.EPMC_QUERIES, rs.epmc),
-             ("openalex", sb.OPENALEX_QUERIES, rs.openalex)]
+             ("openalex", sb.OPENALEX_QUERIES, openalex_paged)]
     yields, pool = [], []
     for src, queries, fn in plans:
         for qid, term in queries.items():

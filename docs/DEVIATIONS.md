@@ -12,6 +12,13 @@ of its public scripts were copied verbatim into `search/jhsr_code/` from https:/
 removed file. The only change at run time is that the contact address sent to the APIs is blanked
 (`src/01_update_search.py`); the public scripts carry a placeholder address and no personal address is sent.
 
+**N2 (29 November 2026, during the update search, before any new record was screened).** OpenAlex now requires an API key
+for cursor paging (HTTP 401 "API key required for cursor paging"), which the parent review's `openalex()` function
+uses. Without a key, numbered pages reach the first 10,000 results, more than any of the four queries returns. The
+update therefore retrieves OpenAlex with numbered pages (`openalex_paged()` in `src/01_update_search.py`): same
+query, same date filter and the same record fields as the parent function. No key was registered, because that
+requires sending a personal e-mail address to OpenAlex.
+
 ## Deviations
 
 **D1 (29 November 2026, before any location was coded or any burden layer obtained). Analysis units: 35, not 34.**
