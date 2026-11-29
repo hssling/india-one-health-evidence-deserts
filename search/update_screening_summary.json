@@ -1,0 +1,24 @@
+{
+ "gate_passing": 211,
+ "first_screen_include": 104,
+ "first_screen_exclude": 107,
+ "workbook_rows": 136,
+ "author_include": 97,
+ "author_exclude_by_code": {
+  "E2": 22,
+  "E1": 10,
+  "E3": 4,
+  "E4": 3
+ },
+ "agreement_rows": 125,
+ "percent_agreement": 93.6,
+ "cohen_kappa": 0.8,
+ "proposed_includes_overturned": 8,
+ "random_exclude_sample": 21,
+ "random_excludes_overturned": 0,
+ "missed_eligible_upper95_one_sided": 0.133,
+ "flagged_borderline_excludes": 11,
+ "flagged_borderline_overturned": 1,
+ "included_update_records": 97,
+ "included_amr_linked": 97
+}
