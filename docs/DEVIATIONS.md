@@ -19,6 +19,13 @@ update therefore retrieves OpenAlex with numbered pages (`openalex_paged()` in `
 query, same date filter and the same record fields as the parent function. No key was registered, because that
 requires sending a personal e-mail address to OpenAlex.
 
+**N3 (30 November 2026, before burden was set against research).** The 20th Livestock Census All India Report PDF is
+image-only. Its State counts of cattle, buffaloes, sheep, goats, pigs and poultry are taken from the same department's
+reprint in Basic Animal Husbandry Statistics 2023, Table 47 (text layer; every column matches the printed All India
+total). Same figures, same source agency; no change to the measure. Data note: BAHS 2023 prints Delhi's egg production
+as 0.00 for every year and its 2022-23 meat production as 0.00; these are used as printed, so Delhi's food share rests
+on milk. Later BAHS editions (2024-2026) supplied by the author are image-only and are not used (the plan fixes 2023).
+
 ## Deviations
 
 **D1 (29 November 2026, before any location was coded or any burden layer obtained). Analysis units: 35, not 34.**
