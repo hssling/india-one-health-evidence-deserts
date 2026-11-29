@@ -1,0 +1,12 @@
+analysis,records_located,gini,conc_index,top5_research_share,top5_burden_share,spearman_rho,deserts
+primary,853,0.5981589853604591,-0.28500671668775374,0.49613037086659595,0.33336580527969767,0.6783412986921843,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
+whole counting,853,0.6046013911182451,-0.3058002601481322,0.5265917602996255,0.33336580527969767,0.6575113140583472,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan"
+first Indian-affiliated author only,853,0.623681125439625,-0.29245818851407296,0.5193434935521688,0.3333658052796976,0.6823984580866705,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
+H = NFHS-5 antibiotics for diarrhoea (D4),853,0.5981589853604591,-0.37543836544905546,0.49613037086659595,0.30389603098214524,0.6564864365286195,"Andhra Pradesh, Bihar, Jharkhand, Madhya Pradesh, Rajasthan, Telangana"
+H = NFHS-5 diarrhoea,853,0.5981589853604591,-0.3465507753894576,0.49613037086659595,0.3064996209879027,0.6612496757181143,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
+animal burden only,853,0.5981589853604591,-0.38658899250561035,0.49613037086659595,0.3047241917983329,0.5615018432792802,"Andhra Pradesh, Assam, Bihar, Chhattisgarh, Jharkhand, Madhya Pradesh, Rajasthan"
+records with at most two affiliation States,741,0.6002313475997687,-0.27731136608193696,0.4844804318488529,0.33336580527969767,0.7157192820322226,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
+parent set only (no update records),778,0.6021160135005159,-0.29487725011776,0.5014557065328273,0.33336580527969767,0.6681611618269593,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
+secondary set (all records),871,0.5977201902575037,-0.28954676193789614,0.49601898930257143,0.33336580527969767,0.6763799649082747,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan"
+excluding Delhi,809,0.592740977726072,-0.18886185500610908,0.5072826534816647,0.4081870369346564,0.7129757325287218,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan"
+Northeastern States pooled,853,0.52278951439896,-0.2807410733316163,0.4983308211913136,0.33336580527969767,0.5914876201551992,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"

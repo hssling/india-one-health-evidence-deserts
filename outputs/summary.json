@@ -1,0 +1,82 @@
+{
+ "records_primary": 986,
+ "records_all": 1008,
+ "located_L1": 853,
+ "located_L2": 419,
+ "units": 35,
+ "deserts": [
+  "Andhra Pradesh",
+  "Bihar",
+  "Madhya Pradesh",
+  "Rajasthan",
+  "Telangana"
+ ],
+ "hubs": [
+  "Andaman and Nicobar Islands",
+  "Chandigarh",
+  "Delhi",
+  "Goa",
+  "Himachal Pradesh",
+  "Kerala",
+  "Manipur",
+  "Meghalaya",
+  "Puducherry",
+  "Sikkim"
+ ],
+ "doubly_neglected": [
+  "Arunachal Pradesh",
+  "Bihar",
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Jharkhand",
+  "Lakshadweep",
+  "Madhya Pradesh",
+  "Nagaland",
+  "Rajasthan",
+  "Telangana",
+  "Tripura"
+ ],
+ "gini_L1": 0.5981589853604591,
+ "gini_L1_ci": [
+  0.5825992016424498,
+  0.6240278857723398
+ ],
+ "conc_index_L1": -0.28500671668775374,
+ "conc_index_L1_ci": [
+  -0.321208229510571,
+  -0.24866883705342538
+ ],
+ "top5_units": [
+  "Delhi",
+  "Tamil Nadu",
+  "Uttar Pradesh",
+  "Karnataka",
+  "West Bengal"
+ ],
+ "top5_research_share": 0.49613037086659595,
+ "top5_research_share_ci": [
+  0.46902775491753923,
+  0.5275482932176097
+ ],
+ "top5_burden_share": 0.33336580527969767,
+ "gini_L2": 0.5173496988294124,
+ "conc_index_L2": -0.37726940569491313,
+ "spearman_rho": 0.6783412986921843,
+ "spearman_p": 7.532435553497263e-06,
+ "elasticity_burden": 0.41548138091729836,
+ "elasticity_burden_ci": [
+  0.16490163670483154,
+  0.6660611251297652
+ ],
+ "elasticity_burden_adj_capacity": -0.07749139553438139,
+ "elasticity_burden_adj_capacity_ci": [
+  -0.20923800750000132,
+  0.05425521643123854
+ ],
+ "elasticity_capacity": 0.9315608631860497,
+ "elasticity_capacity_ci": [
+  0.7356078399384466,
+  1.1275138864336527
+ ],
+ "flows_records_both": 374,
+ "flows_share_outside": 0.13101604278074866
+}
