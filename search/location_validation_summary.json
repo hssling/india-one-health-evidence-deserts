@@ -1,0 +1,43 @@
+{
+ "sample": 60,
+ "seed": 20261130,
+ "validated_by": "author",
+ "date": "2026-11-30",
+ "l1_as_planned": {
+  "correct": 51,
+  "pct": 85.0,
+  "ci95": [
+   73.4,
+   92.9
+  ]
+ },
+ "l2_as_planned": {
+  "correct": 56,
+  "pct": 93.3,
+  "ci95": [
+   83.8,
+   98.2
+  ]
+ },
+ "l1_after_D2_diagnostic_optimistic": {
+  "correct": 55,
+  "pct": 91.7,
+  "ci95": [
+   81.6,
+   97.2
+  ]
+ },
+ "l2_after_D3_diagnostic_optimistic": {
+  "correct": 58,
+  "pct": 96.7,
+  "ci95": [
+   88.5,
+   99.6
+  ]
+ },
+ "notes": [
+  "8 of 9 L1 errors were records left unlocated (no OpenAlex institution or record) -> D2",
+  "NDM enzyme name produced false Delhi study sites -> D3; one entry (doi:10.1111/jam.13455) changed to L2 incorrect on the author's instruction, 30 Nov 2026",
+  "Author judged 'South Andaman' as naming no State/UT; the frozen rule (parent list includes 'Andaman') is kept"
+ ]
+}
