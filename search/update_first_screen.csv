@@ -1,0 +1,212 @@
+dedup_key,decision,code,reason
+doi:10.1007/s11259-026-11534-4,exclude,E3,In vitro antibacterial screening of ethnoveterinary plant extracts and phytochemicals against livestock diarrhoeal bacteria; plant-extract activity study.
+doi:10.1016/j.onehlt.2026.101646,include,,"Genomic One Health study of AMR in commensal E. coli from humans, cattle, poultry and pigeons in Kolkata."
+doi:10.1016/j.ijantimicag.2026.108051,include,,"South Asia meta-analysis of MCR colistin resistance in human, animal and food sources with India-specific estimates."
+doi:10.3389/fvets.2026.1847960,exclude,E1,Carbapenemase-producing bacteria from UAE poultry farms; India appears only as source of a comparator genome.
+doi:10.3389/fpubh.2026.1874658,include,,Case report of foodborne Salmonella Infantis gastroenteritis in South India with antimicrobial susceptibility and resistance findings.
+doi:10.1007/s11274-026-05224-1,include,,"Genomic tracking of AMR in E. coli from healthcare, veterinary/fisheries and environment in Gujarat, India."
+doi:10.3390/antibiotics15090871,exclude,E2,"Antimicrobial stewardship governance framework using India as example; addresses AMR only, no food, animal, enteric or nutrition link."
+ti:interrelationshipbetweenfoodsecuritynutritionandsustainabilityinindia,exclude,E2,"Narrative on food security, nutrition and sustainability; food safety is background, no infection or AMR link."
+doi:10.4314/wiojms.v25i2.3,exclude,E1,"Western Indian Ocean (East African) aquatic-food nutrient and contaminant collaboration; 'Indian' is a place name, no Indian site."
+doi:10.18782/2320-7051.5356,exclude,E3,"Edible insects as alternative protein: nutrition and processing technology; food technology, no infection or AMR link."
+doi:10.18231/j.ijmr.12835.1763615571,exclude,E3,"Gut microbiota of a wild migratory shorebird in Kerala; wildlife microbiome without human, food or food-animal interface."
+ti:issueschallengesinapplicabilityoffoodadulterationactinsmallfoodoutletsaddressingthechallen,exclude,E2,"Food adulteration law implementation in small outlets; single-domain food regulation without infection, AMR or nutrition link."
+doi:10.22004/ag.econ.127728,exclude,E2,"Water resource futures and scenarios for India (economics); no nutrition, enteric infection or AMR link."
+doi:10.5005/jp-journals-10089-0212,include,,"Typhoid osteomyelitis case in India explicitly exploring iron deficiency anaemia as susceptibility factor; nutrition-enteric link, inclusive rule."
+ti:influenceoflakewaterbornediseasesincatchmentareaexaminingtheimpactandconsequencesoflakewat,exclude,E1,Abstract concerns Lake Victoria basin waterborne disease despite India in title; no Indian data evident.
+doi:10.56042/sd.v8i2.34631,exclude,E2,Commentary on veterinary science diplomacy for Viksit Bharat; zoonoses and food security mentioned only as background.
+doi:10.56975/ijrar.v13i2.335285,exclude,E2,"Food adulteration law and awareness review; single-domain food regulation, non-antimicrobial adulterants, no infection or AMR link."
+doi:10.37200/ijpr/v24i4/pr201111,exclude,E2,Agricultural policy framework for small farmers; food security and food safety mentioned only as background.
+ti:climatevulnerabilityenvironmentalchangeandadaptivepathwaysintegratingbiodiversityagricultu,exclude,E1,Global climate vulnerability review; India one of several countries without India-specific data on the review domains.
+doi:10.55248/gengpi.6.0125.0609,include,,"Mid Day Meal evaluation of nutritional quality plus hygiene and food safety in Punjab schools; nutrition-food safety link, inclusive."
+doi:10.1093/eurpub/ckw128,exclude,E1,Opinion piece on future public health training; no Indian setting or data.
+doi:10.5005/ijcdas-60-4-227,include,,MDR-TB mortality in India predicted by low BMI and low albumin; links nutritional status with drug-resistant infection.
+doi:10.67440/ahj.vi.2438,exclude,E2,"Hospital surgical site infection AMR; anaemia only a clinical comorbidity, no food, animal, enteric or nutrition link."
+doi:10.1186/s12982-026-03285-z,exclude,E2,Broad TB elimination review; undernutrition and MDR-TB listed separately as barriers without a substantive nutrition-AMR link.
+doi:10.18231/j.ijpp.74280.1758792075,exclude,E2,"Prescribing patterns in pregnant inpatients; anaemia as comorbidity, no infection or AMR content."
+doi:10.56975/ijrar.v12i2.315835,exclude,E2,"Ayurvedic immunomodulators for recurrent UTI; AMR and diet are background, no genuine two-domain link."
+doi:10.3389/fmicb.2026.2001314,exclude,E2,"Bedaquiline-resistant M. tuberculosis molecular typing; AMR only, no nutrition, food, animal or enteric link."
+doi:10.56093/ijvasr.v47i5.138008,include,,ESBL-producing E. coli in retail chicken meat in Chennai; foodborne AMR.
+doi:10.5958/0974-0147.2025.00013.9,include,,"AMR in E. coli and Staphylococcus from livestock milk, rectal and poultry cloacal samples in Uttar Pradesh."
+doi:10.3923/ajava.2012.309.317,include,,Antibiogram of Salmonella Gallinarum and other Salmonella serovars of poultry origin in India.
+doi:10.1007/s13197-026-06876-5,include,,"No abstract; title on probiotic growth promoters for Indian poultry under One Health, likely AGP/AMU replacement; inclusive rule."
+doi:10.4038/sljid.v15i5.8927,include,,"No abstract; title addresses foodborne pathogens and AMR at India's human-animal interface; inclusive rule, source type unverified."
+doi:10.70258/vetpr.2026.27.1.24,include,,Non-typhoidal Salmonella from layer chicken farms in South India with antibiotic resistance profiling.
+doi:10.48165/ijvsbt.21.5.02,include,,ESBL-producing Klebsiella oxytoca in bovine mastitic milk in Gujarat; food-animal AMR.
+doi:10.1900/rqj3mp74,include,,Antimicrobial-resistant bacteria from poultry farm litter in Kerala linked to farm antibiotic use.
+doi:10.18231/j.ijmr.2025.023,include,,Review of antibiotic use and AMR in Indian livestock including food-chain transmission.
+doi:10.1016/j.ijid.2021.12.042,exclude,E4,"Conference-format abstract (IJID supplement); title-abstract mismatch (Zambia title, Indian S. Typhi abstract)."
+doi:10.1038/s41598-026-68051-2,include,,Genomic AMR characterization of Mammaliicoccus sciuri from bovine mastitis in Karnataka dairy cows.
+doi:10.9734/bmrj/2015/12342,include,,Antibiotic resistance and efflux pumps in bacteria isolated from poultry and dairy farms in Haryana.
+doi:10.48165/ijvsbt.20.2.04,include,,Antibiotic resistance in Pasteurella multocida from Indian poultry; food-animal production AMR.
+doi:10.22271/veterinary.2026.v11.i10sa.3843,include,,AMR patterns in caprine Mycoplasma isolates from India linked to therapeutic antimicrobial overuse in goats.
+doi:10.31080/asmi.2024.07.1391,include,,"Review of E. coli AMR across human, animal, poultry and environmental interfaces with Indian focus."
+doi:10.9734/mrji/2026/v36i111823,include,,Klebsiella aerogenes from buffalo clinical mastitis in Andhra Pradesh with antimicrobial resistance profile.
+doi:10.1186/s40550-026-00164-y,include,,AMR in lactic acid bacteria from raw fruits in agri-food systems; food safety AMR; Indian setting likely but unstated.
+doi:10.52635/eamr/16.1.85-93,include,,Klebsiella pneumoniae and AMR genes in bovine mastitis in Tamil Nadu; food-animal AMR.
+doi:10.22207/jpam.13.1.03,exclude,E1,"Global review of antibiotic resistance in Mycoplasma; India mentioned only among countries, no India-specific data."
+doi:10.52635/eamr/14(s2)74-80,include,,Antimicrobial susceptibility of MRSA and MSSA from bovine milk in Haryana; food-animal AMR.
+ti:antibioticsinlivestockproductionacomprehensiveexaminationofusageresistanceandregulatoryimp,include,,"Systematic review of antibiotic use and resistance in livestock production with food-animal transmission, India-focused."
+doi:10.56093/ijvasr.v46i5.139242,include,,Multidrug-resistant E. coli in retail chicken meat in Chennai; foodborne AMR.
+doi:10.64252/zfvesy12,include,,Antibiotic-resistant E. coli from poultry farm litter in Kerala linked to growth-promoter use.
+doi:10.1016/j.envc.2026.101692,include,,Drinking water in Visakhapatnam with resistant enteric bacteria including Salmonella and Escherichia; waterborne enteric AMR.
+ti:comparativeanalysisofantimicrobialsusceptibilitypatternsanddemographictrendsofsalmonellais,include,,Antimicrobial susceptibility of Salmonella Typhi and Paratyphi blood isolates in Delhi; enteric AMR.
+doi:10.18231/j.jpbs.15735.1774600303,exclude,E2,Gene therapy and vaccine review for Indian infectious diseases; AMR and zoonoses only background.
+doi:10.66856/ijpsr.2026.11.3.11038,exclude,E3,Chemical pesticide impacts on environment and health; non-antimicrobial contaminants.
+doi:10.36062/ijah.59.2spl.2020.237-242,include,,Experimental ESBL E. coli diarrhoea in Indian poultry treated with ceftriaxone-tazobactam; food-animal enteric AMR.
+doi:10.58999/cijmr.v5i02.389,exclude,E2,"One Health awareness survey of residents measuring human/animal/environment knowledge; zoonoses, AMR and food safety only background."
+doi:10.14260/jemds/2019/809,include,,Enteric fever incidence and antimicrobial susceptibility of Salmonella in eastern India.
+ti:pathogenicityofclostridiumperfringensashortreview,exclude,E1,Clostridium perfringens review focused on Pakistan; India listed among regions without India-specific data.
+doi:10.56450/jefi.2026.v4i03.004,include,,"Review of Indian institutions operationalising One Health across zoonoses, AMR (NAP-AMR) and food safety; inclusive rule."
+ti:presenceofcandidapelliculosaandenterobactercloacaeinstreetfoodofmumbai,include,,Street food microbial safety in Mumbai with antibiogram of Enterobacter cloacae isolates; food safety-AMR link.
+doi:10.31080/asmi.2024.07.1358,exclude,E3,Antimicrobial activity of cow and other urine preparations; antibacterial activity of novel products.
+doi:10.51699/ajbns.v1i7.108,exclude,E1,"General typhoid diagnosis and treatment review; India and Pakistan mentioned as endemic, no India-specific data."
+ti:reducingturnaroundtimeinbloodstreaminfectionreportingdirectsusceptibilitytestingversusauto,exclude,E2,"Laboratory turnaround study of bloodstream infection susceptibility testing; clinical AMR, enteric isolates incidental."
+ti:pharmaceuticalcontaminantsinaquaticenvironmentssourcesoccurrencehumanhealthrisksecotoxicol,exclude,E2,"Global review of pharmaceutical contaminants in water; AMR not linked to food, animals or enteric infection."
+doi:10.25258/ijddt.16.75s.116,exclude,E3,Phytochemical profiling and antimicrobial activity of plant extracts.
+doi:10.36111/jvmohr.2026.8(1-2).0045,exclude,E1,Honey fraud and contamination review centred on Bangladesh; India only cited among countries.
+doi:10.3389/fitd.2026.1953874,include,,"Coastal metagenomics in Gujarat detecting enteric/fish pathogens and resistome; environmental AMR with possible enteric link, inclusive."
+doi:10.31018/jans.v18i3.7907,include,,Review of multidrug-resistant enteropathogenic bacteria in Sundarbans waters affecting aquatic animals and public health.
+doi:10.18231/j.ijmr.2025.021,exclude,E4,Editorial introducing a journal issue.
+doi:10.36713/epra29155,include,,"Review of pig-farm biosecurity in India covering zoonoses and reduced antimicrobial use; food-animal AMU link, inclusive."
+doi:10.9734/jabb/2026/v29i104494,exclude,E2,"General melioidosis review; AMR only one listed feature of an environmental infection, no genuine domain link."
+doi:10.1007/s12288-026-02589-z,exclude,E2,"Aplastic anaemia supportive care review; anaemia is the disease itself, no nutrition, enteric/zoonotic or food link."
+doi:10.1007/s42770-026-02143-z,include,,Salmonella from slaughter poultry in West Bengal with AMR and resistance genes; food-animal/foodborne pathogen plus AMR.
+doi:10.1128/spectrum.01471-26,include,,"Aeromonas from milk, dairy farms and drinking water in Kashmir with AMR profiling; food plus AMR link."
+doi:10.25259/ijmr_1311_2025,include,,Typhoidal and nontyphoidal Salmonella bacteraemia in Pune with azithromycin MIC creep; enteric pathogen plus AMR.
+doi:10.1093/ofid/ofag581,include,,South Asia meta-analysis of azithromycin-resistant Typhi/Paratyphi reporting India-specific prevalence; enteric pathogen plus AMR.
+doi:10.4103/ijo.ijo_260_26,exclude,E2,"Ocular infection stewardship model; clinical AMR only, no food, animal, enteric or nutrition link."
+doi:10.15373/2249555x/apr2014/30,exclude,E2,"Food security policy paper; malnutrition only, food safety used loosely for food security, no infection or AMR domain."
+ti:publicdistributionsystemasatooloffoodsecurityinindiareview,exclude,E2,Public Distribution System and food security review; single nutrition/food-access domain only.
+doi:10.1108/bij-01-2022-0029,exclude,E2,"Blockchain traceability for PDS food security; supply-chain management, no second domain."
+ti:bioremediationofpenicillincontaminatedpoultryfaecalwasteusingbetalactamaseproducingbacteri,include,,"Beta-lactamase producers and penicillin residues in poultry faecal waste, Tamil Nadu; food-animal antimicrobial use plus resistance, uncertain."
+ti:analyzingtrainingoutcomesanindepthstudyonunderstandingattitudesproceduresoutputandfoodsecu,exclude,E2,"Dairy farmer training on milk quality and mastitis; no AMR or nutrition outcome, food security only in title."
+doi:10.33545/26648792.2024.v6.i2f.262,include,,"ICDS nutrition programme supervisors and food safety practices; possible nutrition plus food safety link, uncertain."
+ti:roleoftheworldbankindevelopingagriculturalresearchinindia,exclude,E2,World Bank and Indian agricultural research; food security and food safety mentioned only as background.
+doi:10.3923/ajava.2014.653.663,exclude,E2,"Toxocara canis in dogs and owner zoonosis awareness; anaemia only a clinical sign, single zoonosis domain."
+ti:criticalbarriersoffoodsupplychainmanagementandapplicationofblockchaintechnologytomitigatet,exclude,E2,"Food supply chain barriers and blockchain; food safety/security only as background, management study."
+doi:10.48165/jvls.2025.1.1.2,exclude,E2,"Global review of animal disease diagnostics; food security as background, no nutrition or AMR link."
+doi:10.48165/ijvsbt.21.6.36,exclude,E2,Trypanosoma evansi case in a dog; anaemia and weight loss are clinical signs only.
+doi:10.1080/00938157.2026.2741345,exclude,E2,"Anthropological review of agri-food system change; food security background, no infection or AMR domain."
+ti:diversityprevalenceandcompositionofhelminthparasitesincatlacatlafromriverindussindhpakista,exclude,E1,"Helminths in fish from River Indus, Sindh, Pakistan; no Indian study site or data."
+ti:clinicoepidemiologicalprofileandpatternsofantibioticsensitivityofamongpaediatricpatientsdi,include,,Paediatric enteric fever in Delhi with antibiotic sensitivity patterns; enteric pathogen plus AMR.
+ti:antibioticsusceptibilitypatternsofgutmicrobiotaininflammatoryboweldisease,exclude,E2,"AST of gut bacteria in IBD; IBD is not enteric infection and diet is only background, uncertain."
+doi:10.1016/j.ijid.2024.107479,exclude,E1,"Global systematic review of gender, climate and AMR; India one of many settings, no India-specific synthesis."
+doi:10.9734/bjmmr/2015/13001,include,,"Bacteraemia in Bhopal febrile children linked to stunting, underweight and feeding; nutrition plus bacterial infection, uncertain AMR content."
+doi:10.36478/makijtm.2024.3.148.151,exclude,E2,"Acinetobacter in a paediatric ICU; hospital clinical AMR with no food, animal, enteric or nutrition link."
+doi:10.5005/jp-journals-10081-1464,include,,Bacterial infection and AMR patterns in malnourished under-five children; nutrition plus AMR link.
+doi:10.18203/2320-6012.ijrms20214707,exclude,E2,"CSOM bacteriology and sensitivity; malnutrition only a background risk factor, clinical AMR only."
+doi:10.1186/s12887-026-07875-3,exclude,E1,"Enteric pathogens in children in Yogyakarta, Indonesia; no Indian study site."
+doi:10.2754/avb202695030293,include,,AMR genes in Campylobacter jejuni from sheep and poultry in Kashmir; zoonotic foodborne pathogen plus AMR.
+doi:10.20546/ijcmas.2026.1508.023,include,,Colistin-resistant Salmonella from Kerala poultry processing lines; foodborne pathogen in food animals plus AMR.
+doi:10.64675/e85tvc64,include,,WGS of MDR Salmonella across Haryana poultry supply chain; foodborne zoonosis plus AMR.
+doi:10.56093/ijans.v96i8.176864,include,,"Fourteen-year Campylobacter surveillance in Uttarakhand animals, humans and environment with AMR; zoonosis plus AMR."
+doi:10.63665/q9caym42,include,,Review of antibiotic residue detection in Indian milk linked to AMR; antimicrobial residues in food plus AMR.
+ti:salmonellasppisolatedfrompoultrymeatandhivinfectedpatientsinhyderabadindiageneticdetermina,include,,MDR Salmonella from poultry meat and HIV patients in Hyderabad; foodborne pathogen plus AMR.
+doi:10.18805/ijar.b-5760,include,,AMR and ESBL genes in bovine mastitis pathogens in Chhattisgarh dairy farms; food-animal production plus AMR.
+doi:10.48165/ijvsbt.21.4.05,include,,MDR Staphylococcus aureus in retail meat from Tirupati; food plus AMR.
+doi:10.14744/etd.2019.32656,exclude,E1,"General global commentary on antibiotic resistance; India mentioned only among countries, no India-specific data."
+doi:10.62418/ijvph.11.2.2025.32-38,include,,Antibiotic growth promoter use and AMR in broiler gut bacteria in Madhya Pradesh; food-animal use plus AMR.
+doi:10.55296/jiva/21.3.2023.20-33,include,,Carbapenem-resistant ESBL isolates from dairy cattle endometritis in Mathura; food-animal bacteria plus AMR.
+doi:10.1016/j.onehlt.2026.101660,include,,One Health genomic surveillance of human and animal EPEC in North India with AMR; enteric zoonosis plus AMR.
+doi:10.14738/aivp.115.15717,include,,"Ethnoveterinary Ayurveda to reduce antimicrobial use in Indian dairy cattle; food-animal context plus AMR, uncertain."
+ti:screeningofindigenousstrainsoflacticacidbacteriafromindianpoultry,exclude,E3,Screening lactic acid bacteria from backyard poultry for probiotic potential; probiotic-strain characterization.
+doi:10.66585/ohmi.2026.2.0030,include,,"South Asia review of zoonotic bacteria surveillance and AMR including Indian Brucella, Listeria and Salmonella data."
+doi:10.21276/apjhs.2026.13.3.18,include,,"Blood culture-proven paediatric typhoid with AMR pattern, apparently Indian centre; enteric pathogen plus AMR."
+ti:adualfocusapproachunveilingdrugconsumptionpatternsandamrreductionstrategiesinindiassmallda,include,,Review of antimicrobial use and AMR mitigation in India's small dairy sector; food-animal production plus AMR.
+doi:10.9734/mrji/2026/v36i111825,include,,AMR and resistance genes in Staphylococcus from caprine mastitis milk in Navsari; food-animal bacteria plus AMR.
+doi:10.48165/ijvsbt.20.2.02,include,,Antibiotic resistance in Mannheimia from sheep and goats in India; AMR in food-animal bacteria.
+doi:10.14202/vetworld.2014.635-638,include,,tetA and multidrug resistance in E. coli from healthy layer chickens in Namakkal; food-animal bacteria plus AMR.
+doi:10.51407/mjpch.v32i2.393,exclude,E1,Malaysian case report of Salmonella in an Indian boy; India only as patient nationality.
+doi:10.1093/jac/dkt335,exclude,E1,ESBL colonisation in German vegetarians versus meat eaters; no Indian study site or data.
+doi:10.64442/jvph.22.2.24.8-22,include,,"Review of One Health programmes in India covering zoonoses, AMR and food safety; multi-domain policy overview."
+doi:10.48165/ijvsbt.22.3.03,include,,Pseudomonas aeruginosa antibiogram from meat samples in Tirupati; food plus AMR.
+ti:aperspectiveoninfectiousetiologyofchronicdiarrhoeainindia,include,,Enteropathogens and their antimicrobial resistance in chronic diarrhoea in North India; enteric infection plus AMR.
+doi:10.2471/blt.26.295696,include,,"Bulletin WHO piece on Widal testing, enteric fever diagnosis and AMR in India; check whether editorial."
+doi:10.25259/ijmr_1436_2026,exclude,E2,"Description of a national clinical AMR isolate repository; enteric genera listed incidentally, no food/animal/nutrition link, uncertain."
+doi:10.51699/ajbns.v3i1.1943,exclude,E3,GC-MS and antimicrobial activity of Sauropus androgynus essential oil; plant extract activity.
+doi:10.7883/yoken.jjid.2018.432,exclude,E1,Carbapenemase-producing isolates in a Japanese woman after residence in India; diagnosed and studied in Japan.
+doi:10.20546/ijcmas.2026.1507.031,exclude,E3,Plant antimicrobial peptides as food bio-preservatives; food technology and plant-derived antimicrobials.
+doi:10.22207/jpam.10.4.40,include,,Clostridium perfringens in fish and fish products from Kolkata with multidrug resistance; foodborne pathogen plus AMR.
+doi:10.1093/jac/dkad238,exclude,E1,Abstract describes NDM-positive bacteria in mutton in China; India cited only as prior report; title-abstract mismatch.
+ti:staphylococcusaureusazadirachtaindicaazadirachtaexcelsa,exclude,E3,Neem leaf extracts against goat mastitis S. aureus in Thailand; plant extract antibacterial activity.
+doi:10.68890/gaurj.5102.05,exclude,E3,Antimicrobial activity of ethnomedicinal plant extracts from Assam; plant extract activity.
+doi:10.33883/jms.v23isuppl,exclude,E2,"Bloodstream infections at SKIMS with susceptibility; hospital clinical AMR, no food, animal or nutrition link."
+doi:10.36062/ijah.57.1.2018.51-60,include,,Yersinia enterocolitica from pigs and pork with antibiotic sensitivity; zoonotic foodborne pathogen plus AMR.
+ti:phytochemicalscreeningandantibacterialpropertiesofpunicagranatumextractsagainstgastrointes,exclude,E3,Antibacterial activity of pomegranate peel extracts against enteric pathogens; plant extract activity.
+doi:10.65336/wjams.2026.3702,exclude,E3,Review of antimicrobial properties of Siddha medicinal plants and formulations; plant-derived antimicrobials.
+doi:10.61336/p7sny022,include,,"India AMR review with One Health framing citing agricultural drivers; possible animal-AMR content, uncertain."
+doi:10.33545/26164485.2026.v10.i10b.3305,include,,"India AMR One Health review mentioning agricultural misuse, focused on homeopathy; domain link uncertain."
+doi:10.22438/jeb/47/6/mrn-6009,exclude,E3,"ESBL E. coli and MRS in wild vulture droppings; wildlife reservoir without human, food or food-animal interface."
+doi:10.33102/uij.807,exclude,E1,Global bibliometric analysis of Enterococcus AMR; India only a contributing country.
+doi:10.9734/ajmah/2022/v20i530463,exclude,E2,"Tuberculosis treatment review; MDR-TB clinical only, no nutrition, food, animal or enteric link."
+doi:10.2196/91579,include,,"Telangana trial protocol linking severe acute malnutrition, antibiotic use and AMR patterns in children; nutrition plus AMR."
+doi:10.1099/mgen.0.001872,include,,Multi-country WGS of poultry Campylobacter AMR including Indian isolates; zoonotic foodborne pathogen plus AMR.
+doi:10.1007/s00284-026-05188-3,include,,MDR Enterobacter hormaechei from bovine raw milk in Gujarat; food safety plus AMR.
+doi:10.3389/frabi.2026.1875259,include,,Campylobacter and E. coli AMR in Gujarat poultry distribution network; food-animal zoonoses plus AMR.
+doi:10.1016/j.jiph.2026.103361,include,,ESBL/AmpC E. coli from swine in Karnataka with genomics; food-animal plus AMR.
+doi:10.1016/j.cmi.2026.09.020,exclude,E2,"Global AMR surveillance-to-stewardship governance review; India one of several LMICs, no food, animal, enteric or nutrition link."
+doi:10.46947/joaasr452022502,exclude,E2,"ADHD diet and restricted foods/additives study; 'food safety' means additives, no infection or AMR domain."
+doi:10.66856/ijer.2026.11.4.11378,exclude,E2,Nutritional and medicinal review of edible insects; food safety only mentioned as future research need.
+ti:anendlesscycleofabuseanalysisofanimalcrueltyindairyindustryinindia,exclude,E2,"Legal analysis of dairy animal cruelty; food safety and food security only background, no nutrition, infection or AMR content."
+doi:10.1016/j.lansea.2026.100734,exclude,E1,Food poisoning risks in Indonesia's school meals; India mentioned only as comparator.
+ti:consumerprotectionroleoffoodforensicsinensuringfoodsafety,exclude,E3,"Food forensics for adulteration and fraud; non-antimicrobial contaminants, no infection or AMR link."
+doi:10.1108/bfj-06-2025-0819,exclude,E1,"Global bibliometric analysis of AI in food safety; India only a contributing country, no India-specific data."
+doi:10.1922/pjs.16.5s.2026.714,include,,"Rajasthan review of malnutrition and foodborne illness/food hygiene together; possible nutrition plus food safety link, uncertain."
+doi:10.34218/jom_13_01_006,exclude,E2,North East India diet and food system review; contamination and food safety mentioned only incidentally.
+doi:10.30954/2277-940x.06.2025.2,exclude,E2,"Goat farming and climate change review; food security as background, no nutrition-infection-AMR link."
+ti:theglobalfoodinsecurityadystopianreality,exclude,E2,"Essay on global food insecurity and Indian food production; single-domain, no infection or AMR content."
+doi:10.33545/2664763x.2026.v8.i10a.122,exclude,E2,"Narrative of seasonal illness and treatment adherence; malnutrition, foodborne disease, antibiotic misuse only listed incidentally."
+doi:10.4103/jiaphd.jiaphd_254_25,exclude,E2,"One Health dentistry narrative; zoonoses and dental antibiotic stewardship mentioned separately, no India-specific linked data."
+doi:10.1016/j.nxsust.2026.100501,exclude,E3,"Heavy metals in maize grains and health risk; non-antimicrobial contaminants, global data."
+doi:10.17582/journal.aavs/2025/13.11.2474.2481,exclude,E1,Trypanosoma evansi case series in dogs from Vietnam; no Indian setting.
+doi:10.9734/ijtdh/2015/13766,exclude,E2,Clinical AMR in chronic otitis media isolates; malnutrition only background risk factor.
+doi:10.18203/2319-2003.ijbcp20263800,exclude,E2,"Drug review of oral tebipenem for complicated UTI; clinical AMR only, no India-specific food or nutrition link."
+doi:10.18231/j.ijmmtd.v.11.i.3.16,exclude,E2,"Surgical wound dehiscence risk factors; malnutrition and infection as clinical risk factors, no AMR or enteric link."
+doi:10.5005/jp-journals-10045-00425,exclude,E2,"Clinical bacteriology of otitis media; malnutrition only background, no food, animal or enteric link."
+doi:10.22270/jddt.v16i11.8075,exclude,E3,Polyherbal tea formulation for gut health; food technology/product development.
+doi:10.31838/ijpr/2020.sp1.170,exclude,E2,Post-tuberculosis rehabilitation case report; malnutrition and MDR-TB mentioned only as background.
+doi:10.1002/ieam.20,exclude,E2,"Pharmaceutical effluent pollution at Patancheru; environmental antibiotics without food, animal or enteric infection link."
+doi:10.3923/ajft.2010.260.268,include,,MDR Salmonella Enteritidis from retail chicken meat in Namakkal; foodborne pathogen plus AMR.
+doi:10.25303/2110rjbt064074,include,,ESBL and MDR foodborne bacteria in retail meats from Coimbatore; food safety plus AMR.
+doi:10.3329/bjms.v11i1.9821,include,,Phage typing and AMR of Salmonella from stool and blood in rural Maharashtra; enteric infection plus AMR.
+doi:10.5281/zenodo.21525411,include,,"Review of milk-borne zoonoses, antimicrobial residues and AMR in Indian dairy; Zenodo-minted DOI, check source type."
+doi:10.64442/jvph.22.2.24.23-32,include,,Review of AMR and antimicrobial use in Indian livestock; food-animal production plus AMR.
+doi:10.26438/ijsrbs/v5i4.8286,include,,blaSHV ESBL in cephalosporin-resistant Salmonella from meat in Hyderabad; foodborne pathogen plus AMR.
+doi:10.56557/ajmab/2026/v11i211120,include,,Yersinia enterocolitica AMR from pork chain in Puducherry; foodborne zoonosis plus AMR.
+doi:10.36062/ijah.2025.02624,include,,Antimicrobial susceptibility of Brucella melitensis from humans and livestock in India; zoonosis plus AMR.
+doi:10.13140/rg.2.2.22347.02088,exclude,E4,"ResearchGate DOI with no abstract or journal; likely repository deposit or preprint, though topic (livestock waste ARGs) relevant."
+doi:10.46488/nept.2026.v25i04.b4448,exclude,E2,"Antibiotics and ARGs in urban river from municipal and hospital wastewater; no food, animal or enteric link."
+doi:10.17221/90/2026-cjfs,include,,Campylobacter jejuni occurrence and AMR in raw milk and dairy farm in Bareilly; foodborne zoonosis plus AMR.
+doi:10.3389/conf.fvets.2019.05.00092,exclude,E4,Frontiers conference abstract (10.3389/conf) on global food-animal AMR map; conference abstracts ineligible.
+ti:foodbornepathogensinstreetvendedfoodinindiaanarrativereviewofprevalenceriskfactorsandpubli,include,,Review of foodborne pathogens in Indian street food including AMR implications; food safety plus AMR.
+ti:bacterialcontaminationandantibioticresistancepatternsofpathogensfromrawmilkobtainedfromloc,include,,Bacterial contamination and AMR of raw milk pathogens in Ernakulam; food safety plus AMR.
+doi:10.48165/ijvsbt.21.6.03,include,,"MDR Listeria from bovine milk, milk products and animal samples in Gujarat; foodborne pathogen plus AMR."
+doi:10.9734/cjast/2018/43596,include,,ESBL/AmpC Salmonella from diarrhoeic piglets in Meghalaya; enteric food-animal infection plus AMR.
+doi:10.9790/3008-09340104,include,,Quinolone MICs and MDR in Salmonella Typhi/Paratyphi blood isolates in India; enteric fever plus AMR.
+doi:10.14202/vetworld.2014.26-29,include,,Tetracycline residues in cattle milk in Punjab; antimicrobial residues in food.
+doi:10.4103/atmph.atmph_103_17,include,,Antibiotic susceptibility of Salmonella Typhi in Indian children with enteric fever; enteric infection plus AMR.
+ti:impactofenvironmentalfactorsonclostridiumperfringenssporulationisolatedfrompoultrydropping,include,,Clostridium perfringens from poultry farm soils in Madhya Pradesh with antibiotic susceptibility; food-animal setting plus AMR.
+doi:10.1093/jac/dku331,include,,"Research letter on Salmonella Kentucky resistance island from spice imported from India; Indian food origin, uncertain setting."
+doi:10.3201/eid1905.121395,exclude,E1,DT104 genomics title with no India link; supplied abstract is mismatched NDM text mentioning India only as comparator.
+doi:10.5281/zenodo.22226264,include,,Salmonella prevalence and AMR in blood cultures at Gujarat hospital; enteric fever plus AMR.
+doi:10.28921/vigyaksha/47,exclude,E3,Natural antimicrobial peptides as novel antibiotics against priority pathogens; novel-compound discovery.
+doi:10.21276/amit.2026.v13.i2.866,include,,Typhoid fever clearance by antibiotic regimen with MICs in Ludhiana; enteric infection plus antimicrobial treatment and resistance.
+doi:10.33545/26174693.2026.v10.i9w.10129,include,,Avian pathogenic E. coli in broiler cellulitis in Nagpur with antibiotic sensitivity; food-animal plus AMR.
+doi:10.31838/ijpr/2019.11.02.068,exclude,E3,Effect of Indian spice extracts on pathogen antioxidant enzymes; plant-extract antibacterial activity.
+doi:10.18805/ajdfr.dr-2489,include,,S. aureus in ready-to-eat foods in northern India with AMR testing; food safety plus AMR.
+doi:10.21088/ijem.2395.311x.2216.7,include,,Salmonella Typhi antibiotic susceptibility in Kolkata hospital; enteric infection plus AMR.
+doi:10.5005/jogi-4-1-36,include,,Enteric bacteria in ready-to-eat foods from Chandigarh with antimicrobial resistance; food safety plus AMR.
+doi:10.67063/pjr.vol.24.issue.03.21,exclude,E2,"Microbial contamination of panipuri in Uttarakhand without resistance testing; foodborne domain only, AMR only recommended."
+doi:10.47750/pnr.2022.13.s08.96,exclude,E3,Antibacterial activity of Sida acuta leaf extracts against MDR wound pathogens; plant-extract study.
+doi:10.18203/2394-6040.ijcmph20262314,exclude,E2,Generic One Health overview listing zoonoses and AMR as threats; no substantive linked content.
+doi:10.64252/408czn33,exclude,E3,"E. coli AMR in captive wild zoo animals; wildlife without human, food or food-animal interface."
+doi:10.18502/jimc.v10i1.23285,exclude,E3,Antimicrobial activity of spice extracts against Clostridium perfringens; plant-extract study.
+doi:10.5005/jp-journals-10081-1508,include,,Paediatric enteric fever in Almora with antibiotic sensitivity patterns; enteric infection plus AMR.
+doi:10.18332/popmed/165213,exclude,E4,"World Congress on Public Health piece on One Health in LMICs; conference/editorial item, no India data."
+doi:10.15373/2249555x/dec2013/15,exclude,E3,Phytochemical screening and antimicrobial activity of Vitex quinata; plant-extract study.
+doi:10.22207/jpam.20.3.54,include,,"India review of carbapenem and mcr-1 resistance in Enterobacteriaceae incl. agricultural colistin; possible food-animal link, uncertain."
+doi:10.61770/nbejms.2026.v04.i06.014,exclude,E4,Letter responding to an editorial on AMR One Health; correspondence item.
+doi:10.53555/pa80zs50,exclude,E2,"AMR ethics review and laboratory AST practice survey; clinical AMR only, agriculture mentioned incidentally."
+doi:10.54646/icme.2026.22,exclude,E2,"Perspective on future Indian laboratory medicine; AMR and One Health one topic among many, single domain."
+doi:10.1007/s44467-026-00024-x,exclude,E2,"Neuromelioidosis review; environmental bacterium, clinical treatment and stewardship only, no food, zoonotic or nutrition link."

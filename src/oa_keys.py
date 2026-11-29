@@ -26,3 +26,16 @@ class KeyRing:
 
     def status(self):
         return f"OpenAlex key {min(self.i + 1, len(self.keys))} of {len(self.keys)}" if self.keys else "OpenAlex keyless"
+
+
+def open_url(url, headers, keys=None, timeout=90):
+    """Open a URL; the OpenAlex key is attached only when the host is api.openalex.org, and as an unredirected header
+    so that it is not forwarded if the response redirects elsewhere."""
+    import urllib.parse
+    import urllib.request
+    req = urllib.request.Request(url, headers={k: v for k, v in headers.items() if k.lower() != "authorization"})
+    if keys is not None and urllib.parse.urlparse(url).hostname == "api.openalex.org":
+        for k, v in keys.header().items():
+            req.add_unredirected_header(k, v)
+    return urllib.request.urlopen(req, timeout=timeout).read()
+

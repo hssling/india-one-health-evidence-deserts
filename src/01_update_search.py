@@ -53,9 +53,8 @@ s2 = load("stage2_prepare")
 rs.MAIL = ""                                                      # never send a personal address
 rs.UA = {"User-Agent": "india-one-health-evidence-deserts/0.1 (update search)"}
 sys.path.insert(0, HERE)
-from oa_keys import KeyRing                           # noqa: E402  author's OpenAlex keys, used in order, never printed
-KEYS = KeyRing()
-rs.UA.update(KEYS.header())
+from oa_keys import KeyRing, open_url                           # noqa: E402  author's OpenAlex keys, used in order, never printed
+KEYS = KeyRing()                                  # never put into rs.UA: that header set also goes to NCBI and EBI
 rs.RAW = os.path.join(UPD, "raw")
 rs.REFRESH = False
 _get = rs.get
@@ -68,16 +67,15 @@ def get_complete(url, tries=3):
     import urllib.error
     for k in range(6):
         try:
-            body = _get(url, tries)
+            body = (open_url(url, rs.UA, KEYS).decode("utf-8", "replace")      # key only to api.openalex.org
+                    if "api.openalex.org" in url else _get(url, tries))
         except urllib.error.HTTPError as e:                # keyless OpenAlex throttles long bursts (401/429/503)
             body_ = e.read()[:600]
             print(f"      HTTP {e.code} body: {body_!r} | url: {url[:60]}...{url[-80:]}")
             if e.code == 401:
                 raise SystemExit("OpenAlex refused the request (401); see the body above")
-            if e.code == 429 and b"budget" in body_.lower() and "Authorization" in rs.UA:
-                rs.UA.pop("Authorization")
+            if e.code == 429 and b"budget" in body_.lower() and KEYS.header():
                 if KEYS.rotate():                          # first key spent: switch to the next account's key
-                    rs.UA.update(KEYS.header())
                     print("      " + KEYS.status())
                     continue
             if e.code not in (429, 503) or k == 5:

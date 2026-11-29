@@ -51,9 +51,14 @@ def main():
     exc = m[m["decision"] == "exclude"]
     k = round(0.2 * len(exc))
     sample = exc.loc[sorted(random.Random(SEED).sample(list(exc.index), k))]
-    wb = pd.concat([inc.assign(why_in_workbook="proposed include"), sample.assign(why_in_workbook="random 20% of proposed excludes")])
+    fl = pd.read_csv(os.path.join(UPD, "screen", "flags.csv"), dtype=str) if os.path.exists(os.path.join(UPD, "screen", "flags.csv"))         else pd.DataFrame(columns=["dedup_key", "ai_flag"])
+    flagged_exc = exc[exc["dedup_key"].isin(fl["dedup_key"]) & ~exc.index.isin(sample.index)]
+    wb = pd.concat([inc.assign(why_in_workbook="proposed include"),
+                    sample.assign(why_in_workbook="random 20% of proposed excludes"),
+                    flagged_exc.assign(why_in_workbook="borderline exclude flagged by the screener (not in agreement sample)")])
+    wb = wb.merge(fl, on="dedup_key", how="left").fillna({"ai_flag": ""})
     wb = wb.assign(**{c: "" for c in AUTHOR_COLS})
-    cols = ["dedup_key", "why_in_workbook", "decision", "code", "reason"] + AUTHOR_COLS + ["year", "journal", "doi", "pmid", "title", "abstract"]
+    cols = ["dedup_key", "why_in_workbook", "decision", "code", "reason", "ai_flag"] + AUTHOR_COLS + ["year", "journal", "doi", "pmid", "title", "abstract"]
     wb = wb[cols].rename(columns={"decision": "ai_decision", "code": "ai_code", "reason": "ai_reason"})
     wb = wb.apply(lambda c: c.map(safe))
     with pd.ExcelWriter(OUT, engine="openpyxl") as xw:
@@ -62,9 +67,12 @@ def main():
             "Fill author_decision (include or exclude) for every row; your decision is final.",
             "When excluding, give author_code: E1 setting, E2 concept, E3 scope, E4 source type, E5 duplicate (parent review Table S1).",
             "Uncertain on title and abstract: include (inclusive rule).",
-            f"Rows: all {len(inc)} proposed includes and a seeded random {k} of {len(exc)} proposed excludes (seed {SEED}).",
+            f"Rows: all {len(inc)} proposed includes, a seeded random {k} of {len(exc)} proposed excludes (seed {SEED}; agreement "
+            f"and kappa use these), and {len(flagged_exc)} further borderline excludes the screener flagged for your attention.",
+            "ai_flag: the screener's note where it was unsure; please look at these rows with particular care.",
         ]}).to_excel(xw, index=False, sheet_name="README")
-    print(f"first screen: {len(inc)} include, {len(exc)} exclude; workbook rows {len(wb)} -> {OUT}")
+    print(f"first screen: {len(inc)} include, {len(exc)} exclude; workbook rows {len(wb)} "
+          f"({len(inc)} includes + {k} random excludes + {len(flagged_exc)} flagged excludes; {int((wb['ai_flag'] != '').sum())} flagged) -> {OUT}")
 
 
 if __name__ == "__main__":
