@@ -1,0 +1,13 @@
+database,query_id,hits,retrieved
+pubmed,P1_india_nutrition_AND_zoonoses,573,572
+pubmed,P2_india_nutrition_AND_amr,349,349
+pubmed,P3_india_zoonoses_AND_amr,1080,1080
+pubmed,P4_india_onehealth_policy,662,661
+europepmc,E1_india_nutrition_AND_zoonoses,491,491
+europepmc,E2_india_nutrition_AND_amr,125,125
+europepmc,E3_india_zoonoses_AND_amr,740,740
+europepmc,E4_india_onehealth_policy,404,404
+openalex,O1_india_nutrition_AND_zoonoses,4727,4727
+openalex,O2_india_nutrition_AND_amr,602,602
+openalex,O3_india_zoonoses_AND_amr,1743,1743
+openalex,O4_india_onehealth_policy,673,673

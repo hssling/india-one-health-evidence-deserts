@@ -1,0 +1,23 @@
+{
+ "run_date": "2026-11-29",
+ "retrieved_rows": 12167,
+ "unique": 8621,
+ "already_in_parent_pool": 7509,
+ "new": 1112,
+ "outcomes": {
+  "G1_fewer_than_two_domains": 356,
+  "G2_no_core_nexus_link": 346,
+  "pass": 211,
+  "G1_not_India": 86,
+  "S2_source_type": 27,
+  "G3_animal_production": 26,
+  "G3_plant_soil_science": 24,
+  "G3b_repository_or_dataset_record": 23,
+  "G3_non_antimicrobial_contaminant": 7,
+  "S2_duplicate_within_update": 3,
+  "G3_oncology_chemoresistance": 1,
+  "G3_insulin_metabolic_resistance": 1,
+  "G3_non_bacterial_resistance": 1
+ },
+ "to_first_screen": 211
+}
