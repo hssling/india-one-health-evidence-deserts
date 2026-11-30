@@ -244,7 +244,7 @@ def main():
     # sensitivity analyses (plan section 5)
     def alt(Bcol):
         Bx = Bd.copy()
-        Bx["composite"] = Bx[Bcol] if Bcol in ("A",) else Bx[[Bcol, "A", "F"]].mean(axis=1)
+        Bx["composite"] = Bx[Bcol] if Bcol in ("A", "F", "H") else Bx[[Bcol, "A", "F"]].mean(axis=1)
         return Bx
     S = [("primary", measures(P, units, Bd)),
          ("whole counting", measures(P, units, Bd, whole=True)),
@@ -252,6 +252,8 @@ def main():
          ("H = NFHS-5 antibiotics for diarrhoea (D4)", measures(P, units, alt("H_abx"))),
          ("H = NFHS-5 diarrhoea", measures(P, units, alt("H_diar"))),
          ("animal burden only", measures(P, units, alt("A"))),
+         ("human burden only (post hoc, D10)", measures(P, units, alt("H"))),
+         ("food burden only (post hoc, D10)", measures(P, units, alt("F"))),
          ("excluding records naming more than two States (study site, L2; as specified)", measures(P, units, Bd, l2_max=2)),
          ("excluding records with more than two affiliation States (L1; additional)", measures(P, units, Bd, max_units=2)),
          ("parent set only (no update records)", measures(P[P["source"] == "parent"].reset_index(drop=True), units, Bd)),

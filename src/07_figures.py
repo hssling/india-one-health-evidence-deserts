@@ -78,11 +78,16 @@ def fig_maps(T, G):
     assert m["research_share_L1"].notna().all()
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 5.0))
     # (a) research share, sequential bins
-    sb = [0, 0.005, 0.01, 0.02, 0.04, 0.08, 0.12, 1]
-    slab = ["< 0.5%", "0.5–1%", "1–2%", "2–4%", "4–8%", "8–12%", "> 12%"]
-    m.plot(column="research_share_L1", cmap=ListedColormap(SEQ), norm=BoundaryNorm(sb, len(SEQ)), ax=axes[0],
+    sb = [0, 0.005, 0.01, 0.02, 0.04, 0.08, 1]                                         # top bin not empty
+    slab = ["< 0.5%", "0.5–1%", "1–2%", "2–4%", "4–8%", "> 8%"]
+    seq6 = SEQ[:4] + SEQ[5:]
+    m.plot(column="research_share_L1", cmap=ListedColormap(seq6), norm=BoundaryNorm(sb, len(seq6)), ax=axes[0],
            edgecolor="white", linewidth=0.3)
-    axes[0].legend(handles=[Patch(fc=c, ec="none", label=l) for c, l in zip(SEQ, slab)], loc="upper center",
+    for ax_ in axes:                                                           # Delhi is too small to see at this scale
+        dp = m[m["unit"] == "Delhi"].geometry.iloc[0].representative_point()
+        ax_.annotate("Delhi", (dp.x, dp.y), xytext=(-28, 14), textcoords="offset points", fontsize=5.6, color=INK,
+                     arrowprops=dict(arrowstyle="-", color=INK, lw=0.5))
+    axes[0].legend(handles=[Patch(fc=c, ec="none", label=l) for c, l in zip(seq6, slab)], loc="upper center",
                    bbox_to_anchor=(0.5, -0.01), ncol=4, frameon=False, fontsize=5.8, title="Share of research",
                    title_fontsize=6.2)
     axes[0].set_title("(a) Where research is done (affiliation State)", fontsize=7.5, loc="left", color=INK)
@@ -131,7 +136,7 @@ def fig_curve(T, conc):
     save(fig, "Figure_2_curve")
 
 
-def place_labels(ax, fig, pts):
+def place_labels(ax, fig, pts, all_xy=None):
     """Greedy label placement: each label is a plain text object offset from its point by a fixed number of points;
     try offsets until the label overlaps no placed label and stays inside the axes; labels moved away from the default
     position get a thin leader line (drawn as an empty-text annotation, so it never counts as a label)."""
@@ -140,6 +145,7 @@ def place_labels(ax, fig, pts):
     r = fig.canvas.get_renderer()
     axb = ax.get_window_extent(r)
     placed = []
+    dots = [tuple(ax.transData.transform((px, py))) for px, py in (all_xy or [])]
     cand = [(5, 3, "left"), (5, -9, "left"), (-5, 3, "right"), (-5, -9, "right"), (5, 11, "left"), (-5, 11, "right"),
             (5, -17, "left"), (-5, -17, "right"), (12, 18, "left"), (-12, 18, "right"), (12, -24, "left"),
             (-12, -24, "right"), (20, 28, "left"), (-20, 28, "right"), (20, -32, "left"), (-20, -32, "right")]
@@ -149,11 +155,12 @@ def place_labels(ax, fig, pts):
                         fontsize=5.6, color=INK, ha=ha, va="bottom")
             bb = t.get_window_extent(r)
             inside = axb.x0 <= bb.x0 and bb.x1 <= axb.x1 and axb.y0 <= bb.y0 and bb.y1 <= axb.y1
-            if inside and not any(bb.overlaps(o) for o in placed):
+            pad = bb.expanded(1.0, 1.0).padded(3)
+            covers = any(pad.contains(px, py) for px, py in dots)                  # label must not sit on any dot
+            if inside and not covers and not any(pad.overlaps(o) for o in placed):
                 placed.append(bb)
-                if (dx, dy) != (5, 3):
-                    ax.annotate("", xy=(x, y), xytext=(dx, dy), textcoords="offset points",
-                                arrowprops=dict(arrowstyle="-", color=INK2, lw=0.4, shrinkA=0, shrinkB=2))
+                ax.annotate("", xy=(x, y), xytext=(dx, dy), textcoords="offset points",       # every label gets a
+                            arrowprops=dict(arrowstyle="-", color=INK2, lw=0.4, shrinkA=0, shrinkB=2))  # leader line
                 break
             t.remove()
         else:
@@ -171,7 +178,10 @@ def fig_capacity(T):
     lab = T["desert"] | T["unit"].isin(["Delhi", "Kerala", "Tamil Nadu", "Uttar Pradesh", "Karnataka", "West Bengal", "Maharashtra"])
     for ax, xcol, xl in ((axes[0], "burden_composite", "Share of composite burden"),
                          (axes[1], "capacity_share", "Share of all research output (capacity)")):
-        ax.scatter(T[xcol], y, s=22, c=cols, edgecolor="white", linewidth=0.5, zorder=3)
+        rank = np.where(T["desert"], 5, np.where(T["hub"], 4, 3))                      # deserts drawn on top
+        for z in (3, 4, 5):
+            k = rank == z
+            ax.scatter(T[xcol][k], y[k], s=22, c=cols[k], edgecolor="white", linewidth=0.5, zorder=z)
         ax.set_xscale("log")
         ax.set_yscale("log")
         ax.set_xlim(T[xcol][T[xcol] > 0].min() / 2, T[xcol].max() * 6)                 # headroom for labels
@@ -193,7 +203,8 @@ def fig_capacity(T):
     fig.tight_layout()                                            # final layout BEFORE labels are placed
     for ax, xcol in ((axes[0], "burden_composite"), (axes[1], "capacity_share")):
         sel = lab if xcol == "burden_composite" else (T["desert"] | T["unit"].isin(["Delhi", "Kerala"]))   # (b) is dense
-        place_labels(ax, fig, [(r[xcol], max(r["records_L1"], 0.3), r["unit"]) for _, r in T[sel].iterrows()])
+        place_labels(ax, fig, [(r[xcol], max(r["records_L1"], 0.3), r["unit"]) for _, r in T[sel].iterrows()],
+                     all_xy=list(zip(T[xcol], y)))
     save(fig, "Figure_3_capacity")
 
 

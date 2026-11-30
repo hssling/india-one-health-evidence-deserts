@@ -111,5 +111,10 @@ specified analysis now excludes records with more than two study-site States (L2
 additional analysis. Other audit corrections with no effect on any classification: the desert threshold uses the number
 of units in each re-unitised sensitivity analysis (34 excluding Delhi, 28 with the Northeast pooled); per-era shares and
 bootstrap intervals are added; elasticity influence checks are added; a burden floor for hubs (composite share at least
-0.5%) is reported as a post hoc check, because six of the ten hubs are very small units.
+0.5%) is reported as a post hoc check, because seven of the ten hubs are very small units.
+
+**D10 (30 November 2026, after a review of the draft report; post hoc).** Two sensitivity analyses were added, each
+using one burden domain alone as the burden measure: human (population) only, and food (milk, egg and meat production)
+only, to show how far each desert depends on the domains (the plan specified animal burden only). Both are labelled
+post hoc in every output.
 

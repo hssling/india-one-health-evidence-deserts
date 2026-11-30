@@ -5,6 +5,8 @@ first Indian-affiliated author only,853,0.6153743091609446,-0.28295200807709336,
 H = NFHS-5 antibiotics for diarrhoea (D4),853,0.5884490646590798,-0.37001486577532805,0.49457749492919484,0.3038960309821453,0.6846014336069607,"Andhra Pradesh, Bihar, Jharkhand, Madhya Pradesh, Rajasthan, Telangana"
 H = NFHS-5 diarrhoea,853,0.5884490646590798,-0.33949096927348404,0.49457749492919484,0.3064996209879027,0.6899258000574445,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
 animal burden only,853,0.5884490646590798,-0.38052732025824115,0.49457749492919484,0.3047241917983329,0.5883424927784747,"Andhra Pradesh, Assam, Bihar, Chhattisgarh, Jharkhand, Madhya Pradesh, Rajasthan"
+"human burden only (post hoc, D10)",853,0.5884490646590798,-0.30073132861470014,0.49457749492919484,0.3617224523139222,0.6881043062717527,"Bihar, Madhya Pradesh, Rajasthan"
+"food burden only (post hoc, D10)",853,0.5884490646590798,-0.3096408221282842,0.49457749492919484,0.3336507717268378,0.7122040702055221,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
 "excluding records naming more than two States (study site, L2; as specified)",843,0.588974534851505,-0.2741376095674786,0.4943917226835377,0.33336580527969767,0.7200505049746564,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
 excluding records with more than two affiliation States (L1; additional),744,0.5905913978494624,-0.2659449265433313,0.4811827956989247,0.33336580527969767,0.712693343585547,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
 parent set only (no update records),778,0.5912490308891337,-0.2889191197138824,0.5003958052801241,0.33336580527969767,0.6640515811236997,"Andhra Pradesh, Bihar, Madhya Pradesh, Rajasthan, Telangana"
