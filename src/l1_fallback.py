@@ -11,6 +11,9 @@ import urllib.parse
 
 import pandas as pd
 
+EMAIL_RX = re.compile(r"\S+@\S+")
+OTHER_COUNTRY_RX = re.compile(r"\b(Pakistan|Bangladesh|Nepal|Bhutan|Myanmar|Sri Lanka)\b", re.I)
+NEW_ADDRESS_RX = re.compile(r"\b(Department|Dept|Division|Institutes?|College|Hospital|Laborator(?:y|ies)|Centre|Center|School)\b", re.I)
 INDIA_RX = re.compile(r"\b[Ii][Nn][Dd][Ii][Aa]\b|\bIND\b")
 NDM_RX = re.compile(r"new\s+delhi[\s-]+metallo", re.I)
 
@@ -44,8 +47,52 @@ class Matcher:
                     break                                  # first (longest) city only
         return sorted(set(hits))
 
+    def place(self, address, indian=False):
+        """D12: ordered units printed in one address string. indian=True when OpenAlex matched it to an Indian institution."""
+        text = EMAIL_RX.sub(" ", address or "")
+        if OTHER_COUNTRY_RX.search(text) and not INDIA_RX.search(text):
+            return []
+        out = []
+        for part in text.split(";"):
+            found = []                                    # (start, end, unit), longest names first, no overlaps
+            for name, u in sorted(self.states.items(), key=lambda x: -len(x[0])):
+                for m in re.finditer(r"\b" + re.escape(name) + r"\b", part, re.I):
+                    if all(m.end() <= s or m.start() >= e for s, e, _ in found):
+                        found.append((m.start(), m.end(), u))
+            found.sort()
+            for i, (s, e, u) in enumerate(found):
+                if i + 1 < len(found):                    # not the last State: kept only if a new address starts after it
+                    between = re.sub(r"^\s+\w+", "", part[e:found[i + 1][0]])     # "Punjab University": part of a name
+                    if not NEW_ADDRESS_RX.search(between):
+                        continue
+                out.append(u)
+            if not found and (indian or INDIA_RX.search(text)):
+                for name, u in sorted(self.cities.items(), key=lambda x: -len(x[0])):
+                    if re.search(r"\b(?:" + re.escape(name) + "|" + re.escape(name.upper()) + r")\b", part):
+                        out.append(u)
+                        break
+        return list(dict.fromkeys(out))
+
     def is_indian(self, aff):
         return bool(INDIA_RX.search(aff)) or any(rx.search(aff) for rx, _ in self.state_rx)
+
+
+def locate_authorship(a, M, region_unit, year=None):
+    """D12: ordered (unit, how) for one OpenAlex authorship; how is 'printed' or 'institution'."""
+    ins = {i["id"]: i for i in a.get("institutions") or []}
+    out = []
+    for x in a.get("affiliations") or [{"raw_affiliation_string": "", "institution_ids": list(ins)}]:
+        s = x.get("raw_affiliation_string") or ""
+        here = [ins[i] for i in x.get("institution_ids") or [] if i in ins and ins[i].get("country_code") == "IN"]
+        hit = M.place(s, indian=bool(here))
+        if hit:
+            if "Andhra Pradesh" in hit and year and int(year) <= 2014:           # plan s3
+                hit = split_old_andhra(s, hit)
+            out += [(u, "printed") for u in hit]
+            continue
+        parents = {p for i in here for p in i.get("lineage") or [] if p != i["id"]}
+        out += [(region_unit(i["id"]), "institution") for i in here if i["id"] not in parents]
+    return [(u, h) for u, h in out if u]
 
 
 def raw_affiliations(work):
@@ -90,7 +137,7 @@ def l2_units(text, chart, units):
 
 
 TELANGANA_PLACES = ["Hyderabad", "Secunderabad", "Warangal", "Karimnagar", "Rajendranagar", "Nalgonda", "Khammam",
-                    "Nizamabad", "Mahbubnagar", "Mahabubnagar", "Medak", "Adilabad", "Ranga Reddy", "Rangareddy"]
+                    "Nizamabad", "Sanga Reddy", "Sangareddy", "Mahbubnagar", "Mahabubnagar", "Medak", "Adilabad", "Ranga Reddy", "Rangareddy"]
 ANDHRA_PLACES = ["Visakhapatnam", "Vijayawada", "Guntur", "Tirupati", "Nellore", "Kurnool", "Kakinada", "Anantapur",
                  "Rajahmundry", "Gannavaram", "Ongole", "Eluru", "Srikakulam", "Kadapa", "Chittoor", "Krishna district",
                  "Godavari"]

@@ -1,0 +1,1009 @@
+dedup_key,source,doi,pmid,year,era,arms,compartments,amr_linked,openalex_matched,l1_units,l1_n,l1_first_unit,l1_method,l1_status,l2_units,l2_n,l2_status
+doi:10.7759/cureus.110590,parent,10.7759/cureus.110590,42434649,2026,2018-2026,NZ,human; food,no,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.1007/s42770-025-01825-4,parent,10.1007/s42770-025-01825-4,41604100,2026,2018-2026,ZA,food,yes,yes,Karnataka; Maharashtra; Uttar Pradesh,3,Uttar Pradesh,printed,located,Assam,1,located
+doi:10.5455/javar.2025.l911,parent,10.5455/javar.2025.l911,41069723,2025,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1007/s15010-025-02546-4,parent,10.1007/s15010-025-02546-4,40354029,2025,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1089/fpd.2024.0151,parent,10.1089/fpd.2024.0151,40266918,2026,2018-2026,ZA,human; animal,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1016/j.heliyon.2024.e36344,parent,10.1016/j.heliyon.2024.e36344,39253199,2024,2018-2026,"NA,NZ,ZA",human; food,yes,yes,Arunachal Pradesh; Assam; Delhi; Sikkim; Tripura; West Bengal,6,Delhi,printed,located,,0,none
+doi:10.4103/tp.tp_44_23,parent,10.4103/tp.tp_44_23,38444794,2024,2018-2026,NZ,human,no,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.1136/bmjpo-2022-001695,parent,10.1136/bmjpo-2022-001695,38417924,2024,2018-2026,NZ,environment,no,yes,Delhi; Telangana,2,Telangana,printed + institution,located,,0,none
+doi:10.1136/bmjpo-2022-001671,parent,10.1136/bmjpo-2022-001671,38417923,2024,2018-2026,NZ,food,no,yes,Odisha,1,Odisha,printed,located,,0,none
+doi:10.1136/bmjopen-2021-058740,parent,10.1136/bmjopen-2021-058740,35365541,2022,2018-2026,"NA,NZ,ZA",human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1016/j.micpath.2021.105313,parent,10.1016/j.micpath.2021.105313,34902538,2022,2018-2026,ZA,human; animal,yes,yes,Telangana; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.4103/ijmr.ijmr_636_21,parent,10.4103/ijmr.ijmr_636_21,33906994,2021,2018-2026,ZA,animal,yes,yes,Delhi; Maharashtra; Telangana,3,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.34172/ijhpm.2021.18,parent,10.34172/ijhpm.2021.18,33904697,2022,2018-2026,NZ,food,no,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1186/s41182-020-00247-2,parent,10.1186/s41182-020-00247-2,32684794,2020,2018-2026,NZ,human,no,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.4315/0362-028x.jfp-18-252,parent,10.4315/0362-028x.jfp-18-252,30810376,2019,2018-2026,NZ,environment,no,yes,,0,,,foreign_only,Madhya Pradesh,1,located
+doi:10.3906/sag-1804-90,parent,10.3906/sag-1804-90,30384571,2018,2018-2026,ZA,human,yes,yes,,0,,,no_institution,,0,none
+doi:10.1016/s2214-109x(18)30349-8,parent,10.1016/s2214-109x(18)30349-8,30287127,2018,2018-2026,NZ,human,no,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1186/s13756-018-0354-9,parent,10.1186/s13756-018-0354-9,29744041,2018,2018-2026,ZA,animal,yes,yes,Haryana; West Bengal,2,Haryana,printed,located,,0,none
+doi:10.1038/s41598-017-06862-0,parent,10.1038/s41598-017-06862-0,28835659,2017,2010-2017,"NA,NZ,ZA",human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1017/s0950268815001090,parent,10.1017/s0950268815001090,26041605,2016,2010-2017,NZ,human; animal,no,yes,,0,,,foreign_only,Odisha,1,located
+doi:10.1007/s12098-012-0909-3,parent,10.1007/s12098-012-0909-3,23192407,2013,2010-2017,NZ,human; environment,no,yes,Chandigarh,1,Chandigarh,printed,located,,0,none
+doi:10.1007/s12664-012-0161-9,parent,10.1007/s12664-012-0161-9,22311296,2012,2010-2017,NZ,human,no,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1186/s13063-026-09745-w,parent,10.1186/s13063-026-09745-w,42032611,2026,2018-2026,NA,unspecified,yes,yes,Delhi; Haryana,2,Delhi,printed,located,,0,none
+doi:10.4103/jgid.jgid_116_25,parent,10.4103/jgid.jgid_116_25,41958492,2026,2018-2026,NA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1371/journal.pgph.0005778,parent,10.1371/journal.pgph.0005778,41529067,2026,2018-2026,NA,human; food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1186/s12887-025-05907-y,parent,10.1186/s12887-025-05907-y,40685344,2025,2018-2026,NA,human,yes,yes,Karnataka; Odisha,2,Karnataka,printed,located,,0,none
+doi:10.3390/antibiotics13010063,parent,10.3390/antibiotics13010063,38247622,2024,2018-2026,ZA,animal; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Kerala,1,located
+doi:10.1080/07853890.2023.2291554,parent,10.1080/07853890.2023.2291554,38079515,2023,2018-2026,NA,human,yes,yes,Delhi; Maharashtra,2,Delhi,printed,located,,0,none
+doi:10.1001/jamanetworkopen.2021.36726,parent,10.1001/jamanetworkopen.2021.36726,34913980,2021,2018-2026,"NA,NZ,ZA",human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.4103/ijstd.ijstd_108_13,parent,10.4103/ijstd.ijstd_108_13,33062976,2020,2018-2026,NA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.1016/j.jctube.2020.100175,parent,10.1016/j.jctube.2020.100175,32775702,2020,2018-2026,NA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.4103/ijmr.ijmr_1048_18,parent,10.4103/ijmr.ijmr_1048_18,32719234,2020,2018-2026,NA,human,yes,yes,Delhi,1,Delhi,printed + institution,located,Delhi,1,located
+doi:10.1186/s13099-020-00371-8,parent,10.1186/s13099-020-00371-8,32655699,2020,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1080/19490976.2020.1752605,parent,10.1080/19490976.2020.1752605,32459982,2020,2018-2026,"NA,NZ,ZA",human,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1186/s13063-019-3829-y,parent,10.1186/s13063-019-3829-y,31931848,2020,2018-2026,"NA,NZ,ZA",human,yes,yes,,0,,,no_institution,,0,none
+doi:10.4103/picr.picr_165_17,parent,10.4103/picr.picr_165_17,30319946,2018,2018-2026,NA,human,yes,yes,Gujarat,1,Gujarat,printed,located,Andhra Pradesh; Gujarat; Maharashtra,3,located
+doi:10.1371/journal.pmed.1002408,parent,10.1371/journal.pmed.1002408,29069076,2017,2010-2017,"NA,NZ,ZA",human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.5588/pha.16.0055,parent,10.5588/pha.16.0055,28775941,2017,2010-2017,NA,human,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.5588/pha.17.0013,parent,10.5588/pha.17.0013,28695084,2017,2010-2017,NA,human,yes,yes,Delhi; Karnataka,2,Delhi,printed,located,Maharashtra,1,located
+doi:10.1093/jpids/piu072,parent,10.1093/jpids/piu072,26407438,2015,2010-2017,NA,human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1016/j.jpeds.2015.08.015,parent,10.1016/j.jpeds.2015.08.015,26372535,2015,2010-2017,NA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.7759/cureus.113559,parent,10.7759/cureus.113559,42667000,2026,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.3390/idr18040088,parent,10.3390/idr18040088,42645812,2026,2018-2026,ZA,human; animal,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.7759/cureus.113008,parent,10.7759/cureus.113008,42621584,2026,2018-2026,ZA,human,yes,yes,Odisha,1,Odisha,printed,located,,0,none
+doi:10.1016/j.cmi.2026.08.007,parent,10.1016/j.cmi.2026.08.007,42601018,2026,2018-2026,ZA,unspecified,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1016/j.ijmmb.2026.101248,parent,10.1016/j.ijmmb.2026.101248,42575446,2026,2018-2026,ZA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1038/s41598-026-36690-0,parent,10.1038/s41598-026-36690-0,42552315,2026,2018-2026,ZA,animal; environment,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1016/j.tvjl.2026.106792,parent,10.1016/j.tvjl.2026.106792,42492655,2026,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.1007/s00203-026-05026-x,parent,10.1007/s00203-026-05026-x,42479250,2026,2018-2026,ZA,food,yes,yes,Andhra Pradesh; Telangana,2,Andhra Pradesh,printed,located,,0,none
+doi:10.3389/fmicb.2026.1837537,parent,10.3389/fmicb.2026.1837537,42445493,2026,2018-2026,ZA,human,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1177/15353141261466779,parent,10.1177/15353141261466779,42390442,2026,2018-2026,ZA,human; animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.1128/mbio.01142-26,parent,10.1128/mbio.01142-26,42378013,2026,2018-2026,ZA,environment,yes,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.3389/fmicb.2026.1851580,parent,10.3389/fmicb.2026.1851580,42369544,2026,2018-2026,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.ijmmb.2026.101181,parent,10.1016/j.ijmmb.2026.101181,42364909,2026,2018-2026,ZA,animal; food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1371/journal.pone.0350919,parent,10.1371/journal.pone.0350919,42302013,2026,2018-2026,ZA,animal; food; environment,yes,yes,Delhi; Maharashtra,2,Maharashtra,printed,located,,0,none
+doi:10.3389/fmicb.2026.1836952,parent,10.3389/fmicb.2026.1836952,42293525,2026,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1007/s13205-026-04849-1,parent,10.1007/s13205-026-04849-1,42179933,2026,2018-2026,ZA,animal; food,yes,yes,Bihar; Uttar Pradesh,2,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.1136/bmjopen-2025-112630,parent,10.1136/bmjopen-2025-112630,42129993,2026,2018-2026,ZA,human; animal; environment,yes,yes,Delhi; Madhya Pradesh; Maharashtra; Tamil Nadu; Uttar Pradesh,5,Maharashtra,printed,located,Tamil Nadu,1,located
+doi:10.1007/s42770-026-01913-z,parent,10.1007/s42770-026-01913-z,42113384,2026,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh; West Bengal,2,West Bengal,printed,located,West Bengal,1,located
+doi:10.1007/s11259-026-11250-z,parent,10.1007/s11259-026-11250-z,42095977,2026,2018-2026,ZA,human; animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.1155/ijfo/8152167,parent,10.1155/ijfo/8152167,42064423,2026,2018-2026,ZA,animal; food,yes,yes,Karnataka; Telangana,2,Karnataka,printed,located,Karnataka,1,located
+doi:10.1016/j.ijmmb.2026.101129,parent,10.1016/j.ijmmb.2026.101129,42061614,2026,2018-2026,ZA,human; animal; environment,yes,yes,Chandigarh,1,Chandigarh,printed,located,,0,none
+doi:10.1007/s42770-026-01950-8,parent,10.1007/s42770-026-01950-8,42053711,2026,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.2147/idr.s581658,parent,10.2147/idr.s581658,42016368,2026,2018-2026,ZA,unspecified,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1371/journal.pntd.0014206,parent,10.1371/journal.pntd.0014206,41990105,2026,2018-2026,ZA,human,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1007/s11033-026-11786-y,parent,10.1007/s11033-026-11786-y,41989674,2026,2018-2026,ZA,human; animal,yes,yes,Punjab; Uttar Pradesh,2,Punjab,printed,located,Punjab,1,located
+doi:10.1128/msphere.00586-25,parent,10.1128/msphere.00586-25,41972769,2026,2018-2026,ZA,animal; environment,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.7759/cureus.104585,parent,10.7759/cureus.104585,41939541,2026,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.1016/j.onehlt.2026.101391,parent,10.1016/j.onehlt.2026.101391,41938088,2026,2018-2026,ZA,food,yes,yes,Delhi; Haryana; Karnataka; West Bengal,4,Karnataka,printed,located,Assam; Haryana,2,located
+doi:10.1007/s13205-026-04766-3,parent,10.1007/s13205-026-04766-3,41929573,2026,2018-2026,ZA,human; animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.3390/antibiotics15030256,parent,10.3390/antibiotics15030256,41892418,2026,2018-2026,ZA,human; animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1111/apm.70186,parent,10.1111/apm.70186,41825865,2026,2018-2026,ZA,animal,yes,yes,Andhra Pradesh; Karnataka; Tamil Nadu,3,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.3389/fmicb.2026.1748367,parent,10.3389/fmicb.2026.1748367,41788325,2026,2018-2026,ZA,animal; food,yes,yes,Jammu and Kashmir and Ladakh; Uttarakhand,2,Uttarakhand,printed,located,Uttarakhand,1,located
+doi:10.1016/j.micpath.2026.108317,parent,10.1016/j.micpath.2026.108317,41690648,2026,2018-2026,ZA,human,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.3389/fvets.2025.1699509,parent,10.3389/fvets.2025.1699509,41684721,2025,2018-2026,"NA,NZ,ZA",animal; environment,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.7759/cureus.100797,parent,10.7759/cureus.100797,41658794,2026,2018-2026,ZA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.3389/fmicb.2025.1753559,parent,10.3389/fmicb.2025.1753559,41657994,2025,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.ijbiomac.2026.150754,parent,10.1016/j.ijbiomac.2026.150754,41655932,2026,2018-2026,ZA,food,yes,yes,Madhya Pradesh; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1038/s41598-026-38232-0,parent,10.1038/s41598-026-38232-0,41644621,2026,2018-2026,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.ijmmb.2026.101074,parent,10.1016/j.ijmmb.2026.101074,41643898,2026,2018-2026,ZA,human,yes,yes,Delhi; Rajasthan,2,Delhi,printed,located,Delhi,1,located
+doi:10.3389/fmicb.2025.1708233,parent,10.3389/fmicb.2025.1708233,41561023,2025,2018-2026,ZA,human; environment,yes,yes,Arunachal Pradesh; Assam; Delhi; Sikkim; Tripura; West Bengal,6,West Bengal,printed,located,,0,none
+doi:10.1016/j.micpath.2025.108259,parent,10.1016/j.micpath.2025.108259,41443526,2026,2018-2026,ZA,human; animal,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.1007/s42770-025-01853-0,parent,10.1007/s42770-025-01853-0,41436704,2025,2018-2026,ZA,food,yes,yes,Delhi; Sikkim; West Bengal,3,Sikkim,printed,located,Sikkim,1,located
+doi:10.1007/s12088-024-01335-1,parent,10.1007/s12088-024-01335-1,41424904,2025,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.3389/fmicb.2025.1685068,parent,10.3389/fmicb.2025.1685068,41415828,2025,2018-2026,ZA,unspecified,yes,yes,Delhi; Karnataka; Kerala; Maharashtra; Tamil Nadu,5,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.scitotenv.2025.181194,parent,10.1016/j.scitotenv.2025.181194,41411789,2026,2018-2026,ZA,animal; environment,yes,yes,Andhra Pradesh; Haryana; Karnataka; Odisha; Tamil Nadu,5,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.onehlt.2025.101192,parent,10.1016/j.onehlt.2025.101192,41393046,2025,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.1007/s11259-025-10995-3,parent,10.1007/s11259-025-10995-3,41345815,2025,2018-2026,ZA,human; animal,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.1007/s00284-025-04621-3,parent,10.1007/s00284-025-04621-3,41324717,2025,2018-2026,ZA,unspecified,yes,yes,Karnataka; Kerala; Uttar Pradesh,3,Uttar Pradesh,printed,located,,0,none
+doi:10.1038/s41598-025-26316-2,parent,10.1038/s41598-025-26316-2,41309717,2025,2018-2026,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.22099/ijvr.2025.51659.7682,parent,10.22099/ijvr.2025.51659.7682,41282972,2025,2018-2026,ZA,human; animal,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.59556/japi.73.1248,parent,10.59556/japi.73.1248,41277208,2025,2018-2026,ZA,human; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Himachal Pradesh,1,located
+doi:10.3389/fvets.2025.1672628,parent,10.3389/fvets.2025.1672628,41246263,2025,2018-2026,ZA,animal; food,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1111/apm.70089,parent,10.1111/apm.70089,41221705,2025,2018-2026,ZA,human; animal; food; environment,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1007/s12088-024-01394-4,parent,10.1007/s12088-024-01394-4,41180882,2025,2018-2026,ZA,human,yes,yes,Himachal Pradesh; Punjab,2,Himachal Pradesh,printed,located,,0,none
+doi:10.1177/20499361251389056,parent,10.1177/20499361251389056,41180260,2025,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.1186/s42522-025-00174-4,parent,10.1186/s42522-025-00174-4,41137106,2025,2018-2026,ZA,human; food,yes,yes,Delhi; Sikkim; West Bengal,3,Delhi,printed,located,Sikkim,1,located
+doi:10.1038/s41598-025-20611-8,parent,10.1038/s41598-025-20611-8,41120628,2025,2018-2026,ZA,food,yes,yes,Tripura,1,Tripura,printed,located,,0,none
+doi:10.1186/s12879-025-11679-8,parent,10.1186/s12879-025-11679-8,41068693,2025,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1007/s10096-025-05253-y,parent,10.1007/s10096-025-05253-y,41051634,2026,2018-2026,ZA,animal; food,yes,yes,Karnataka; Kerala; Puducherry; Tamil Nadu; Telangana,5,Karnataka,printed,located,,0,none
+doi:10.1016/j.micpath.2025.108079,parent,10.1016/j.micpath.2025.108079,41038457,2025,2018-2026,ZA,animal,yes,yes,Tamil Nadu; Telangana; Uttar Pradesh,3,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.3389/fmicb.2025.1658029,parent,10.3389/fmicb.2025.1658029,41030547,2025,2018-2026,ZA,unspecified,yes,yes,Chandigarh,1,Chandigarh,printed,located,Himachal Pradesh,1,located
+doi:10.1038/s41598-025-16864-y,parent,10.1038/s41598-025-16864-y,40998902,2025,2018-2026,ZA,animal; environment,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.1016/j.scitotenv.2025.180431,parent,10.1016/j.scitotenv.2025.180431,40976076,2025,2018-2026,ZA,animal; environment,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1007/s42770-025-01791-x,parent,10.1007/s42770-025-01791-x,40956556,2025,2018-2026,ZA,food; environment,yes,yes,Meghalaya; Nagaland,2,Meghalaya,printed,located,,0,none
+doi:10.2174/0118715265382823250818113104,parent,10.2174/0118715265382823250818113104,40916430,2026,2018-2026,ZA,human,yes,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.3389/fmicb.2025.1640369,parent,10.3389/fmicb.2025.1640369,40873707,2025,2018-2026,ZA,environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.1007/s00284-025-04416-6,parent,10.1007/s00284-025-04416-6,40778947,2025,2018-2026,ZA,animal; food,yes,yes,Puducherry,1,Puducherry,printed,located,,0,none
+doi:10.1038/s41598-025-13369-6,parent,10.1038/s41598-025-13369-6,40750650,2025,2018-2026,ZA,human; animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.1016/j.jgar.2025.07.013,parent,10.1016/j.jgar.2025.07.013,40716705,2025,2018-2026,ZA,human; animal,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.1371/journal.pntd.0013211,parent,10.1371/journal.pntd.0013211,40627640,2025,2018-2026,ZA,human; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.micpath.2025.107851,parent,10.1016/j.micpath.2025.107851,40602446,2025,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.3389/fvets.2025.1553468,parent,10.3389/fvets.2025.1553468,40599327,2025,2018-2026,ZA,human; animal; food; environment,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1080/09603123.2025.2514597,parent,10.1080/09603123.2025.2514597,40459972,2026,2018-2026,ZA,environment,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1007/s00294-025-01318-9,parent,10.1007/s00294-025-01318-9,40448711,2025,2018-2026,ZA,human,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.1128/spectrum.02540-24,parent,10.1128/spectrum.02540-24,40422861,2025,2018-2026,ZA,unspecified,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.1016/j.micpath.2025.107686,parent,10.1016/j.micpath.2025.107686,40349994,2025,2018-2026,ZA,human,yes,yes,Delhi; Jharkhand; Karnataka; Uttarakhand,4,Delhi,printed,located,Uttarakhand,1,located
+doi:10.3389/fcimb.2025.1549523,parent,10.3389/fcimb.2025.1549523,40330015,2025,2018-2026,ZA,human; animal; food,yes,yes,Karnataka; Kerala,2,Karnataka,printed,located,,0,none
+doi:10.1016/j.micpath.2025.107601,parent,10.1016/j.micpath.2025.107601,40280504,2025,2018-2026,ZA,animal; environment,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.1016/j.prevetmed.2025.106534,parent,10.1016/j.prevetmed.2025.106534,40273740,2025,2018-2026,ZA,human; animal; food,yes,yes,Gujarat; Tamil Nadu; West Bengal,3,West Bengal,printed,located,,0,none
+doi:10.1128/spectrum.00875-24,parent,10.1128/spectrum.00875-24,40208005,2025,2018-2026,ZA,environment,yes,yes,Gujarat; Maharashtra; Tamil Nadu; Telangana,4,Tamil Nadu,printed + institution,located,Gujarat,1,located
+doi:10.1016/j.micpath.2025.107530,parent,10.1016/j.micpath.2025.107530,40187581,2025,2018-2026,ZA,food,yes,yes,Bihar; Kerala; Maharashtra,3,Maharashtra,printed,located,,0,none
+doi:10.3389/fmed.2025.1513974,parent,10.3389/fmed.2025.1513974,40177284,2025,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.12834/vetit.3561.26916.3,parent,10.12834/vetit.3561.26916.3,40099653,2025,2018-2026,ZA,environment,yes,yes,Uttarakhand,1,Uttarakhand,institution,located,Uttarakhand,1,located
+doi:10.1016/j.meegid.2025.105736,parent,10.1016/j.meegid.2025.105736,40057151,2025,2018-2026,ZA,human,yes,yes,Delhi; Tamil Nadu; West Bengal,3,West Bengal,printed,located,,0,none
+doi:10.1016/j.prevetmed.2025.106497,parent,10.1016/j.prevetmed.2025.106497,40056564,2025,2018-2026,ZA,human; animal; food; environment,yes,yes,Uttarakhand,1,Uttarakhand,printed,located,,0,none
+doi:10.3390/foods14040555,parent,10.3390/foods14040555,40001999,2025,2018-2026,ZA,food,yes,yes,Delhi; Uttar Pradesh,2,Delhi,printed,located,,0,none
+doi:10.1038/s41598-025-90761-2,parent,10.1038/s41598-025-90761-2,39984597,2025,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.3389/fcimb.2024.1517125,parent,10.3389/fcimb.2024.1517125,39902187,2024,2018-2026,ZA,animal; food,yes,yes,Andhra Pradesh; Karnataka; Kerala; Punjab; Tamil Nadu,5,Kerala,printed,located,,0,none
+doi:10.1016/j.micpath.2025.107309,parent,10.1016/j.micpath.2025.107309,39842734,2025,2018-2026,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.1093/lambio/ovaf003,parent,10.1093/lambio/ovaf003,39825645,2025,2018-2026,ZA,animal; food,yes,yes,Andaman and Nicobar Islands; West Bengal,2,Andaman and Nicobar Islands,printed,located,Andaman and Nicobar Islands,1,located
+doi:10.1007/s11356-025-35921-7,parent,10.1007/s11356-025-35921-7,39820970,2025,2018-2026,ZA,animal; food; environment,yes,yes,Delhi; Himachal Pradesh; Uttar Pradesh,3,Delhi,printed,located,,0,none
+doi:10.1371/journal.pone.0314090,parent,10.1371/journal.pone.0314090,39787160,2025,2018-2026,ZA,animal; food,yes,yes,Gujarat; Tamil Nadu; West Bengal,3,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.jfp.2025.100449,parent,10.1016/j.jfp.2025.100449,39778680,2025,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.1007/s00284-024-04020-0,parent,10.1007/s00284-024-04020-0,39692784,2024,2018-2026,ZA,animal; food; environment,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1007/s12088-024-01241-6,parent,10.1007/s12088-024-01241-6,39678965,2024,2018-2026,ZA,animal; food,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+doi:10.25259/ijmr_1382_2024,parent,10.25259/ijmr_1382_2024,39632634,2024,2018-2026,ZA,human; environment,yes,yes,Gujarat; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.1128/aac.01108-24,parent,10.1128/aac.01108-24,39629976,2025,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1093/jacamr/dlae190,parent,10.1093/jacamr/dlae190,39600875,2024,2018-2026,ZA,unspecified,yes,yes,Gujarat; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1007/s44197-024-00323-4,parent,10.1007/s44197-024-00323-4,39531180,2024,2018-2026,ZA,human; animal; environment,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1177/11786302241296694,parent,10.1177/11786302241296694,39483680,2024,2018-2026,ZA,animal; food; environment,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.1089/fpd.2024.0087,parent,10.1089/fpd.2024.0087,39466052,2025,2018-2026,ZA,human; animal; food; environment,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1089/fpd.2024.0076,parent,10.1089/fpd.2024.0076,39463274,2025,2018-2026,ZA,human; animal; food; environment,yes,yes,Punjab; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.1016/j.micpath.2024.107076,parent,10.1016/j.micpath.2024.107076,39454806,2024,2018-2026,ZA,food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.1016/j.cimid.2024.102255,parent,10.1016/j.cimid.2024.102255,39432940,2024,2018-2026,ZA,animal; food,yes,yes,Telangana,1,Telangana,printed,located,Kerala; Telangana,2,located
+doi:10.2196/56469,parent,10.2196/56469,39432901,2024,2018-2026,ZA,human; animal,yes,yes,Assam; Delhi; Manipur; Mizoram; Sikkim; Tripura; West Bengal,7,Delhi,printed,located,Arunachal Pradesh; Assam; Manipur; Meghalaya; Mizoram; Nagaland; Sikkim; Tripura,8,multi_state
+doi:10.3389/fmicb.2024.1474957,parent,10.3389/fmicb.2024.1474957,39430107,2024,2018-2026,ZA,unspecified,yes,yes,Karnataka; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.1016/j.gene.2024.148991,parent,10.1016/j.gene.2024.148991,39389327,2025,2018-2026,ZA,environment,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1038/s41598-024-73904-9,parent,10.1038/s41598-024-73904-9,39379477,2024,2018-2026,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.onehlt.2024.100892,parent,10.1016/j.onehlt.2024.100892,39345727,2024,2018-2026,ZA,human; animal; food,yes,yes,Chandigarh,1,Chandigarh,printed,located,Chandigarh; Haryana; Himachal Pradesh; Punjab; Rajasthan; Uttarakhand,6,multi_state
+doi:10.1007/s12088-023-01151-z,parent,10.1007/s12088-023-01151-z,39282198,2024,2018-2026,ZA,human; animal; environment,yes,yes,Andhra Pradesh; Assam; Gujarat; Haryana; West Bengal,5,West Bengal,printed,located,Assam; West Bengal,2,located
+doi:10.1007/s12088-023-01132-2,parent,10.1007/s12088-023-01132-2,39282195,2024,2018-2026,ZA,animal,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.1016/j.micpath.2024.106936,parent,10.1016/j.micpath.2024.106936,39270756,2024,2018-2026,ZA,food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.3389/fvets.2024.1411160,parent,10.3389/fvets.2024.1411160,39257636,2024,2018-2026,ZA,human; animal; food,yes,yes,Delhi; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.3389/fpubh.2024.1418221,parent,10.3389/fpubh.2024.1418221,39175895,2024,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1007/s00284-024-03826-2,parent,10.1007/s00284-024-03826-2,39105865,2024,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1155/2024/6620871,parent,10.1155/2024/6620871,39045390,2024,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.1016/j.onehlt.2024.100677,parent,10.1016/j.onehlt.2024.100677,39010970,2024,2018-2026,ZA,human; animal; food,yes,yes,Chandigarh; Punjab,2,Chandigarh,printed,located,,0,none
+doi:10.1038/s42003-024-06451-8,parent,10.1038/s42003-024-06451-8,38942806,2024,2018-2026,ZA,unspecified,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1016/j.scitotenv.2024.174286,parent,10.1016/j.scitotenv.2024.174286,38942301,2024,2018-2026,ZA,animal; environment,yes,yes,Andhra Pradesh; Tamil Nadu,2,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.1016/j.jfp.2024.100308,parent,10.1016/j.jfp.2024.100308,38815809,2024,2018-2026,ZA,human; animal; food,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed + institution,located,,0,none
+doi:10.1016/j.micpath.2024.106710,parent,10.1016/j.micpath.2024.106710,38801865,2024,2018-2026,ZA,animal; environment,yes,yes,Delhi; Mizoram; West Bengal,3,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.onehlt.2024.100759,parent,10.1016/j.onehlt.2024.100759,38784598,2024,2018-2026,ZA,unspecified,yes,yes,Puducherry,1,Puducherry,printed,located,Puducherry,1,located
+doi:10.1093/trstmh/trae033,parent,10.1093/trstmh/trae033,38768316,2024,2018-2026,ZA,unspecified,yes,yes,Puducherry,1,Puducherry,printed,located,Puducherry,1,located
+doi:10.1016/j.actatropica.2024.107258,parent,10.1016/j.actatropica.2024.107258,38759830,2024,2018-2026,ZA,food; environment,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,Himachal Pradesh,1,located
+doi:10.3390/microorganisms12040723,parent,10.3390/microorganisms12040723,38674667,2024,2018-2026,ZA,environment,yes,yes,Karnataka; Odisha; West Bengal,3,Odisha,printed,located,,0,none
+doi:10.1016/j.onehlt.2024.100700,parent,10.1016/j.onehlt.2024.100700,38516289,2024,2018-2026,ZA,animal,yes,yes,Assam; Delhi; Karnataka,3,Karnataka,printed,located,Assam; Karnataka,2,located
+doi:10.1016/j.envres.2024.118556,parent,10.1016/j.envres.2024.118556,38503380,2024,2018-2026,ZA,environment,yes,yes,Karnataka; Telangana; Uttar Pradesh,3,Karnataka,printed,located,,0,none
+doi:10.1007/s13205-024-03950-7,parent,10.1007/s13205-024-03950-7,38476645,2024,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh; Uttarakhand,2,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.1007/s11033-024-09354-3,parent,10.1007/s11033-024-09354-3,38456953,2024,2018-2026,ZA,human; animal,yes,yes,Assam; Karnataka,2,Karnataka,printed,located,,0,none
+doi:10.1007/s11250-024-03932-0,parent,10.1007/s11250-024-03932-0,38430331,2024,2018-2026,ZA,animal; food,yes,yes,Rajasthan,1,Rajasthan,printed,located,,0,none
+doi:10.1371/journal.pcbi.1011375,parent,10.1371/journal.pcbi.1011375,38381804,2024,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.3389/fpubh.2024.1296382,parent,10.3389/fpubh.2024.1296382,38362213,2024,2018-2026,ZA,human; animal,yes,yes,Delhi; Odisha,2,Odisha,printed,located,Odisha,1,located
+doi:10.1186/s12889-024-18007-w,parent,10.1186/s12889-024-18007-w,38347565,2024,2018-2026,"NA,NZ,ZA",human; animal; food,yes,yes,Arunachal Pradesh; Assam; Delhi; Sikkim; Tripura; West Bengal,6,Delhi,printed,located,Arunachal Pradesh; Assam; Manipur; Meghalaya; Mizoram; Nagaland; Sikkim; Tripura,8,multi_state
+doi:10.1007/s42770-024-01252-x,parent,10.1007/s42770-024-01252-x,38233640,2024,2018-2026,ZA,animal,yes,yes,Jammu and Kashmir and Ladakh; Punjab; Uttar Pradesh,3,Uttar Pradesh,printed,located,,0,none
+doi:10.1016/j.jenvman.2023.119938,parent,10.1016/j.jenvman.2023.119938,38171124,2024,2018-2026,ZA,environment,yes,yes,Delhi; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.2166/wh.2023.206,parent,10.2166/wh.2023.206,38153717,2023,2018-2026,ZA,food,yes,yes,Kerala; Telangana,2,Kerala,printed,located,Andhra Pradesh,1,located
+doi:10.3390/antibiotics12121718,parent,10.3390/antibiotics12121718,38136752,2023,2018-2026,ZA,animal; food,yes,yes,Delhi; Rajasthan; Uttar Pradesh,3,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.7759/cureus.46699,parent,10.7759/cureus.46699,38021876,2023,2018-2026,ZA,human; food; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.3390/foods12224185,parent,10.3390/foods12224185,38002242,2023,2018-2026,ZA,human; animal; food; environment,yes,yes,Meghalaya,1,Meghalaya,printed,located,Meghalaya,1,located
+doi:10.1016/j.ijmmb.2023.100448,parent,10.1016/j.ijmmb.2023.100448,37945130,2023,2018-2026,ZA,human,yes,yes,Delhi; Uttar Pradesh,2,Delhi,printed,located,,0,none
+doi:10.1186/s12866-023-03024-3,parent,10.1186/s12866-023-03024-3,37923998,2023,2018-2026,ZA,human; animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.1099/acmi.0.000627.v3,parent,10.1099/acmi.0.000627.v3,37841096,2023,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed + institution,located,,0,none
+doi:10.1016/j.heliyon.2023.e20059,parent,10.1016/j.heliyon.2023.e20059,37809422,2023,2018-2026,ZA,animal,yes,yes,Meghalaya,1,Meghalaya,printed,located,,0,none
+doi:10.3390/antibiotics12091449,parent,10.3390/antibiotics12091449,37760745,2023,2018-2026,ZA,animal; food,yes,yes,Delhi; Haryana; Karnataka; West Bengal,4,Karnataka,printed,located,Assam; Haryana,2,located
+doi:10.1089/fpd.2023.0050,parent,10.1089/fpd.2023.0050,37722022,2023,2018-2026,ZA,animal; food,yes,yes,Karnataka; Meghalaya; Tamil Nadu,3,Tamil Nadu,printed,located,,0,none
+doi:10.7554/elife.85867,parent,10.7554/elife.85867,37697804,2023,2018-2026,ZA,environment,yes,yes,Andhra Pradesh; Assam; Bihar; Chandigarh; Delhi; Himachal Pradesh; Karnataka; Maharashtra; Punjab; Tamil Nadu; West Bengal,11,Himachal Pradesh,printed,located,,0,none
+doi:10.1016/j.gene.2023.147786,parent,10.1016/j.gene.2023.147786,37689220,2023,2018-2026,ZA,animal,yes,yes,Assam; Uttarakhand; West Bengal,3,Assam,printed,located,West Bengal,1,located
+doi:10.4103/jfmpc.jfmpc_1543_22,parent,10.4103/jfmpc.jfmpc_1543_22,37636194,2023,2018-2026,ZA,human; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,Rajasthan,1,located
+doi:10.1007/s10661-023-11569-z,parent,10.1007/s10661-023-11569-z,37530878,2023,2018-2026,ZA,environment,yes,yes,Uttar Pradesh; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.1128/mbio.01179-23,parent,10.1128/mbio.01179-23,37504577,2023,2018-2026,ZA,environment,yes,yes,Delhi; Maharashtra; West Bengal,3,Maharashtra,printed,located,,0,none
+doi:10.18502/ijm.v15i2.12475,parent,10.18502/ijm.v15i2.12475,37193235,2023,2018-2026,ZA,human,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.5455/javar.2023.j648,parent,10.5455/javar.2023.j648,37155547,2023,2018-2026,ZA,animal; food,yes,yes,Odisha,1,Odisha,printed,located,,0,none
+doi:10.1007/s11274-023-03607-2,parent,10.1007/s11274-023-03607-2,37067651,2023,2018-2026,ZA,environment,yes,yes,Madhya Pradesh; Uttar Pradesh,2,Madhya Pradesh,printed,located,,0,none
+doi:10.3389/fvets.2023.1089307,parent,10.3389/fvets.2023.1089307,37065232,2023,2018-2026,ZA,animal,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1007/s10661-023-11083-2,parent,10.1007/s10661-023-11083-2,37022504,2023,2018-2026,ZA,environment,yes,yes,Andhra Pradesh; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.3390/pathogens12020344,parent,10.3390/pathogens12020344,36839616,2023,2018-2026,ZA,animal; food,yes,yes,Delhi; Haryana; Karnataka; West Bengal,4,Karnataka,printed,located,Assam; Haryana,2,located
+doi:10.1099/mgen.0.000914,parent,10.1099/mgen.0.000914,36748526,2023,2018-2026,ZA,unspecified,yes,yes,Chandigarh; Gujarat,2,Chandigarh,printed,located,,0,none
+doi:10.1016/j.gene.2023.147248,parent,10.1016/j.gene.2023.147248,36738898,2023,2018-2026,ZA,human,yes,yes,Odisha,1,Odisha,printed + institution,located,Odisha,1,located
+doi:10.1371/journal.pone.0281188,parent,10.1371/journal.pone.0281188,36730354,2023,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1186/s12864-022-09090-7,parent,10.1186/s12864-022-09090-7,36698060,2023,2018-2026,ZA,human; animal,yes,yes,Karnataka; Tamil Nadu; Telangana,3,Tamil Nadu,printed,located,,0,none
+doi:10.3389/fvets.2022.1075133,parent,10.3389/fvets.2022.1075133,36686169,2022,2018-2026,ZA,animal,yes,yes,Andaman and Nicobar Islands; Mizoram; West Bengal,3,Andaman and Nicobar Islands,printed,located,Andaman and Nicobar Islands,1,located
+doi:10.1556/030.2022.01900,parent,10.1556/030.2022.01900,36370369,2022,2018-2026,ZA,human,yes,yes,Karnataka; Tamil Nadu,2,Karnataka,printed,located,,0,none
+doi:10.3389/fmicb.2022.996214,parent,10.3389/fmicb.2022.996214,36312963,2022,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.3390/antibiotics11101344,parent,10.3390/antibiotics11101344,36290002,2022,2018-2026,ZA,animal,yes,yes,Uttar Pradesh; West Bengal,2,West Bengal,printed,located,West Bengal,1,located
+doi:10.3390/antibiotics11101342,parent,10.3390/antibiotics11101342,36290000,2022,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.3390/antibiotics11101308,parent,10.3390/antibiotics11101308,36289966,2022,2018-2026,ZA,human,yes,yes,Uttar Pradesh; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.1016/j.micpath.2022.105830,parent,10.1016/j.micpath.2022.105830,36272684,2022,2018-2026,ZA,animal; food,yes,yes,Haryana; Uttar Pradesh,2,Haryana,printed,located,,0,none
+doi:10.1007/s10661-022-10630-7,parent,10.1007/s10661-022-10630-7,36269439,2022,2018-2026,ZA,human; animal; environment,yes,yes,Karnataka; Telangana,2,Karnataka,printed,located,,0,none
+doi:10.1016/j.idnow.2022.09.023,parent,10.1016/j.idnow.2022.09.023,36241158,2023,2018-2026,ZA,unspecified,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.3390/antibiotics11091229,parent,10.3390/antibiotics11091229,36140008,2022,2018-2026,ZA,human; animal,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.4103/jfmpc.jfmpc_1976_21,parent,10.4103/jfmpc.jfmpc_1976_21,36119327,2022,2018-2026,ZA,human; environment,yes,yes,Punjab; Rajasthan,2,Punjab,printed,located,Rajasthan,1,located
+doi:10.22099/ijvr.2022.42199.6135,parent,10.22099/ijvr.2022.42199.6135,36118609,2022,2018-2026,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.1016/j.anaerobe.2022.102639,parent,10.1016/j.anaerobe.2022.102639,36108893,2022,2018-2026,ZA,animal; food; environment,yes,yes,Kerala; Punjab,2,Punjab,printed,located,,0,none
+doi:10.1111/lam.13821,parent,10.1111/lam.13821,36038146,2022,2018-2026,ZA,food,yes,yes,Chhattisgarh,1,Chhattisgarh,printed,located,Chhattisgarh,1,located
+doi:10.1016/j.micpath.2022.105700,parent,10.1016/j.micpath.2022.105700,35934203,2022,2018-2026,ZA,human; animal,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.1016/j.anaerobe.2022.102618,parent,10.1016/j.anaerobe.2022.102618,35933078,2022,2018-2026,ZA,human; animal,yes,yes,Madhya Pradesh; Maharashtra; Meghalaya,3,Meghalaya,printed,located,Meghalaya,1,located
+doi:10.3389/fpubh.2022.837594,parent,10.3389/fpubh.2022.837594,35784225,2022,2018-2026,ZA,animal,yes,yes,Haryana; Karnataka; West Bengal,3,Karnataka,printed,located,Assam; Haryana; Karnataka; West Bengal,4,located
+doi:10.1186/s13099-022-00498-w,parent,10.1186/s13099-022-00498-w,35765034,2022,2018-2026,ZA,human,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.1016/j.ijregi.2021.09.006,parent,10.1016/j.ijregi.2021.09.006,35757827,2021,2018-2026,ZA,human; environment,yes,yes,Delhi; Tamil Nadu,2,Delhi,printed,located,Tamil Nadu,1,located
+doi:10.1016/s2666-5247(22)00093-3,parent,10.1016/s2666-5247(22)00093-3,35750070,2022,2018-2026,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.3389/fvets.2022.864813,parent,10.3389/fvets.2022.864813,35558894,2022,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,Assam,1,located
+doi:10.1016/j.ijmmb.2022.04.001,parent,10.1016/j.ijmmb.2022.04.001,35483998,2022,2018-2026,ZA,human,yes,yes,Andhra Pradesh; Delhi; Uttar Pradesh,3,Andhra Pradesh,printed,located,,0,none
+doi:10.3390/microorganisms10040833,parent,10.3390/microorganisms10040833,35456882,2022,2018-2026,ZA,human; animal,yes,yes,Karnataka; Telangana,2,Telangana,printed,located,,0,none
+doi:10.3389/fpubh.2022.861888,parent,10.3389/fpubh.2022.861888,35444983,2022,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1016/j.cimid.2022.101799,parent,10.1016/j.cimid.2022.101799,35397469,2022,2018-2026,ZA,human; animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1016/j.gene.2022.146452,parent,10.1016/j.gene.2022.146452,35339640,2022,2018-2026,ZA,animal,yes,yes,Karnataka; Uttar Pradesh,2,Karnataka,printed,located,,0,none
+doi:10.1111/jam.15548,parent,10.1111/jam.15548,35338762,2022,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1093/infdis/jiab144,parent,10.1093/infdis/jiab144,35238369,2021,2018-2026,ZA,unspecified,yes,yes,Andhra Pradesh; Assam; Bihar; Chandigarh; Delhi; Himachal Pradesh; Karnataka; Maharashtra; Punjab; Tamil Nadu; West Bengal,11,Tamil Nadu,printed,located,,0,none
+doi:10.1007/s11259-021-09881-5,parent,10.1007/s11259-021-09881-5,35112272,2022,2018-2026,ZA,animal; environment,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.1038/s41429-022-00502-0,parent,10.1038/s41429-022-00502-0,35079146,2022,2018-2026,ZA,food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1128/mra.00978-21,parent,10.1128/mra.00978-21,35023782,2022,2018-2026,ZA,animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.3390/antibiotics10121433,parent,10.3390/antibiotics10121433,34943645,2021,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1002/wer.1678,parent,10.1002/wer.1678,34907618,2022,2018-2026,ZA,food; environment,yes,yes,Uttar Pradesh; West Bengal,2,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.marpolbul.2021.113123,parent,10.1016/j.marpolbul.2021.113123,34872749,2022,2018-2026,ZA,environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.cimid.2021.101719,parent,10.1016/j.cimid.2021.101719,34847457,2022,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.3390/ijerph182212089,parent,10.3390/ijerph182212089,34831844,2021,2018-2026,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1007/s11356-021-16700-6,parent,10.1007/s11356-021-16700-6,34757556,2023,2018-2026,ZA,animal; food; environment,yes,yes,Delhi; Himachal Pradesh,2,Delhi,printed,located,Madhya Pradesh; Uttar Pradesh,2,located
+doi:10.1007/s44197-021-00008-2,parent,10.1007/s44197-021-00008-2,34734384,2021,2018-2026,ZA,unspecified,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1155/2021/6398838,parent,10.1155/2021/6398838,34671452,2021,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1093/cid/ciab897,parent,10.1093/cid/ciab897,34626469,2022,2018-2026,ZA,unspecified,yes,yes,Karnataka; Maharashtra,2,Karnataka,printed,located,,0,none
+doi:10.1111/lam.13581,parent,10.1111/lam.13581,34618368,2022,2018-2026,ZA,human; animal; food,yes,yes,Mizoram; Puducherry; West Bengal,3,West Bengal,printed,located,West Bengal,1,located
+doi:10.1371/journal.pone.0255612,parent,10.1371/journal.pone.0255612,34411120,2021,2018-2026,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.2166/wh.2021.085,parent,10.2166/wh.2021.085,34371496,2021,2018-2026,ZA,environment,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.3390/antibiotics10070850,parent,10.3390/antibiotics10070850,34356771,2021,2018-2026,ZA,food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1080/10495398.2021.1953514,parent,10.1080/10495398.2021.1953514,34352178,2023,2018-2026,ZA,animal; food,yes,yes,Delhi; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.1007/s11274-021-03113-3,parent,10.1007/s11274-021-03113-3,34351514,2021,2018-2026,ZA,human; food,yes,yes,Delhi; Odisha; West Bengal,3,Odisha,printed,located,West Bengal,1,located
+doi:10.1038/s41598-021-94760-x,parent,10.1038/s41598-021-94760-x,34315981,2021,2018-2026,ZA,animal,yes,yes,Karnataka; Telangana,2,Telangana,printed,located,Karnataka,1,located
+doi:10.1111/jam.15220,parent,10.1111/jam.15220,34260789,2022,2018-2026,ZA,human; animal; environment,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1099/mic.0.001059,parent,10.1099/mic.0.001059,34061018,2021,2018-2026,ZA,animal,yes,yes,Haryana; Rajasthan,2,Rajasthan,printed,located,,0,none
+doi:10.1080/14740338.2021.1928633,parent,10.1080/14740338.2021.1928633,33999733,2021,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1016/j.psj.2021.101094,parent,10.1016/j.psj.2021.101094,33989952,2021,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.14202/vetworld.2021.777-783,parent,10.14202/vetworld.2021.777-783,33935427,2021,2018-2026,ZA,food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.4315/jfp-20-399,parent,10.4315/jfp-20-399,33725112,2021,2018-2026,ZA,animal; food; environment,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.3390/antibiotics10020216,parent,10.3390/antibiotics10020216,33671483,2021,2018-2026,ZA,animal,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.14202/vetworld.2021.200-209,parent,10.14202/vetworld.2021.200-209,33642805,2021,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1128/mbio.03481-20,parent,10.1128/mbio.03481-20,33593966,2021,2018-2026,ZA,human; environment,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1007/s11356-020-12057-4,parent,10.1007/s11356-020-12057-4,33559823,2021,2018-2026,ZA,animal; food; environment,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.1007/s11356-021-12514-8,parent,10.1007/s11356-021-12514-8,33544346,2021,2018-2026,ZA,animal; food; environment,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1016/j.cimid.2021.101614,parent,10.1016/j.cimid.2021.101614,33517101,2021,2018-2026,ZA,human; animal; environment,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.1093/cid/ciaa1773,parent,10.1093/cid/ciaa1773,33515460,2021,2018-2026,ZA,unspecified,yes,yes,Chandigarh,1,Chandigarh,printed,located,Chandigarh,1,located
+doi:10.1016/j.anaerobe.2020.102298,parent,10.1016/j.anaerobe.2020.102298,33220406,2021,2018-2026,ZA,animal,yes,yes,Assam; Tamil Nadu,2,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.3390/genes11111365,parent,10.3390/genes11111365,33218076,2020,2018-2026,ZA,human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1016/j.ijfoodmicro.2020.108899,parent,10.1016/j.ijfoodmicro.2020.108899,33160121,2021,2018-2026,ZA,food,yes,yes,Delhi; Haryana; Uttar Pradesh,3,Haryana,printed,located,,0,none
+doi:10.14202/vetworld.2020.1947-1954,parent,10.14202/vetworld.2020.1947-1954,33132610,2020,2018-2026,ZA,animal,yes,yes,Delhi; Karnataka,2,Karnataka,printed,located,Karnataka,1,located
+doi:10.2196/23241,parent,10.2196/23241,33124993,2020,2018-2026,ZA,human; animal; food; environment,yes,yes,Delhi; Odisha,2,Delhi,printed,located,Odisha,1,located
+doi:10.1016/j.cimid.2020.101564,parent,10.1016/j.cimid.2020.101564,33120298,2020,2018-2026,ZA,human; animal,yes,yes,Karnataka; Mizoram; Uttar Pradesh,3,Uttar Pradesh,printed,located,,0,none
+doi:10.1186/s13099-020-00388-z,parent,10.1186/s13099-020-00388-z,33110449,2020,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.3390/ijerph17217706,parent,10.3390/ijerph17217706,33105585,2020,2018-2026,ZA,environment,yes,yes,Madhya Pradesh; Maharashtra,2,Madhya Pradesh,printed,located,,0,none
+doi:10.1016/j.vetmic.2020.108840,parent,10.1016/j.vetmic.2020.108840,33068825,2020,2018-2026,ZA,human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1080/20008686.2020.1792033,parent,10.1080/20008686.2020.1792033,32944162,2020,2018-2026,ZA,animal,yes,yes,Haryana; Karnataka; West Bengal,3,Karnataka,printed,located,,0,none
+doi:10.1016/j.marpolbul.2020.111582,parent,10.1016/j.marpolbul.2020.111582,32882603,2020,2018-2026,ZA,environment,yes,yes,Andaman and Nicobar Islands; Tamil Nadu,2,Andaman and Nicobar Islands,printed,located,Andaman and Nicobar Islands,1,located
+doi:10.1111/lam.13381,parent,10.1111/lam.13381,32881009,2020,2018-2026,ZA,animal,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.1111/lam.13378,parent,10.1111/lam.13378,32867004,2020,2018-2026,ZA,animal,yes,yes,Delhi; Jammu and Kashmir and Ladakh,2,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.1097/qco.0000000000000672,parent,10.1097/qco.0000000000000672,32773502,2020,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.meegid.2020.104478,parent,10.1016/j.meegid.2020.104478,32736039,2020,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1186/s13756-020-00760-3,parent,10.1186/s13756-020-00760-3,32641109,2020,2018-2026,ZA,animal; food,yes,yes,Karnataka; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.3390/ijerph17134829,parent,10.3390/ijerph17134829,32635551,2020,2018-2026,ZA,food; environment,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Delhi,1,located
+doi:10.1177/2050313x20917835,parent,10.1177/2050313x20917835,32477551,2020,2018-2026,ZA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.4103/ijcm.ijcm_398_19,parent,10.4103/ijcm.ijcm_398_19,32476732,2020,2018-2026,ZA,animal,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1038/s41598-020-64934-0,parent,10.1038/s41598-020-64934-0,32427945,2020,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.3389/fmicb.2020.00592,parent,10.3389/fmicb.2020.00592,32318050,2020,2018-2026,ZA,human; food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.3855/jidc.11409,parent,10.3855/jidc.11409,32074097,2019,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1093/cid/ciz1112,parent,10.1093/cid/ciz1112,32003431,2020,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1007/s42770-019-00213-z,parent,10.1007/s42770-019-00213-z,31898246,2020,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1093/cid/ciz1204,parent,10.1093/cid/ciz1204,31872221,2020,2018-2026,ZA,unspecified,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.24425/pjvs.2019.131412,parent,10.24425/pjvs.2019.131412,31867930,2019,2018-2026,ZA,human; animal,yes,yes,Mizoram,1,Mizoram,printed,located,,0,none
+doi:10.3389/fmicb.2019.02766,parent,10.3389/fmicb.2019.02766,31849903,2019,2018-2026,ZA,animal,yes,yes,Karnataka; Telangana,2,Karnataka,printed,located,,0,none
+doi:10.4103/jgid.jgid_149_18,parent,10.4103/jgid.jgid_149_18,31849436,2019,2018-2026,ZA,human,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.4103/ijmm.ijmm_19_300,parent,10.4103/ijmm.ijmm_19_300,31745019,2019,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.2147/idr.s204618,parent,10.2147/idr.s204618,31686872,2019,2018-2026,ZA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.7883/yoken.jjid.2019.063,parent,10.7883/yoken.jjid.2019.063,31666490,2020,2018-2026,ZA,human,yes,yes,Haryana; West Bengal,2,Haryana,institution,located,Delhi,1,located
+doi:10.1093/jac/dkz435,parent,10.1093/jac/dkz435,31665304,2020,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.3390/microorganisms7100474,parent,10.3390/microorganisms7100474,31635115,2019,2018-2026,ZA,unspecified,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.1371/journal.pntd.0007620,parent,10.1371/journal.pntd.0007620,31513580,2019,2018-2026,ZA,human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1111/lam.13205,parent,10.1111/lam.13205,31392736,2019,2018-2026,ZA,food,yes,yes,Andhra Pradesh; Gujarat; Kerala,3,Andhra Pradesh,printed,located,Kerala,1,located
+doi:10.1080/16549716.2019.1599560,parent,10.1080/16549716.2019.1599560,31294679,2019,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.4103/ijmr.ijmr_2088_17,parent,10.4103/ijmr.ijmr_2088_17,31219097,2019,2018-2026,ZA,environment,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.4103/ijmr.ijmr_199_18,parent,10.4103/ijmr.ijmr_199_18,31219092,2019,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.4103/ijmr.ijmr_830_18,parent,10.4103/ijmr.ijmr_830_18,31219079,2019,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.2147/idr.s185081,parent,10.2147/idr.s185081,31190903,2019,2018-2026,ZA,animal,yes,yes,Andhra Pradesh; Tamil Nadu,2,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.1016/j.cimid.2019.02.009,parent,10.1016/j.cimid.2019.02.009,31174686,2019,2018-2026,ZA,human; animal; food,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.1016/j.meegid.2019.05.023,parent,10.1016/j.meegid.2019.05.023,31170530,2019,2018-2026,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1007/s11033-019-04843-2,parent,10.1007/s11033-019-04843-2,31089918,2019,2018-2026,ZA,unspecified,yes,yes,Chandigarh; Punjab; Tamil Nadu,3,Chandigarh,printed,located,,0,none
+doi:10.1111/lam.13170,parent,10.1111/lam.13170,31087370,2019,2018-2026,ZA,animal,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,West Bengal,1,located
+doi:10.1017/s0950268819000463,parent,10.1017/s0950268819000463,31063112,2019,2018-2026,ZA,human; animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.14202/vetworld.2019.258-265,parent,10.14202/vetworld.2019.258-265,31040568,2019,2018-2026,ZA,animal; food,yes,yes,Haryana; Tamil Nadu,2,Haryana,printed,located,Haryana,1,located
+doi:10.1007/s13197-019-03568-1,parent,10.1007/s13197-019-03568-1,30906059,2019,2018-2026,ZA,food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Andhra Pradesh; Karnataka; Kerala; Tamil Nadu; Telangana,5,located
+doi:10.21315/tlsr2019.30.1.4,parent,10.21315/tlsr2019.30.1.4,30847033,2019,2018-2026,ZA,unspecified,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,,0,none
+doi:10.14202/vetworld.2018.1682-1688,parent,10.14202/vetworld.2018.1682-1688,30774258,2018,2018-2026,ZA,animal; environment,yes,yes,Maharashtra; Uttar Pradesh,2,Maharashtra,printed,located,,0,none
+doi:10.1080/20477724.2019.1574112,parent,10.1080/20477724.2019.1574112,30722761,2019,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.mjafi.2018.08.002,parent,10.1016/j.mjafi.2018.08.002,30705483,2019,2018-2026,ZA,human,yes,yes,Karnataka; Maharashtra,2,Maharashtra,printed,located,,0,none
+doi:10.14712/18059694.2018.130,parent,10.14712/18059694.2018.130,30664444,2018,2018-2026,ZA,human; environment,yes,yes,Delhi; Madhya Pradesh; Uttar Pradesh,3,Delhi,printed,located,,0,none
+doi:10.1016/j.jgar.2018.12.025,parent,10.1016/j.jgar.2018.12.025,30634056,2019,2018-2026,ZA,human; animal,yes,yes,Delhi; Karnataka,2,Karnataka,printed,located,,0,none
+doi:10.12834/vetit.330.1382.2,parent,10.12834/vetit.330.1382.2,30574996,2018,2018-2026,ZA,animal; food,yes,yes,Bihar,1,Bihar,printed,located,,0,none
+doi:10.1371/journal.pone.0207954,parent,10.1371/journal.pone.0207954,30540810,2018,2018-2026,ZA,human,yes,yes,Karnataka; Tamil Nadu; West Bengal,3,West Bengal,printed,located,,0,none
+doi:10.14202/vetworld.2018.1423-1427,parent,10.14202/vetworld.2018.1423-1427,30532496,2018,2018-2026,"NA,NZ,ZA",animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.jgar.2018.11.012,parent,10.1016/j.jgar.2018.11.012,30448521,2019,2018-2026,ZA,animal; food,yes,yes,Meghalaya,1,Meghalaya,printed,located,,0,none
+doi:10.1007/s11250-018-1742-0,parent,10.1007/s11250-018-1742-0,30415307,2019,2018-2026,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.1093/infdis/jiy502,parent,10.1093/infdis/jiy502,30307566,2018,2018-2026,ZA,human; environment,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.1016/j.jgar.2018.09.005,parent,10.1016/j.jgar.2018.09.005,30244040,2019,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.4269/ajtmh.18-0139,parent,10.4269/ajtmh.18-0139,30047367,2018,2018-2026,ZA,human,yes,yes,Delhi; Haryana; Maharashtra; Tamil Nadu,4,Tamil Nadu,printed,located,,0,none
+doi:10.14202/vetworld.2018.868-873,parent,10.14202/vetworld.2018.868-873,30034183,2018,2018-2026,ZA,human; animal,yes,yes,Mizoram,1,Mizoram,printed,located,Assam; Meghalaya,2,located
+doi:10.1016/j.vas.2018.07.001,parent,10.1016/j.vas.2018.07.001,32734047,2018,2018-2026,ZA,human; animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.3390/ijerph15061281,parent,10.3390/ijerph15061281,29914198,2018,2018-2026,ZA,environment,yes,yes,Madhya Pradesh; Tamil Nadu,2,Madhya Pradesh,printed,located,,0,none
+doi:10.1017/s0950268818001553,parent,10.1017/s0950268818001553,29898799,2018,2018-2026,ZA,human; environment,yes,yes,Delhi; Tamil Nadu; Uttar Pradesh,3,Uttar Pradesh,printed,located,,0,none
+doi:10.4103/ijmm.ijmm_17_412,parent,10.4103/ijmm.ijmm_17_412,29735830,2018,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.4103/ijmm.ijmm_17_330,parent,10.4103/ijmm.ijmm_17_330,29735822,2018,2018-2026,ZA,human; animal,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.1186/s12889-018-5498-2,parent,10.1186/s12889-018-5498-2,29724223,2018,2018-2026,ZA,human; environment,yes,yes,Delhi; Maharashtra; Tamil Nadu; West Bengal,4,Tamil Nadu,printed,located,,0,none
+doi:10.7883/yoken.jjid.2017.321,parent,10.7883/yoken.jjid.2017.321,29709977,2018,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed + institution,located,,0,none
+doi:10.14202/vetworld.2018.316-320,parent,10.14202/vetworld.2018.316-320,29657423,2018,2018-2026,ZA,animal; food,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,Madhya Pradesh,1,located
+doi:10.14202/vetworld.2018.274-280,parent,10.14202/vetworld.2018.274-280,29657416,2018,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.1007/s10142-018-0600-5,parent,10.1007/s10142-018-0600-5,29619642,2018,2018-2026,ZA,human,yes,yes,Chandigarh,1,Chandigarh,printed,located,,0,none
+doi:10.1089/mdr.2017.0368,parent,10.1089/mdr.2017.0368,29565231,2018,2018-2026,ZA,animal; food,yes,yes,Manipur; Mizoram; Uttar Pradesh; West Bengal,4,Uttar Pradesh,printed + institution,located,West Bengal,1,located
+doi:10.1111/jam.13754,parent,10.1111/jam.13754,29512849,2018,2018-2026,ZA,food,yes,yes,Rajasthan,1,Rajasthan,printed,located,,0,none
+doi:10.1177/0049475518758884,parent,10.1177/0049475518758884,29495943,2018,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1089/fpd.2017.2344,parent,10.1089/fpd.2017.2344,29377719,2018,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1007/s11356-017-0945-7,parent,10.1007/s11356-017-0945-7,29243150,2018,2018-2026,ZA,food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.7860/jcdr/2017/30150.10637,parent,10.7860/jcdr/2017/30150.10637,29207706,2017,2010-2017,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.4103/ijmr.ijmr_979_15,parent,10.4103/ijmr.ijmr_979_15,29205190,2017,2010-2017,ZA,unspecified,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,,0,none
+doi:10.3389/fmicb.2017.02120,parent,10.3389/fmicb.2017.02120,29180984,2017,2010-2017,ZA,animal; food,yes,yes,Karnataka; Telangana,2,Karnataka,printed,located,,0,none
+doi:10.1371/journal.pone.0187277,parent,10.1371/journal.pone.0187277,29091956,2017,2010-2017,ZA,animal; food,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.1093/trstmh/trx050,parent,10.1093/trstmh/trx050,29044373,2017,2010-2017,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1186/s12941-017-0242-9,parent,10.1186/s12941-017-0242-9,28931414,2017,2010-2017,ZA,animal; food,yes,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.1007/s10096-017-3073-x,parent,10.1007/s10096-017-3073-x,28785823,2017,2010-2017,ZA,human,yes,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.1289/ehp292,parent,10.1289/ehp292,28749780,2017,2010-2017,ZA,animal,yes,yes,Delhi; Maharashtra; Punjab; Uttar Pradesh,4,Delhi,printed,located,Punjab,1,located
+doi:10.1089/fpd.2017.2293,parent,10.1089/fpd.2017.2293,28742382,2017,2010-2017,ZA,animal; environment,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.7883/yoken.jjid.2016.478,parent,10.7883/yoken.jjid.2016.478,28674312,2017,2010-2017,ZA,human,yes,yes,Delhi; Karnataka; Tamil Nadu; West Bengal,4,West Bengal,institution,located,,0,none
+doi:10.1186/s13099-017-0186-9,parent,10.1186/s13099-017-0186-9,28649284,2017,2010-2017,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.14202/vetworld.2017.517-520,parent,10.14202/vetworld.2017.517-520,28620255,2017,2010-2017,ZA,animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.4103/ijmr.ijmr_862_14,parent,10.4103/ijmr.ijmr_862_14,28574025,2017,2010-2017,ZA,human,yes,yes,Chandigarh,1,Chandigarh,printed,located,,0,none
+doi:10.14202/vetworld.2017.311-318,parent,10.14202/vetworld.2017.311-318,28435193,2017,2010-2017,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.2147/idr.s126209,parent,10.2147/idr.s126209,28352198,2017,2010-2017,ZA,human; environment,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.1111/jam.13455,parent,10.1111/jam.13455,28345184,2017,2010-2017,ZA,human; animal; food,yes,yes,Karnataka; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.4103/ijmm.ijmm_16_382,parent,10.4103/ijmm.ijmm_16_382,28303820,2017,2010-2017,ZA,human,yes,yes,Chandigarh; Delhi; Puducherry; Tamil Nadu,4,Delhi,printed + institution,located,Chandigarh; Puducherry,2,located
+doi:10.4315/0362-028x.jfp-16-260,parent,10.4315/0362-028x.jfp-16-260,28207309,2017,2010-2017,ZA,food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.1089/fpd.2016.2118,parent,10.1089/fpd.2016.2118,28085487,2017,2010-2017,ZA,food,yes,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.1016/j.ijmm.2016.11.006,parent,10.1016/j.ijmm.2016.11.006,27916384,2017,2010-2017,ZA,unspecified,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1128/aem.02305-16,parent,10.1128/aem.02305-16,27815276,2017,2010-2017,ZA,animal; food,yes,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.14202/vetworld.2016.996-1000,parent,10.14202/vetworld.2016.996-1000,27733802,2016,2010-2017,ZA,human; food,yes,yes,Chhattisgarh,1,Chhattisgarh,printed,located,Chhattisgarh,1,located
+doi:10.1371/journal.pone.0162530,parent,10.1371/journal.pone.0162530,27618626,2016,2010-2017,ZA,human,yes,yes,Delhi; Himachal Pradesh; Maharashtra; Meghalaya; Odisha; Tamil Nadu,6,Delhi,printed,located,,0,none
+doi:10.1371/journal.pone.0162256,parent,10.1371/journal.pone.0162256,27603123,2016,2010-2017,ZA,human; animal; food,yes,yes,Andhra Pradesh; Tamil Nadu; Telangana,3,Telangana,printed,located,,0,none
+doi:10.1016/j.jgar.2016.07.008,parent,10.1016/j.jgar.2016.07.008,27598056,2016,2010-2017,ZA,animal,yes,yes,Karnataka; Telangana,2,Telangana,printed,located,,0,none
+doi:10.1016/j.meegid.2016.07.032,parent,10.1016/j.meegid.2016.07.032,27473782,2016,2010-2017,ZA,animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,Jharkhand; Mizoram; West Bengal,3,located
+doi:10.4103/0255-0857.180352,parent,10.4103/0255-0857.180352,27080779,2016,2010-2017,ZA,human,yes,yes,Puducherry,1,Puducherry,printed,located,Puducherry,1,located
+doi:10.14202/vetworld.2015.702-706,parent,10.14202/vetworld.2015.702-706,27065633,2015,2010-2017,ZA,food,yes,yes,Chhattisgarh,1,Chhattisgarh,printed,located,Chhattisgarh,1,located
+doi:10.14202/vetworld.2016.176-181,parent,10.14202/vetworld.2016.176-181,27051204,2016,2010-2017,ZA,human; animal; food; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.14202/vetworld.2015.599-604,parent,10.14202/vetworld.2015.599-604,27047141,2015,2010-2017,ZA,human,yes,yes,Mizoram,1,Mizoram,printed,located,Mizoram,1,located
+doi:10.20506/rst.34.3.2391,parent,10.20506/rst.34.3.2391,27044147,2015,2010-2017,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.1089/mdr.2015.0330,parent,10.1089/mdr.2015.0330,26990514,2016,2010-2017,ZA,animal; food,yes,yes,Mizoram; Uttar Pradesh; West Bengal,3,Uttar Pradesh,printed + institution,located,West Bengal,1,located
+doi:10.3855/jidc.6965,parent,10.3855/jidc.6965,26623641,2015,2010-2017,ZA,unspecified,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1371/journal.pone.0142717,parent,10.1371/journal.pone.0142717,26588070,2015,2010-2017,ZA,animal; food,yes,yes,Karnataka; Telangana,2,Karnataka,printed,located,,0,none
+doi:10.3389/fmicb.2015.00969,parent,10.3389/fmicb.2015.00969,26441902,2015,2010-2017,ZA,unspecified,yes,yes,Haryana; Tamil Nadu; West Bengal,3,West Bengal,printed,located,,0,none
+doi:10.1371/journal.pone.0138056,parent,10.1371/journal.pone.0138056,26361395,2015,2010-2017,ZA,human; food,yes,yes,Assam; Meghalaya; Uttar Pradesh,3,Meghalaya,printed,located,,0,none
+doi:10.4103/0377-4929.151205,parent,10.4103/0377-4929.151205,25673610,2015,2010-2017,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+pmid:27175158,parent,,27175158,2015,2010-2017,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1002/fsn3.119,parent,10.1002/fsn3.119,25473501,2014,2010-2017,ZA,human; animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1016/j.meegid.2014.11.003,parent,10.1016/j.meegid.2014.11.003,25445661,2015,2010-2017,ZA,human; animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,Odisha,1,located
+doi:10.1080/01652176.2014.984365,parent,10.1080/01652176.2014.984365,25444074,2015,2010-2017,ZA,animal,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,West Bengal,1,located
+doi:10.1371/journal.pone.0101347,parent,10.1371/journal.pone.0101347,25098613,2014,2010-2017,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1590/s0036-46652014000400012,parent,10.1590/s0036-46652014000400012,25076436,2014,2010-2017,ZA,animal; food; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,institution,located,,0,none
+doi:10.1637/10586-052913-reg.1,parent,10.1637/10586-052913-reg.1,24758111,2014,2010-2017,ZA,animal; environment,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.4103/0255-0857.129804,parent,10.4103/0255-0857.129804,24713903,2014,2010-2017,ZA,unspecified,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.4103/0255-0857.129799,parent,10.4103/0255-0857.129799,24713900,2014,2010-2017,ZA,human,yes,yes,Chandigarh,1,Chandigarh,printed,located,,0,none
+pmid:24575241,parent,,24575241,2013,2010-2017,ZA,unspecified,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,,0,none
+doi:10.1007/s12088-013-0378-z,parent,10.1007/s12088-013-0378-z,24426125,2013,2010-2017,ZA,human; animal,yes,yes,Manipur; Mizoram,2,Mizoram,printed + institution,located,Mizoram,1,located
+doi:10.3855/jidc.3030,parent,10.3855/jidc.3030,24240035,2013,2010-2017,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.1099/jmm.0.061416-0,parent,10.1099/jmm.0.061416-0,24149623,2014,2010-2017,ZA,human,yes,yes,Chandigarh; Himachal Pradesh,2,Chandigarh,printed,located,,0,none
+doi:10.5195/cajgh.2013.76,parent,10.5195/cajgh.2013.76,29755885,2013,2010-2017,"NA,NZ,ZA",animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.3201/eid1907.121278,parent,10.3201/eid1907.121278,23763834,2013,2010-2017,ZA,human; animal,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1016/s2221-1691(13)60103-3,parent,10.1016/s2221-1691(13)60103-3,23730565,2013,2010-2017,ZA,animal,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.2166/wh.2013.221,parent,10.2166/wh.2013.221,23708579,2013,2010-2017,ZA,environment,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.7860/jcdr/2013/5267.2738,parent,10.7860/jcdr/2013/5267.2738,23543776,2013,2010-2017,ZA,human,yes,yes,,0,,,foreign_only,Delhi,1,located
+doi:10.1016/s1995-7645(13)60017-6,parent,10.1016/s1995-7645(13)60017-6,23339924,2013,2010-2017,ZA,human,yes,yes,Chandigarh,1,Chandigarh,printed,located,Chandigarh,1,located
+doi:10.1007/s10661-012-2961-x,parent,10.1007/s10661-012-2961-x,23114918,2013,2010-2017,ZA,environment,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.1016/j.gene.2012.07.037,parent,10.1016/j.gene.2012.07.037,22850272,2012,2010-2017,ZA,animal; food; environment,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.1100/2012/454059,parent,10.1100/2012/454059,22666124,2012,2010-2017,ZA,unspecified,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1111/j.1365-2672.2012.05290.x,parent,10.1111/j.1365-2672.2012.05290.x,22443444,2012,2010-2017,ZA,food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1016/j.marpolbul.2012.01.015,parent,10.1016/j.marpolbul.2012.01.015,22321173,2012,2010-2017,ZA,environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1371/journal.pntd.0001490,parent,10.1371/journal.pntd.0001490,22303491,2012,2010-2017,ZA,human,yes,yes,West Bengal,1,West Bengal,printed + institution,located,,0,none
+doi:10.1093/jac/dkr514,parent,10.1093/jac/dkr514,22146877,2012,2010-2017,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+pmid:22089612,parent,,22089612,2011,2010-2017,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Delhi,1,located
+doi:10.1007/s10661-011-2398-7,parent,10.1007/s10661-011-2398-7,22016043,2012,2010-2017,ZA,animal; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.1007/s11250-011-9953-7,parent,10.1007/s11250-011-9953-7,21853412,2012,2010-2017,ZA,human; food,yes,yes,Jammu and Kashmir and Ladakh; Punjab; Uttar Pradesh; Uttarakhand,4,Uttar Pradesh,printed + institution,located,,0,none
+doi:10.1111/j.1469-0691.2011.03546.x,parent,10.1111/j.1469-0691.2011.03546.x,21714829,2012,2010-2017,ZA,human,yes,yes,Puducherry,1,Puducherry,printed,located,Puducherry,1,located
+doi:10.1016/j.puhe.2011.03.015,parent,10.1016/j.puhe.2011.03.015,21620427,2011,2010-2017,ZA,animal; environment,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.1099/jmm.0.022319-0,parent,10.1099/jmm.0.022319-0,20813852,2010,2010-2017,ZA,human,yes,yes,Karnataka; Puducherry,2,Puducherry,printed,located,,0,none
+doi:10.1007/s00284-010-9665-7,parent,10.1007/s00284-010-9665-7,20490498,2011,2010-2017,ZA,human,yes,yes,Goa; Kerala; Tamil Nadu,3,Kerala,printed + institution,located,,0,none
+doi:10.3855/jidc.109,parent,10.3855/jidc.109,20212336,2010,2010-2017,ZA,unspecified,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1016/j.ijmmb.2026.101229,parent,10.1016/j.ijmmb.2026.101229,42476503,2026,2018-2026,ZA,human,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1093/jacamr/dlag060,parent,10.1093/jacamr/dlag060,42145805,2026,2018-2026,ZA,human; food,yes,yes,Delhi; Kerala,2,Delhi,printed,located,Kerala,1,located
+doi:10.1128/mbio.03548-25,parent,10.1128/mbio.03548-25,41891727,2026,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.3389/fmicb.2025.1722229,parent,10.3389/fmicb.2025.1722229,41757357,2025,2018-2026,ZA,environment,yes,yes,Karnataka; Maharashtra; Rajasthan; Tamil Nadu,4,Maharashtra,printed,located,,0,none
+doi:10.1016/j.jgar.2025.12.001,parent,10.1016/j.jgar.2025.12.001,41443506,2026,2018-2026,ZA,environment,yes,yes,Delhi; Karnataka,2,Delhi,printed,located,,0,none
+doi:10.7759/cureus.95613,parent,10.7759/cureus.95613,41322936,2025,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1136/bmjph-2024-001308,parent,10.1136/bmjph-2024-001308,41234549,2025,2018-2026,ZA,unspecified,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.envres.2025.123287,parent,10.1016/j.envres.2025.123287,41232906,2026,2018-2026,ZA,environment,yes,yes,Maharashtra; Uttar Pradesh,2,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.3389/fmicb.2025.1667425,parent,10.3389/fmicb.2025.1667425,41158774,2025,2018-2026,ZA,human,yes,yes,Arunachal Pradesh; Assam; Delhi; Manipur; Meghalaya; Mizoram; Nagaland; Sikkim; Tripura; West Bengal,10,Delhi,printed,located,Mizoram; Sikkim,2,located
+doi:10.1007/s00294-025-01326-9,parent,10.1007/s00294-025-01326-9,41045369,2025,2018-2026,ZA,animal,yes,yes,Punjab; Uttar Pradesh,2,Punjab,printed,located,Punjab,1,located
+doi:10.3390/antibiotics14070667,parent,10.3390/antibiotics14070667,40723970,2025,2018-2026,"NA,NZ,ZA",unspecified,yes,yes,Chandigarh; Uttar Pradesh,2,Chandigarh,printed,located,,0,none
+doi:10.1016/j.heliyon.2024.e37910,parent,10.1016/j.heliyon.2024.e37910,39328565,2024,2018-2026,ZA,animal,yes,yes,Haryana; Punjab,2,Haryana,printed,located,,0,none
+doi:10.12688/f1000research.131679.2,parent,10.12688/f1000research.131679.2,38644926,2023,2018-2026,ZA,food; environment,yes,yes,Gujarat; Maharashtra,2,Gujarat,printed,located,Gujarat,1,located
+pmid:38096520,parent,,38096520,2023,2018-2026,ZA,animal,yes,yes,Gujarat; Karnataka; Rajasthan; Uttar Pradesh; Uttarakhand,5,Karnataka,printed,located,,0,none
+doi:10.3389/fmicb.2022.1008870,parent,10.3389/fmicb.2022.1008870,36532495,2022,2018-2026,ZA,food,yes,yes,Karnataka; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.1038/s41598-021-01174-w,parent,10.1038/s41598-021-01174-w,34799577,2021,2018-2026,ZA,human; environment,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+doi:10.1093/jacamr/dlab023,parent,10.1093/jacamr/dlab023,34223098,2021,2018-2026,ZA,human,yes,yes,Andhra Pradesh; Delhi; Haryana,3,Haryana,printed,located,,0,none
+doi:10.7759/cureus.13433,parent,10.7759/cureus.13433,33763320,2021,2018-2026,NZ,human,no,yes,Odisha; Telangana,2,Odisha,printed,located,Odisha,1,located
+doi:10.3390/ijerph14040386,parent,10.3390/ijerph14040386,28383517,2017,2010-2017,ZA,human; environment,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+doi:10.1186/s12889-015-2632-2,parent,10.1186/s12889-015-2632-2,26714632,2015,2010-2017,ZA,human; environment,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+ti:wholegenomesequencinganalysisofextensivelydrugresistancexdrandvirulencedeterminantsofcarba,parent,,,2026,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+ti:comparativegenomicanalysisofmultidrugresistanceandvirulencedeterminantsofescherichiacolisk,parent,,,2025,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+ti:wholegenomesequencinganalysisofextensivelydrugresistancexdrandvirulencedeterminantsofacine,parent,,,2026,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.1111/jfs.12589,parent,10.1111/jfs.12589,,2019,2018-2026,ZA,animal; food,yes,yes,Karnataka; Tamil Nadu,2,Karnataka,printed,located,,0,none
+doi:10.64898/2026.01.09.698623,parent,10.64898/2026.01.09.698623,,2026,2018-2026,ZA,human,yes,yes,Assam; Uttar Pradesh,2,Uttar Pradesh,printed,located,Manipur,1,located
+doi:10.18502/ijm.v11i1.702,parent,10.18502/ijm.v11i1.702,30996829,2019,2018-2026,ZA,human; animal; food,yes,yes,Karnataka; West Bengal,2,Karnataka,printed,located,,0,none
+doi:10.1111/jfs.12742,parent,10.1111/jfs.12742,,2020,2018-2026,ZA,animal; food,yes,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.1111/jfs.12739,parent,10.1111/jfs.12739,,2020,2018-2026,ZA,food,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.1111/are.15948,parent,10.1111/are.15948,,2022,2018-2026,ZA,food,yes,yes,Kerala; Tamil Nadu; West Bengal,3,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.foodres.2011.09.014,parent,10.1016/j.foodres.2011.09.014,,2011,2010-2017,ZA,food; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1016/j.foodres.2010.06.001,parent,10.1016/j.foodres.2010.06.001,,2010,2010-2017,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+pmid:25629061,parent,,25629061,2014,2010-2017,ZA,unspecified,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+ti:pathologicalinvestigationsofvibriovulnificusinfectioningeneticallyimprovedfarmedtilapiaore,parent,,,2019,2018-2026,ZA,food; environment,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.4103/2394-7438.166308,parent,10.4103/2394-7438.166308,,2015,2010-2017,NZ,unspecified,no,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1093/jac/dkt260,parent,10.1093/jac/dkt260,23818284,2013,2010-2017,ZA,human; environment,yes,yes,,0,,,foreign_only,,0,none
+doi:10.18203/2394-6040.ijcmph20211917,parent,10.18203/2394-6040.ijcmph20211917,,2021,2018-2026,NZ,environment,no,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+ti:determinationofprevalenceandantibacterialactivityofesblextendedspectrumbetalactamasesprodu,parent,,,2013,2010-2017,"NA,NZ,ZA",food,yes,yes,,0,,,no_institution,,0,none
+doi:10.4103/0971-5916.159234,parent,10.4103/0971-5916.159234,26112835,2015,2010-2017,NZ,food,no,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.1079/onehealthcases.2023.0029,parent,10.1079/onehealthcases.2023.0029,,2023,2018-2026,ZA,animal; food,yes,yes,Kerala; Punjab,2,Punjab,printed,located,Punjab,1,located
+doi:10.1111/jfs.70054,parent,10.1111/jfs.70054,,2026,2018-2026,ZA,food,yes,yes,West Bengal,1,West Bengal,printed,located,Andhra Pradesh; West Bengal,2,located
+doi:10.4103/ijmr.ijmr_2104_23,parent,10.4103/ijmr.ijmr_2104_23,38376372,2024,2018-2026,ZA,animal; environment,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.3923/jm.2016.126.132,parent,10.3923/jm.2016.126.132,,2016,2010-2017,"NA,NZ,ZA",animal; food,yes,yes,Assam,1,Assam,printed,located,Assam,1,located
+doi:10.9734/jamb/2025/v25i1894,parent,10.9734/jamb/2025/v25i1894,,2025,2018-2026,ZA,human; animal; food,yes,yes,Kerala; Tamil Nadu,2,Kerala,printed,located,Kerala,1,located
+doi:10.18203/2349-3291.ijcp20182410,parent,10.18203/2349-3291.ijcp20182410,,2018,2018-2026,NZ,human; food,no,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.14202/ijoh.2024.242-252,parent,10.14202/ijoh.2024.242-252,,2024,2018-2026,ZA,human; animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.52635/eamr/14(s2)51-62,parent,10.52635/eamr/14(s2)51-62,,2024,2018-2026,"NA,NZ,ZA",animal; food,yes,yes,Assam; Uttar Pradesh,2,Assam,printed,located,Assam,1,located
+doi:10.1097/ms9.0000000000000165,parent,10.1097/ms9.0000000000000165,36845780,2023,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,institution,located,,0,none
+doi:10.18203/2349-3291.ijcp20190969,parent,10.18203/2349-3291.ijcp20190969,,2019,2018-2026,"NA,NZ,ZA",human,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.52228/nbw-jaab.2024-6-1-1,parent,10.52228/nbw-jaab.2024-6-1-1,,2024,2018-2026,ZA,animal; food; environment,yes,yes,,0,,,no_institution,Chhattisgarh,1,located
+ti:foodsafetyandhygieneinanganwadikitchensofnortheastregionofdelhi,parent,,,2020,2018-2026,NZ,unspecified,no,yes,,0,,,no_institution,Delhi,1,located
+doi:10.3390/amh70030030,parent,10.3390/amh70030030,,2025,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.37506/ijcmicro.v9i2.20253,parent,10.37506/ijcmicro.v9i2.20253,,2023,2018-2026,ZA,animal,yes,yes,Rajasthan,1,Rajasthan,printed,located,,0,none
+doi:10.20546/ijcmas.2016.506.086,parent,10.20546/ijcmas.2016.506.086,,2016,2010-2017,"NA,NZ,ZA",human; environment,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,,0,none
+doi:10.21275/sr25808092355,parent,10.21275/sr25808092355,,2025,2018-2026,ZA,human; environment,yes,yes,,0,,,no_institution,,0,none
+ti:standardoperatingprocedurefishinsupplementarynutritionprogrammesnpassamindia,parent,,,2024,2018-2026,NZ,food,no,yes,,0,,,no_institution,Assam,1,located
+doi:10.21275/sr26626201100,parent,10.21275/sr26626201100,,2026,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,Gujarat,1,located
+doi:10.18203/2349-3291.ijcp20183542,parent,10.18203/2349-3291.ijcp20183542,,2018,2018-2026,NZ,human,no,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.22271/veterinary.2024.v9.i6h.1923,parent,10.22271/veterinary.2024.v9.i6h.1923,,2024,2018-2026,ZA,animal; food; environment,yes,yes,,0,,,no_institution,Kerala,1,located
+doi:10.18410/jebmh/2021/629,parent,10.18410/jebmh/2021/629,,2021,2018-2026,"NA,NZ,ZA",human; environment,yes,yes,,0,,,no_institution,Delhi,1,located
+doi:10.9734/jamb/2024/v24i11864,parent,10.9734/jamb/2024/v24i11864,,2024,2018-2026,ZA,food; environment,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.25259/jlp_6_2023,parent,10.25259/jlp_6_2023,,2023,2018-2026,NA,human,yes,yes,Maharashtra; Telangana,2,Telangana,printed,located,,0,none
+doi:10.18805/ijar.b-4743,parent,10.18805/ijar.b-4743,,2022,2018-2026,"NA,NZ,ZA",animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Rajasthan,1,located
+doi:10.18203/2394-6040.ijcmph20221546,parent,10.18203/2394-6040.ijcmph20221546,,2022,2018-2026,ZA,human,yes,yes,Delhi; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.1093/jacamr/dlaa072,parent,10.1093/jacamr/dlaa072,34223027,2020,2018-2026,NA,human,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.18231/2581-4222.2018.0026,parent,10.18231/2581-4222.2018.0026,,2018,2018-2026,NA,human,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,,0,none
+doi:10.21276/amit.2026.v13.i1.369,parent,10.21276/amit.2026.v13.i1.369,,2026,2018-2026,NA,human,yes,yes,,0,,,no_institution,Telangana,1,located
+doi:10.7860/jcdr/2025/73998.20784,parent,10.7860/jcdr/2025/73998.20784,,2025,2018-2026,NA,human,yes,yes,,0,,,no_institution,Andhra Pradesh,1,located
+doi:10.1016/j.foodcont.2013.03.041,parent,10.1016/j.foodcont.2013.03.041,,2013,2010-2017,ZA,animal,yes,yes,Tamil Nadu; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.1016/j.foodcont.2019.01.021,parent,10.1016/j.foodcont.2019.01.021,,2019,2018-2026,ZA,food,yes,yes,Uttarakhand,1,Uttarakhand,printed,located,,0,none
+doi:10.1016/j.jece.2018.02.029,parent,10.1016/j.jece.2018.02.029,,2018,2018-2026,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.14202/vetworld.2014.62-65,parent,10.14202/vetworld.2014.62-65,,2014,2010-2017,ZA,animal; food,yes,yes,Bihar,1,Bihar,printed,located,,0,none
+doi:10.1016/j.apjtb.2015.03.010,parent,10.1016/j.apjtb.2015.03.010,,2015,2010-2017,ZA,human; animal,yes,yes,Rajasthan,1,Rajasthan,printed,located,,0,none
+doi:10.3382/japr.2013-00929,parent,10.3382/japr.2013-00929,,2014,2010-2017,ZA,animal; food; environment,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,West Bengal,1,located
+doi:10.4172/2157-7110.1000564,parent,10.4172/2157-7110.1000564,,2016,2010-2017,ZA,animal; food,yes,yes,,0,,,no_institution,Assam,1,located
+doi:10.20546/ijcmas.2016.506.108,parent,10.20546/ijcmas.2016.506.108,,2016,2010-2017,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.14737/journal.aavs/2015/3.9.485.490,parent,10.14737/journal.aavs/2015/3.9.485.490,,2015,2010-2017,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1080/87559129.2017.1326934,parent,10.1080/87559129.2017.1326934,,2017,2010-2017,ZA,animal; food,yes,yes,Himachal Pradesh; Punjab,2,Punjab,printed,located,,0,none
+doi:10.3390/w15030527,parent,10.3390/w15030527,,2023,2018-2026,ZA,environment,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.4081/mr.2017.6882,parent,10.4081/mr.2017.6882,,2017,2010-2017,ZA,animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.3923/mj.2015.28.35,parent,10.3923/mj.2015.28.35,,2015,2010-2017,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.56093/ijans.v92i2.122074,parent,10.56093/ijans.v92i2.122074,,2022,2018-2026,ZA,animal,yes,yes,Telangana,1,Telangana,printed,located,Telangana,1,located
+doi:10.3329/ajmbr.v1i1.25491,parent,10.3329/ajmbr.v1i1.25491,,2015,2010-2017,ZA,human; animal,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.18805/ijar.b-5166,parent,10.18805/ijar.b-5166,,2024,2018-2026,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.3201/eid1711.110403,parent,10.3201/eid1711.110403,22099103,2011,2010-2017,ZA,human; food; environment,yes,yes,,0,,,no_institution,Kerala; Maharashtra; West Bengal,3,located
+doi:10.5799/jmid.vi.328974,parent,10.5799/jmid.vi.328974,,2016,2010-2017,ZA,animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.5958/0974-360x.2018.00167.1,parent,10.5958/0974-360x.2018.00167.1,,2018,2018-2026,ZA,food; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.56093/ijans.v92i3.122259,parent,10.56093/ijans.v92i3.122259,,2022,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Telangana,1,located
+doi:10.3906/vet-1706-77,parent,10.3906/vet-1706-77,,2018,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,Chhattisgarh,1,located
+doi:10.56093/ijans.v93i11.126855,parent,10.56093/ijans.v93i11.126855,,2023,2018-2026,ZA,human; animal; food,yes,yes,Haryana; Karnataka,2,Karnataka,printed,located,Karnataka,1,located
+doi:10.18805/ijar.b-3817,parent,10.18805/ijar.b-3817,,2019,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,Mizoram,1,located
+doi:10.52635/eamr/13.1.71-84,parent,10.52635/eamr/13.1.71-84,,2023,2018-2026,ZA,unspecified,yes,yes,Delhi; Meghalaya; Mizoram; Uttar Pradesh,4,Meghalaya,printed,located,,0,none
+doi:10.1016/j.lwt.2024.115751,parent,10.1016/j.lwt.2024.115751,,2024,2018-2026,ZA,food,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.4236/ojvm.2018.84007,parent,10.4236/ojvm.2018.84007,,2018,2018-2026,ZA,animal; food,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.5455/vetworld.2012.405-408,parent,10.5455/vetworld.2012.405-408,,2012,2010-2017,ZA,human,yes,yes,Uttarakhand,1,Uttarakhand,printed,located,,0,none
+doi:10.1016/j.afres.2025.100740,parent,10.1016/j.afres.2025.100740,,2025,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.3906/vet-1703-50,parent,10.3906/vet-1703-50,,2017,2010-2017,ZA,animal; food; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1155/2023/6687015,parent,10.1155/2023/6687015,,2023,2018-2026,"NA,NZ,ZA",food,yes,yes,Meghalaya; Tamil Nadu,2,Meghalaya,printed,located,Arunachal Pradesh; Manipur; Meghalaya; Nagaland; Sikkim,5,located
+doi:10.1016/j.jafr.2019.100017,parent,10.1016/j.jafr.2019.100017,,2019,2018-2026,ZA,animal; food,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,West Bengal,1,located
+doi:10.3923/ajas.2015.100.109,parent,10.3923/ajas.2015.100.109,,2015,2010-2017,ZA,human; animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1080/10498850.2021.1945178,parent,10.1080/10498850.2021.1945178,,2021,2018-2026,ZA,food,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+ti:determinationofprevelanceandmolecularcharacterizationofextendedspectrumbetalactamaseesblpr,parent,,,2021,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.18805/ijar.b-4112,parent,10.18805/ijar.b-4112,,2020,2018-2026,ZA,animal; food,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.36062/ijah.58.2spl.2019.19-32,parent,10.36062/ijah.58.2spl.2019.19-32,,2019,2018-2026,ZA,unspecified,yes,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.18520/cs/v113/i01/71-79,parent,10.18520/cs/v113/i01/71-79,,2017,2010-2017,ZA,food,yes,yes,,0,,,no_institution,,0,none
+doi:10.5897/ajmr2012.2323,parent,10.5897/ajmr2012.2323,,2013,2010-2017,ZA,animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.3389/fsufs.2022.1058384,parent,10.3389/fsufs.2022.1058384,,2022,2018-2026,ZA,food,yes,yes,Haryana; Karnataka; West Bengal,3,Karnataka,printed,located,Assam; Haryana,2,located
+doi:10.2478/zoop-2013-0001,parent,10.2478/zoop-2013-0001,,2013,2010-2017,ZA,food; environment,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.5958/0974-8180.2020.00018.5,parent,10.5958/0974-8180.2020.00018.5,,2020,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.5455/ijlr.20200116051419,parent,10.5455/ijlr.20200116051419,,2020,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+ti:isolationplasmidprofilingandantibiogramofsalmonellafrompoultrymeatandenvironmentalsources,parent,,,2013,2010-2017,ZA,animal; food,yes,yes,,0,,,no_institution,,0,none
+doi:10.54796/njb.v11i1.276,parent,10.54796/njb.v11i1.276,,2023,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.3390/poultry4040051,parent,10.3390/poultry4040051,,2025,2018-2026,ZA,animal; food,yes,yes,Karnataka; Telangana,2,Karnataka,printed,located,Karnataka,1,located
+doi:10.18520/cs/v113/i10/1846-1857,parent,10.18520/cs/v113/i10/1846-1857,,2017,2010-2017,ZA,animal,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,,0,none
+doi:10.1016/j.profoo.2016.02.067,parent,10.1016/j.profoo.2016.02.067,,2016,2010-2017,ZA,food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.20546/ijcmas.2021.1012.047,parent,10.20546/ijcmas.2021.1012.047,,2021,2018-2026,ZA,animal,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1016/j.microb.2025.100245,parent,10.1016/j.microb.2025.100245,,2025,2018-2026,"NA,NZ,ZA",animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.5958/2249-7137.2020.00759.4,parent,10.5958/2249-7137.2020.00759.4,,2020,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.56093/ijans.v90i3.102419,parent,10.56093/ijans.v90i3.102419,,2020,2018-2026,ZA,human; animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka; Tamil Nadu,2,located
+doi:10.9734/mrji/2024/v34i121512,parent,10.9734/mrji/2024/v34i121512,,2024,2018-2026,ZA,animal; food,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.23910/1.2024.5093a,parent,10.23910/1.2024.5093a,,2024,2018-2026,ZA,animal; food,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.4103/jimph.jimph_31_24,parent,10.4103/jimph.jimph_31_24,,2024,2018-2026,ZA,animal; environment,yes,yes,Delhi; Odisha,2,Odisha,printed,located,Kerala,1,located
+doi:10.5897/ajmr.9000003,parent,10.5897/ajmr.9000003,,2010,2010-2017,ZA,human,yes,yes,,0,,,no_institution,,0,none
+doi:10.14202/vetworld.2014.1026-1031,parent,10.14202/vetworld.2014.1026-1031,,2014,2010-2017,ZA,animal,yes,yes,Mizoram,1,Mizoram,printed,located,Mizoram,1,located
+ti:multidrugresistancepatternsofshigatoxinproducingescherichiacolistecandnonstecisolatesfromm,parent,,,2011,2010-2017,ZA,animal; food; environment,yes,yes,,0,,,no_institution,Punjab,1,located
+doi:10.36062/ijah.58.2spl.2019.87-104,parent,10.36062/ijah.58.2spl.2019.87-104,,2019,2018-2026,ZA,food,yes,yes,Telangana; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.1016/j.microb.2025.100270,parent,10.1016/j.microb.2025.100270,,2025,2018-2026,ZA,food,yes,yes,Delhi; Himachal Pradesh; Uttar Pradesh,3,Delhi,printed,located,Delhi,1,located
+doi:10.5897/ajmr11.1571,parent,10.5897/ajmr11.1571,,2012,2010-2017,ZA,animal; food; environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.56093/ijans.v91i2.113812,parent,10.56093/ijans.v91i2.113812,,2021,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.31018/jans.v9i2.1294,parent,10.31018/jans.v9i2.1294,,2017,2010-2017,ZA,animal; food,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.17485/ijst/v16i7.1979,parent,10.17485/ijst/v16i7.1979,,2023,2018-2026,ZA,food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.20546/ijcmas.2020.902.051,parent,10.20546/ijcmas.2020.902.051,,2020,2018-2026,ZA,human; environment,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+doi:10.22207/jpam.17.2.25,parent,10.22207/jpam.17.2.25,,2023,2018-2026,ZA,animal,yes,yes,Assam,1,Assam,printed,located,Assam,1,located
+doi:10.52635/eamr/12.1.91-98,parent,10.52635/eamr/12.1.91-98,,2022,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.33785/ijds.2020.v73i05.011,parent,10.33785/ijds.2020.v73i05.011,,2020,2018-2026,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,Punjab,1,located
+doi:10.3390/amh70010006,parent,10.3390/amh70010006,,2025,2018-2026,ZA,unspecified,yes,yes,Odisha,1,Odisha,printed,located,,0,none
+doi:10.1177/15353141251410709,parent,10.1177/15353141251410709,,2026,2018-2026,ZA,animal,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.20546/ijcmas.2020.903.333,parent,10.20546/ijcmas.2020.903.333,,2020,2018-2026,ZA,food,yes,yes,Odisha,1,Odisha,printed,located,,0,none
+doi:10.24321/0019.5138.202331,parent,10.24321/0019.5138.202331,,2023,2018-2026,ZA,human,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+ti:synthesisofpoliciesamongstakeholderstocombatantimicrobialresistanceinlivestockanimalsindia,parent,,,2018,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.20546/ijcmas.2019.812.247,parent,10.20546/ijcmas.2019.812.247,,2019,2018-2026,ZA,food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.24321/0019.5138.202101,parent,10.24321/0019.5138.202101,,2021,2018-2026,ZA,human; environment,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.1016/j.microb.2025.100377,parent,10.1016/j.microb.2025.100377,,2025,2018-2026,ZA,food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.20546/ijcmas.2020.909.159,parent,10.20546/ijcmas.2020.909.159,,2020,2018-2026,ZA,animal; food,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,Jammu and Kashmir and Ladakh,1,located
+doi:10.3923/ijp.2016.821.829,parent,10.3923/ijp.2016.821.829,,2016,2010-2017,ZA,human; animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.20546/ijcmas.2018.703.425,parent,10.20546/ijcmas.2018.703.425,,2018,2018-2026,ZA,animal; food,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.52635/eamr/11.1.30-37,parent,10.52635/eamr/11.1.30-37,,2021,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.4236/aim.2015.53015,parent,10.4236/aim.2015.53015,,2015,2010-2017,ZA,human,yes,yes,Chandigarh,1,Chandigarh,printed,located,Chandigarh,1,located
+ti:analysisofmecageneandantibioticresistanceinstaphylococcusaureusisolatesfrombovinemastitis,parent,,,2015,2010-2017,ZA,human; animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.20546/ijcmas.2020.909.255,parent,10.20546/ijcmas.2020.909.255,,2020,2018-2026,ZA,animal; food,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.1079/cabionehealth.2022.0009,parent,10.1079/cabionehealth.2022.0009,,2022,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,Karnataka,1,located
+doi:10.5958/0974-8180.2020.00035.5,parent,10.5958/0974-8180.2020.00035.5,,2020,2018-2026,ZA,human; animal,yes,yes,,0,,,foreign_only,,0,none
+ti:antimicrobialresistanceofentericpathogensisolatedfromchildrenwithacutediarrhoeainpattukkot,parent,,,2013,2010-2017,ZA,human,yes,yes,,0,,,no_institution,Tamil Nadu,1,located
+doi:10.22207/jpam.18.4.52,parent,10.22207/jpam.18.4.52,,2024,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,Assam,1,located
+doi:10.18805/ajdfr.dr-2033,parent,10.18805/ajdfr.dr-2033,,2023,2018-2026,ZA,animal; food,yes,yes,Chhattisgarh,1,Chhattisgarh,printed,located,Chhattisgarh,1,located
+doi:10.20546/ijcmas.2019.812.155,parent,10.20546/ijcmas.2019.812.155,,2019,2018-2026,ZA,human; animal,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.36062/ijah.58.2spl.2019.33-38,parent,10.36062/ijah.58.2spl.2019.33-38,,2019,2018-2026,ZA,animal; food,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.5958/0974-0147.2023.00018.1,parent,10.5958/0974-0147.2023.00018.1,,2023,2018-2026,ZA,animal,yes,yes,Karnataka; Odisha; Uttar Pradesh,3,Karnataka,printed,located,,0,none
+doi:10.1155/ijfo/6861760,parent,10.1155/ijfo/6861760,,2026,2018-2026,ZA,animal; food,yes,yes,Meghalaya; Uttar Pradesh,2,Meghalaya,printed,located,Meghalaya,1,located
+doi:10.1007/s10389-011-0414-6,parent,10.1007/s10389-011-0414-6,,2011,2010-2017,ZA,unspecified,yes,yes,Kerala; Tamil Nadu,2,Tamil Nadu,printed + institution,located,,0,none
+doi:10.18805/ijar.b-3883,parent,10.18805/ijar.b-3883,,2020,2018-2026,ZA,animal; food; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1016/j.azn.2025.12.001,parent,10.1016/j.azn.2025.12.001,,2025,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.20546/ijcmas.2017.610.219,parent,10.20546/ijcmas.2017.610.219,,2017,2010-2017,ZA,human; animal,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.4103/cmrp.cmrp_101_25,parent,10.4103/cmrp.cmrp_101_25,,2025,2018-2026,ZA,human; animal; environment,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1007/s44155-025-00296-0,parent,10.1007/s44155-025-00296-0,,2025,2018-2026,ZA,unspecified,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.52635/eamr/13.1.31-38,parent,10.52635/eamr/13.1.31-38,,2023,2018-2026,ZA,human; animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.envadv.2024.100509,parent,10.1016/j.envadv.2024.100509,,2024,2018-2026,ZA,animal; food; environment,yes,yes,Andhra Pradesh; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.22376/ijpbs/lpr.2022.12.1.l105-111,parent,10.22376/ijpbs/lpr.2022.12.1.l105-111,,2022,2018-2026,ZA,animal; food,yes,yes,Puducherry; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1016/s2222-1808(12)60178-9,parent,10.1016/s2222-1808(12)60178-9,,2012,2010-2017,ZA,human,yes,yes,Odisha,1,Odisha,printed,located,,0,none
+doi:10.20546/ijcmas.2019.802.257,parent,10.20546/ijcmas.2019.802.257,,2019,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.4236/ijcm.2014.57058,parent,10.4236/ijcm.2014.57058,,2014,2010-2017,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.5455/ijlr.20190118102109,parent,10.5455/ijlr.20190118102109,,2019,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,Punjab,1,located
+ti:antibioticresistancepatternofstaphylococcusaureusisolatedfromseafood,parent,,,2016,2010-2017,ZA,food,yes,yes,,0,,,no_institution,Kerala,1,located
+doi:10.7860/njlm/2016/19872.2144,parent,10.7860/njlm/2016/19872.2144,,2016,2010-2017,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.4172/2161-0703.1000220,parent,10.4172/2161-0703.1000220,,2016,2010-2017,ZA,unspecified,yes,yes,Himachal Pradesh; Uttar Pradesh,2,Himachal Pradesh,printed,located,,0,none
+doi:10.56093/ijans.v94i6.150486,parent,10.56093/ijans.v94i6.150486,,2024,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.61851/coas.v1i10.01,parent,10.61851/coas.v1i10.01,,2024,2018-2026,ZA,animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.20546/ijcmas.2018.705.391,parent,10.20546/ijcmas.2018.705.391,,2018,2018-2026,ZA,human; food; environment,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.5958/0973-970x.2018.00044.5,parent,10.5958/0973-970x.2018.00044.5,,2018,2018-2026,ZA,animal; food,yes,yes,Mizoram,1,Mizoram,printed,located,Mizoram,1,located
+doi:10.21077/ijf.2021.68.2.93745-13,parent,10.21077/ijf.2021.68.2.93745-13,,2021,2018-2026,ZA,food,yes,yes,Chhattisgarh,1,Chhattisgarh,printed,located,Chhattisgarh,1,located
+doi:10.4236/aim.2021.111002,parent,10.4236/aim.2021.111002,,2021,2018-2026,ZA,unspecified,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.4103/0377-4929.91522,parent,10.4103/0377-4929.91522,22234135,2011,2010-2017,ZA,human; animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.22271/micro.2024.v5.i1b.140,parent,10.22271/micro.2024.v5.i1b.140,,2024,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+ti:useofantimicrobialsfortreatmentofdairyanimalsbyveterinarianandparavetinpunjabastudyonpresc,parent,,,2019,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,Punjab,1,located
+doi:10.14202/ijoh.2020.165-176,parent,10.14202/ijoh.2020.165-176,,2020,2018-2026,ZA,unspecified,yes,yes,Kerala,1,Kerala,printed,located,Delhi; Kerala,2,located
+doi:10.4103/0971-5916.184308,parent,10.4103/0971-5916.184308,27377512,2016,2010-2017,ZA,animal,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,,0,none
+doi:10.2174/2211550107666181116100632,parent,10.2174/2211550107666181116100632,,2018,2018-2026,ZA,food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.17352/ojb.000028,parent,10.17352/ojb.000028,,2025,2018-2026,ZA,food,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.14737/journal.aavs/2014/2.6.321.328,parent,10.14737/journal.aavs/2014/2.6.321.328,,2014,2010-2017,ZA,animal; food,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.33140/jahr.06.02.02,parent,10.33140/jahr.06.02.02,,2023,2018-2026,ZA,food,yes,yes,,0,,,no_institution,,0,none
+doi:10.14737/journal.aavs/2014/2.4s.11.16,parent,10.14737/journal.aavs/2014/2.4s.11.16,,2014,2010-2017,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.9734/ajrid/2020/v4i230145,parent,10.9734/ajrid/2020/v4i230145,,2020,2018-2026,ZA,animal,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.9734/ejnfs/2019/v9i430085,parent,10.9734/ejnfs/2019/v9i430085,,2019,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+ti:occurrenceandcharacterizationofescherichiacolio157h7andotherserotypesingoatandsheepmeatini,parent,,,2010,2010-2017,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.9734/mrji/2024/v34i41437,parent,10.9734/mrji/2024/v34i41437,,2024,2018-2026,ZA,human; animal; food,yes,yes,Haryana; Uttar Pradesh,2,Haryana,printed,located,Haryana,1,located
+doi:10.20546/ijcmas.2018.701.176,parent,10.20546/ijcmas.2018.701.176,,2018,2018-2026,ZA,human; animal; food,yes,yes,Mizoram,1,Mizoram,printed,located,Mizoram,1,located
+doi:10.5958/2394-5478.2016.00009.1,parent,10.5958/2394-5478.2016.00009.1,,2016,2010-2017,ZA,human,yes,yes,,0,,,no_institution,Madhya Pradesh,1,located
+doi:10.18805/ijar.b-5193,parent,10.18805/ijar.b-5193,,2024,2018-2026,ZA,animal,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+doi:10.18805/ijar.b-4877,parent,10.18805/ijar.b-4877,,2022,2018-2026,ZA,human,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.1055/s-0043-1774409,parent,10.1055/s-0043-1774409,,2023,2018-2026,ZA,human,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.4103/jnmo.jnmo_19_25,parent,10.4103/jnmo.jnmo_19_25,,2025,2018-2026,ZA,human,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.18805/ijar.b-3903,parent,10.18805/ijar.b-3903,,2020,2018-2026,ZA,animal,yes,yes,Mizoram,1,Mizoram,printed,located,Mizoram,1,located
+doi:10.18805/ajdfr.dr-2078,parent,10.18805/ajdfr.dr-2078,,2023,2018-2026,ZA,food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.14260/jemds/1481,parent,10.14260/jemds/1481,,2013,2010-2017,ZA,human,yes,yes,,0,,,no_institution,,0,none
+doi:10.5958/0974-8180.2018.00043.0,parent,10.5958/0974-8180.2018.00043.0,,2018,2018-2026,ZA,animal; environment,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+ti:incidenceofmultipledrugresistantbacilluscereusinsomepopularsnacksandsweetssoldinkolkatacit,parent,,,2017,2010-2017,"NA,NZ,ZA",food,yes,yes,,0,,,no_institution,,0,none
+ti:antibioticresistantsalmonellaserovarsisolatedfrommadhyapradeshjabalpurregion,parent,,,2013,2010-2017,ZA,human; environment,yes,yes,,0,,,no_institution,Madhya Pradesh,1,located
+doi:10.24086/cuesj.v3n1y2019.pp50-55,parent,10.24086/cuesj.v3n1y2019.pp50-55,,2019,2018-2026,ZA,human; animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.18805/ijar.b-4184,parent,10.18805/ijar.b-4184,,2021,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,Andhra Pradesh,1,located
+doi:10.15835/buasvmcn-fst:2026.0020,parent,10.15835/buasvmcn-fst:2026.0020,,2026,2018-2026,ZA,animal; food,yes,yes,Assam,1,Assam,printed,located,Assam,1,located
+doi:10.5376/mmr.2012.02.0001,parent,10.5376/mmr.2012.02.0001,,2012,2010-2017,ZA,animal; food,yes,yes,,0,,,no_institution,,0,none
+doi:10.30726/esij/v8.i1.2021.81005,parent,10.30726/esij/v8.i1.2021.81005,,2021,2018-2026,ZA,animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.1016/j.genrep.2026.102564,parent,10.1016/j.genrep.2026.102564,,2026,2018-2026,ZA,animal; food,yes,yes,Assam; West Bengal,2,West Bengal,printed + institution,located,West Bengal,1,located
+doi:10.33785/ijds.2020.v73i05.001,parent,10.33785/ijds.2020.v73i05.001,,2020,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.1007/s44338-026-00208-9,parent,10.1007/s44338-026-00208-9,,2026,2018-2026,ZA,human; animal,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.22159/ajpcr.2018.v11i1.21839,parent,10.22159/ajpcr.2018.v11i1.21839,,2018,2018-2026,ZA,human,yes,yes,Karnataka; West Bengal,2,Karnataka,printed,located,Karnataka,1,located
+doi:10.18805/ijar.b-4543,parent,10.18805/ijar.b-4543,,2021,2018-2026,ZA,food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.1111/jfs.70090,parent,10.1111/jfs.70090,,2026,2018-2026,ZA,food; environment,yes,yes,Rajasthan; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.47583/ijpsrr.2024.v84i08.019,parent,10.47583/ijpsrr.2024.v84i08.019,,2024,2018-2026,ZA,animal; food,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.51966/jvas.2024.55.1.14-24,parent,10.51966/jvas.2024.55.1.14-24,,2024,2018-2026,ZA,food,yes,yes,Maharashtra; Telangana,2,Telangana,printed,located,Maharashtra,1,located
+doi:10.56093/ijans.v95i4.157437,parent,10.56093/ijans.v95i4.157437,,2025,2018-2026,ZA,animal; food,yes,yes,Bihar; Uttar Pradesh,2,Bihar,printed,located,Bihar,1,located
+doi:10.56093/ijans.v90i12.113165,parent,10.56093/ijans.v90i12.113165,,2021,2018-2026,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.31080/asvs.2024.06.0842,parent,10.31080/asvs.2024.06.0842,,2024,2018-2026,ZA,human; animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.47278/book.zoon/2023.142,parent,10.47278/book.zoon/2023.142,,2023,2018-2026,ZA,unspecified,yes,yes,,0,,,no_institution,,0,none
+doi:10.1016/j.microb.2025.100627,parent,10.1016/j.microb.2025.100627,,2025,2018-2026,ZA,animal; food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.20546/ijcmas.2021.1002.022,parent,10.20546/ijcmas.2021.1002.022,,2021,2018-2026,ZA,environment,yes,yes,Haryana,1,Haryana,printed,located,Delhi; Haryana; Uttar Pradesh,3,located
+ti:surveillanceofaeromonassobriaandaeromonashydrophilafromcommercialfoodstuffsandenvironmenta,parent,,,2012,2010-2017,ZA,environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Kerala; Tamil Nadu,2,located
+doi:10.9734/jsrr/2026/v32i54170,parent,10.9734/jsrr/2026/v32i54170,,2026,2018-2026,ZA,animal; food,yes,yes,Delhi; Haryana; Rajasthan,3,Delhi,printed,located,Delhi,1,located
+doi:10.52635/eamr/14(s2)96-104,parent,10.52635/eamr/14(s2)96-104,,2024,2018-2026,"NA,NZ,ZA",animal; food; environment,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.24099/vet.arhiv.3004,parent,10.24099/vet.arhiv.3004,,2026,2018-2026,ZA,human; animal; food,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.18805/ajdfr.dr-2169,parent,10.18805/ajdfr.dr-2169,,2024,2018-2026,ZA,human; animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.55296/jiva/20.3.2022.93-100,parent,10.55296/jiva/20.3.2022.93-100,,2022,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,,0,none
+doi:10.56093/ijans.v90i11.111486,parent,10.56093/ijans.v90i11.111486,,2021,2018-2026,ZA,animal,yes,yes,Mizoram,1,Mizoram,printed,located,Mizoram,1,located
+doi:10.17511/ijpr.2017.i12.03,parent,10.17511/ijpr.2017.i12.03,,2017,2010-2017,ZA,human; environment,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.22271/veterinary.2026.v11.i6sa.3314,parent,10.22271/veterinary.2026.v11.i6sa.3314,,2026,2018-2026,ZA,animal,yes,yes,Kerala; Uttar Pradesh,2,Kerala,printed,located,,0,none
+doi:10.13140/rg.2.2.35413.90083,parent,10.13140/rg.2.2.35413.90083,,2022,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,Kerala,1,located
+doi:10.33619/2414-2948/124/25,parent,10.33619/2414-2948/124/25,,2026,2018-2026,ZA,animal; food,yes,yes,,0,,,foreign_only,,0,none
+doi:10.33289/ijrpc.10.3.2020.10(73),parent,10.33289/ijrpc.10.3.2020.10(73),,2020,2018-2026,ZA,animal; food,yes,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.5958/0974-0147.2021.00034.9,parent,10.5958/0974-0147.2021.00034.9,,2021,2018-2026,"NA,NZ,ZA",animal,yes,yes,Haryana; Uttar Pradesh,2,Haryana,printed,located,,0,none
+doi:10.36062/ijah.2026.04426,parent,10.36062/ijah.2026.04426,,2026,2018-2026,ZA,animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.22207/jpam.20.3.15,parent,10.22207/jpam.20.3.15,,2026,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,Rajasthan,1,located
+ti:antimicrobialresistancepatternobservedinsalmonellaspeciesobtainedfromvarioussources,parent,,,2015,2010-2017,ZA,unspecified,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.46243/jst.2024.v9.i11.pp21-26,parent,10.46243/jst.2024.v9.i11.pp21-26,,2024,2018-2026,ZA,human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1186/s12879-026-14114-8,parent,10.1186/s12879-026-14114-8,,2026,2018-2026,ZA,food; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.56093/ijans.v93i6.126892,parent,10.56093/ijans.v93i6.126892,,2023,2018-2026,ZA,human; animal,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.18203/2394-6040.ijcmph20232069,parent,10.18203/2394-6040.ijcmph20232069,,2023,2018-2026,ZA,unspecified,yes,yes,Haryana,1,Haryana,printed,located,,0,none
+doi:10.33545/26174693.2025.v9.i6sc.4525,parent,10.33545/26174693.2025.v9.i6sc.4525,,2025,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.5958/0974-0147.2021.00016.7,parent,10.5958/0974-0147.2021.00016.7,,2021,2018-2026,ZA,animal,yes,yes,Delhi; Haryana,2,Haryana,printed,located,,0,none
+doi:10.9734/jabb/2025/v28i72558,parent,10.9734/jabb/2025/v28i72558,,2025,2018-2026,ZA,animal; food,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.5799/jmid2011.03.0023,parent,10.5799/jmid2011.03.0023,,2011,2010-2017,ZA,animal; food,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.36948/ijfmr.2025.v07i06.62150,parent,10.36948/ijfmr.2025.v07i06.62150,,2025,2018-2026,ZA,unspecified,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.22159/ajpcr.2021.v14i8.41981,parent,10.22159/ajpcr.2021.v14i8.41981,,2021,2018-2026,ZA,animal; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.33545/26174693.2026.v10.i7e.8994,parent,10.33545/26174693.2026.v10.i7e.8994,,2026,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.22207/jpam.20.1.16,parent,10.22207/jpam.20.1.16,,2026,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.33545/26174693.2025.v9.i5sf.4468,parent,10.33545/26174693.2025.v9.i5sf.4468,,2025,2018-2026,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.56557/upjoz/2026/v47i45512,parent,10.56557/upjoz/2026/v47i45512,,2026,2018-2026,ZA,environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.20546/ijcmas.2018.701.415,parent,10.20546/ijcmas.2018.701.415,,2018,2018-2026,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+ti:prevalenceandantibioticresistancepatternofstaphylococcusaureusofdairyoriginfromudaipurraja,parent,,,2019,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,Rajasthan,1,located
+doi:10.5530/jam.2.4.4,parent,10.5530/jam.2.4.4,,2016,2010-2017,ZA,animal; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.22271/veterinary.2026.v11.i7sa.3597,parent,10.22271/veterinary.2026.v11.i7sa.3597,,2026,2018-2026,ZA,human; animal; environment,yes,yes,,0,,,no_institution,Karnataka,1,located
+doi:10.18805/ijar.b-4162,parent,10.18805/ijar.b-4162,,2021,2018-2026,ZA,human; animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.5958/0974-8180.2023.00039.9,parent,10.5958/0974-8180.2023.00039.9,,2023,2018-2026,ZA,human; animal,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.5958/j.2319-5886.3.2.054,parent,10.5958/j.2319-5886.3.2.054,,2014,2010-2017,ZA,human,yes,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.62541/jaspi125,parent,10.62541/jaspi125,,2026,2018-2026,"NA,NZ,ZA",animal; food; environment,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,,0,none
+doi:10.56093/ijans.v93i04.128844,parent,10.56093/ijans.v93i04.128844,,2023,2018-2026,ZA,animal; food,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.4038/sljch.v53i1.10702,parent,10.4038/sljch.v53i1.10702,,2024,2018-2026,ZA,human,yes,yes,Delhi; Rajasthan; Uttar Pradesh,3,Delhi,printed,located,,0,none
+ti:antibacterialsensitivityofecoliisolatedfrommilkandmilkproductsinjabalpurindia,parent,,,2020,2018-2026,"NA,NZ,ZA",food,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,Madhya Pradesh,1,located
+doi:10.4103/ijcm.ijcm_1008_21,parent,10.4103/ijcm.ijcm_1008_21,35368492,2022,2018-2026,ZA,human; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.33545/26174693.2025.v9.i9e.5607,parent,10.33545/26174693.2025.v9.i9e.5607,,2025,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.18311/ti/2025/v32i4/48281,parent,10.18311/ti/2025/v32i4/48281,,2025,2018-2026,ZA,human; animal; food,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+ti:behaviouralstudytounderstandtheintentionsofveterinariansandparavetsofpunjabtowardsantimicr,parent,,,2019,2018-2026,"NA,NZ,ZA",animal; food,yes,yes,,0,,,no_institution,Punjab,1,located
+doi:10.52635/eamr/14(s2)81-85,parent,10.52635/eamr/14(s2)81-85,,2024,2018-2026,ZA,animal; food,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,Madhya Pradesh,1,located
+doi:10.1080/10807039.2018.1447361,parent,10.1080/10807039.2018.1447361,,2018,2018-2026,ZA,environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Puducherry,1,located
+doi:10.9734/jabb/2025/v28i52323,parent,10.9734/jabb/2025/v28i52323,,2025,2018-2026,ZA,animal; food,yes,yes,Assam,1,Assam,printed,located,Assam,1,located
+doi:10.21275/sr251110221623,parent,10.21275/sr251110221623,,2025,2018-2026,ZA,human; environment,yes,yes,Bihar,1,Bihar,printed,located,Bihar,1,located
+doi:10.18231/j.ijirm.17224.1784024569,parent,10.18231/j.ijirm.17224.1784024569,,2026,2018-2026,ZA,human,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.5958/0974-8180.2022.00014.9,parent,10.5958/0974-8180.2022.00014.9,,2022,2018-2026,ZA,animal,yes,yes,Uttarakhand,1,Uttarakhand,printed,located,Uttarakhand,1,located
+doi:10.18805/ijare.a-5681,parent,10.18805/ijare.a-5681,,2021,2018-2026,ZA,food; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Karnataka,1,located
+doi:10.9734/jabb/2024/v27i121841,parent,10.9734/jabb/2024/v27i121841,,2024,2018-2026,ZA,animal; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.12691/ajfn-13-1-1,parent,10.12691/ajfn-13-1-1,,2025,2018-2026,ZA,animal; food,yes,yes,Gujarat; Maharashtra,2,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.36347/sjams.2020.v08i09.018,parent,10.36347/sjams.2020.v08i09.018,,2020,2018-2026,ZA,human; environment,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.33545/26174693.2026.v10.i8b.9478,parent,10.33545/26174693.2026.v10.i8b.9478,,2026,2018-2026,ZA,animal; food,yes,yes,Andhra Pradesh; Uttar Pradesh,2,Uttar Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.3390/challe13020066,parent,10.3390/challe13020066,,2022,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,Karnataka,1,located
+doi:10.18203/2320-6012.ijrms20262329,parent,10.18203/2320-6012.ijrms20262329,,2026,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.18805/ijar.b-4835,parent,10.18805/ijar.b-4835,,2022,2018-2026,ZA,animal; food,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+doi:10.9734/jabb/2026/v29i43847,parent,10.9734/jabb/2026/v29i43847,,2026,2018-2026,ZA,animal; food,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,Madhya Pradesh,1,located
+doi:10.22271/chemi.2020.v8.i3al.9607,parent,10.22271/chemi.2020.v8.i3al.9607,,2020,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.56557/upjoz/2026/v47i135726,parent,10.56557/upjoz/2026/v47i135726,,2026,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.18203/2319-2003.ijbcp20150370,parent,10.18203/2319-2003.ijbcp20150370,,2015,2010-2017,ZA,human,yes,yes,Bihar; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.21275/mr241218144026,parent,10.21275/mr241218144026,,2024,2018-2026,ZA,environment,yes,yes,Bihar,1,Bihar,printed,located,Bihar,1,located
+doi:10.5958/0973-970x.2024.00009.9,parent,10.5958/0973-970x.2024.00009.9,,2024,2018-2026,ZA,animal,yes,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.36106/ijsr/0107673,parent,10.36106/ijsr/0107673,,2023,2018-2026,ZA,human,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.18502/jfqhc.9.1.9685,parent,10.18502/jfqhc.9.1.9685,,2022,2018-2026,ZA,food,yes,yes,,0,,,no_institution,,0,none
+doi:10.22271/veterinary.2026.v11.i5d.3282,parent,10.22271/veterinary.2026.v11.i5d.3282,,2026,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.48165/ijvsbt.18.4.15,parent,10.48165/ijvsbt.18.4.15,,2022,2018-2026,ZA,animal; environment,yes,yes,Andhra Pradesh; Telangana,2,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.33545/26174693.2024.v8.i4sf.1005,parent,10.33545/26174693.2024.v8.i4sf.1005,,2024,2018-2026,ZA,food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.5958/0973-9718.2023.00010.7,parent,10.5958/0973-9718.2023.00010.7,,2023,2018-2026,ZA,human; animal; environment,yes,yes,Goa; Karnataka,2,Karnataka,printed,located,Goa; Karnataka,2,located
+doi:10.14202/ijoh.2026.120-136,parent,10.14202/ijoh.2026.120-136,,2026,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.1016/j.genrep.2026.102582,parent,10.1016/j.genrep.2026.102582,,2026,2018-2026,ZA,unspecified,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.33545/26174693.2025.v9.i6sc.4522,parent,10.33545/26174693.2025.v9.i6sc.4522,,2025,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.20546/ijcmas.2020.907.335,parent,10.20546/ijcmas.2020.907.335,,2020,2018-2026,ZA,animal; food,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.36948/ijfmr.2024.v06i01.14255,parent,10.36948/ijfmr.2024.v06i01.14255,,2024,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.5005/jp-journals-10081-1205,parent,10.5005/jp-journals-10081-1205,,2019,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.53879/id.59.02.12611,parent,10.53879/id.59.02.12611,,2022,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,Uttar Pradesh,1,located
+doi:10.22207/jpam.20.2.36,parent,10.22207/jpam.20.2.36,,2026,2018-2026,ZA,food; environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.36106/ijsr/7024516,parent,10.36106/ijsr/7024516,,2025,2018-2026,ZA,food,yes,yes,Haryana; Uttar Pradesh,2,Haryana,printed,located,Haryana,1,located
+doi:10.9734/jamb/2025/v25i8984,parent,10.9734/jamb/2025/v25i8984,,2025,2018-2026,ZA,animal; food; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.9734/ejnfs/2025/v17i81820,parent,10.9734/ejnfs/2025/v17i81820,,2025,2018-2026,ZA,animal; food; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.5005/jp-journals-10068-0014,parent,10.5005/jp-journals-10068-0014,,2018,2018-2026,ZA,unspecified,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.33545/26174693.2026.v10.i3i.7966,parent,10.33545/26174693.2026.v10.i3i.7966,,2026,2018-2026,ZA,human; animal; food; environment,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.69622/30108757,parent,10.69622/30108757,,2025,2018-2026,ZA,human; animal; environment,yes,yes,,0,,,no_institution,,0,none
+ti:spectrumofinvitrodrugsensitivityofsalmonellabacilliandclinicalprofileoftyphoidpatientspres,parent,,,2017,2010-2017,ZA,human,yes,yes,,0,,,no_institution,,0,none
+doi:10.4103/sijm.sijm_2_25,parent,10.4103/sijm.sijm_2_25,,2025,2018-2026,ZA,unspecified,yes,yes,Haryana; West Bengal,2,Haryana,printed,located,,0,none
+doi:10.1093/ije/dyv096.039,parent,10.1093/ije/dyv096.039,,2015,2010-2017,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.61882/jommid.13.3.177,parent,10.61882/jommid.13.3.177,,2025,2018-2026,ZA,human,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.36062/ijah.2025.09225,parent,10.36062/ijah.2025.09225,,2025,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.5958/0974-0147.2021.00021.0,parent,10.5958/0974-0147.2021.00021.0,,2021,2018-2026,ZA,animal; food; environment,yes,yes,Karnataka; Tamil Nadu,2,Karnataka,printed,located,,0,none
+ti:antimicrobialsusceptibilityprofileofbacteriafrompoultrylitteracrosssectionaldescriptivestu,parent,,,2026,2018-2026,ZA,animal; environment,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.30574/wjbphs.2026.27.2.0415,parent,10.30574/wjbphs.2026.27.2.0415,,2026,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.18805/ijar.b-5551,parent,10.18805/ijar.b-5551,,2025,2018-2026,ZA,human; animal; environment,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.51966/jvas.2026.57.2.263-270,parent,10.51966/jvas.2026.57.2.263-270,,2026,2018-2026,ZA,animal; food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.9734/afsj/2020/v18i330217,parent,10.9734/afsj/2020/v18i330217,,2020,2018-2026,ZA,human; animal; food,yes,yes,West Bengal,1,West Bengal,printed,located,West Bengal,1,located
+doi:10.5005/ujms-11060-0003,parent,10.5005/ujms-11060-0003,,2026,2018-2026,ZA,human,yes,yes,Delhi; Haryana,2,Haryana,printed,located,,0,none
+ti:ethnoveterinarypracticemaybeanalternativetoantibioticsindairycattle,parent,,,2024,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.4038/sljid.v15i1.8711,parent,10.4038/sljid.v15i1.8711,,2025,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.3390/aerobiology4010005,parent,10.3390/aerobiology4010005,,2026,2018-2026,ZA,unspecified,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.21276/apalm.3562,parent,10.21276/apalm.3562,,2025,2018-2026,ZA,human; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+ti:acasecohortstudyonclinicalutilityofgarenoxacinmesylateintyphoidretrospective,parent,,,2015,2010-2017,ZA,human,yes,yes,,0,,,no_institution,Delhi,1,located
+doi:10.18203/2320-6012.ijrms20261077,parent,10.18203/2320-6012.ijrms20261077,,2026,2018-2026,ZA,human; animal,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.4103/jmms.jmms_65_25,parent,10.4103/jmms.jmms_65_25,,2025,2018-2026,ZA,human; environment,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.30574/wjbphs.2023.14.2.0206,parent,10.30574/wjbphs.2023.14.2.0206,,2023,2018-2026,ZA,food,yes,yes,,0,,,no_institution,,0,none
+doi:10.18203/2394-6040.ijcmph20251406,parent,10.18203/2394-6040.ijcmph20251406,,2025,2018-2026,ZA,unspecified,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.56557/upjoz/2025/v46i64847,parent,10.56557/upjoz/2025/v46i64847,,2025,2018-2026,ZA,human; animal; food,yes,yes,Jharkhand,1,Jharkhand,printed,located,,0,none
+doi:10.47648/jmsr.2018.v2801.02,parent,10.47648/jmsr.2018.v2801.02,,2018,2018-2026,ZA,human; environment,yes,yes,,0,,,foreign_only,,0,none
+doi:10.36348/sjmps.2020.v06i02.002,parent,10.36348/sjmps.2020.v06i02.002,,2020,2018-2026,"NA,NZ,ZA",human; animal; food,yes,yes,Uttarakhand,1,Uttarakhand,printed,located,,0,none
+ti:astudyonefficacyofazithromycininuncomplicatedentericfeverineasternbihar,parent,,,2018,2018-2026,ZA,human,yes,yes,Bihar,1,Bihar,printed,located,Bihar,1,located
+doi:10.5210/ojphi.v11i1.9828,parent,10.5210/ojphi.v11i1.9828,,2019,2018-2026,ZA,human,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.46909/alse-571122,parent,10.46909/alse-571122,,2024,2018-2026,ZA,animal; food,yes,yes,Mizoram; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.4103/neurol-india.neurol-india-d-25-00707,parent,10.4103/neurol-india.neurol-india-d-25-00707,42087665,2026,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1186/s12866-026-05479-6,parent,10.1186/s12866-026-05479-6,,2026,2018-2026,ZA,unspecified,yes,yes,Delhi; Manipur; West Bengal,3,Manipur,printed,located,Manipur,1,located
+doi:10.20546/ijcmas.2020.908.085,parent,10.20546/ijcmas.2020.908.085,,2020,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.4038/sljid.v12i2.8436,parent,10.4038/sljid.v12i2.8436,,2022,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.18203/2349-3291.ijcp20160183,parent,10.18203/2349-3291.ijcp20160183,,2016,2010-2017,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.7860/jcdr/2022/51989.16059,parent,10.7860/jcdr/2022/51989.16059,,2022,2018-2026,ZA,human,yes,yes,,0,,,no_institution,Puducherry,1,located
+doi:10.22037/afb.v9i2.37141,parent,10.22037/afb.v9i2.37141,,2022,2018-2026,ZA,unspecified,yes,yes,,0,,,foreign_only,,0,none
+doi:10.33785/ijds.2024.v77i05.008,parent,10.33785/ijds.2024.v77i05.008,,2024,2018-2026,ZA,animal; food,yes,yes,Delhi; Jammu and Kashmir and Ladakh,2,Delhi,printed + institution,located,Uttarakhand,1,located
+ti:biofilmformationpotentialityofsomeantibioticresistantbacilluscereusisolatesfromfreshrawchh,parent,,,2016,2010-2017,ZA,food,yes,yes,,0,,,no_institution,,0,none
+doi:10.5799/jmid.700507,parent,10.5799/jmid.700507,,2020,2018-2026,ZA,unspecified,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.9734/jamb/2026/v26i21070,parent,10.9734/jamb/2026/v26i21070,,2026,2018-2026,ZA,human; animal; food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.33545/26180723.2025.v8.i6sa.2018,parent,10.33545/26180723.2025.v8.i6sa.2018,,2025,2018-2026,ZA,animal; food,yes,yes,Rajasthan,1,Rajasthan,printed,located,,0,none
+doi:10.18805/ijar.b-5216,parent,10.18805/ijar.b-5216,,2024,2018-2026,ZA,human; animal,yes,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+ti:areviewtyphoidfever,parent,,,2018,2018-2026,ZA,environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.18535/jmscr/v7i1.167,parent,10.18535/jmscr/v7i1.167,,2019,2018-2026,ZA,human; environment,yes,yes,Bihar,1,Bihar,printed,located,Bihar,1,located
+doi:10.4103/cmrp.cmrp_134_22,parent,10.4103/cmrp.cmrp_134_22,,2023,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.14260/jemds/2019/497,parent,10.14260/jemds/2019/497,,2019,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.9734/ejnfs/2024/v16i71469,parent,10.9734/ejnfs/2024/v16i71469,,2024,2018-2026,ZA,food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.23910/1.2026.6521,parent,10.23910/1.2026.6521,,2026,2018-2026,ZA,human; animal; environment,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,Madhya Pradesh,1,located
+doi:10.52403/ijhsr.20260526,parent,10.52403/ijhsr.20260526,,2026,2018-2026,ZA,human,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.5455/njppp.2023.13.03158202305042023,parent,10.5455/njppp.2023.13.03158202305042023,,2023,2018-2026,ZA,human,yes,yes,,0,,,no_institution,,0,none
+doi:10.21275/sr26113151757,parent,10.21275/sr26113151757,,2026,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.33545/26174693.2026.v10.i4g.8215,parent,10.33545/26174693.2026.v10.i4g.8215,,2026,2018-2026,ZA,animal; food,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.5005/jp-journals-10081-1428,parent,10.5005/jp-journals-10081-1428,,2024,2018-2026,ZA,human; environment,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.33545/26180723.2025.v8.i9sa.2388,parent,10.33545/26180723.2025.v8.i9sa.2388,,2025,2018-2026,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.7860/jcdr/2025/80705.21420,parent,10.7860/jcdr/2025/80705.21420,,2025,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.56450/jefi.2026.v4i02.002,parent,10.56450/jefi.2026.v4i02.002,,2026,2018-2026,ZA,unspecified,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.56042/ijms.v52i08.11019,parent,10.56042/ijms.v52i08.11019,,2023,2018-2026,ZA,food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+ti:bacterialandparasiticprofileofpaediatricdiarrhoeaanddysenteryinatertiarycarehospitalinsout,parent,,,2017,2010-2017,ZA,human,yes,yes,,0,,,no_institution,,0,none
+doi:10.9734/jamb/2019/v18i130157,parent,10.9734/jamb/2019/v18i130157,,2019,2018-2026,ZA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.20546/ijcmas.2024.1305.015,parent,10.20546/ijcmas.2024.1305.015,,2024,2018-2026,ZA,human,yes,yes,,0,,,no_institution,,0,none
+doi:10.31018/jans.v9i3.1426,parent,10.31018/jans.v9i3.1426,,2017,2010-2017,ZA,animal,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.18006/2016.4(3s).242.248,parent,10.18006/2016.4(3s).242.248,,2016,2010-2017,ZA,human,yes,yes,Haryana,1,Haryana,printed,located,Haryana; Rajasthan,2,located
+ti:wholegenomesequenceanalysisofndm1cmy4andshv12coproducingsalmonellaentericaserovartyphimuri,parent,,,2018,2018-2026,ZA,human,yes,yes,Tamil Nadu; West Bengal,2,West Bengal,printed,located,,0,none
+doi:10.9734/jsrr/2024/v30i92413,parent,10.9734/jsrr/2024/v30i92413,,2024,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.33785/ijds.2021.v74i04.009,parent,10.33785/ijds.2021.v74i04.009,,2021,2018-2026,"NA,NZ,ZA",human; animal,yes,yes,,0,,,no_institution,Punjab,1,located
+doi:10.33545/2618060x.2024.v7.i3sd.450,parent,10.33545/2618060x.2024.v7.i3sd.450,,2024,2018-2026,ZA,human; animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.56093/ijans.v94i12.152989,parent,10.56093/ijans.v94i12.152989,,2024,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.22207/jpam.19.4.32,parent,10.22207/jpam.19.4.32,,2025,2018-2026,ZA,food,yes,yes,,0,,,no_institution,,0,none
+doi:10.1016/j.microb.2026.100733,parent,10.1016/j.microb.2026.100733,,2026,2018-2026,ZA,human; food,yes,yes,Haryana; Jammu and Kashmir and Ladakh; Karnataka; Uttar Pradesh,4,Uttar Pradesh,printed,located,Assam,1,located
+doi:10.32553/ijmbs.v3i7.357,parent,10.32553/ijmbs.v3i7.357,,2019,2018-2026,ZA,human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.5455/ijlr.20171009021531,parent,10.5455/ijlr.20171009021531,,2018,2018-2026,ZA,human; food,yes,yes,,0,,,no_institution,Puducherry,1,located
+doi:10.1080/29986990.2025.2469919,parent,10.1080/29986990.2025.2469919,,2025,2018-2026,ZA,food; environment,yes,yes,Andhra Pradesh; Delhi; Kerala,3,Kerala,printed + institution,located,Andhra Pradesh,1,located
+doi:10.18805/ajdfr.dr-2104,parent,10.18805/ajdfr.dr-2104,,2023,2018-2026,ZA,unspecified,yes,yes,Mizoram,1,Mizoram,printed,located,Mizoram,1,located
+doi:10.56557/ajmab/2026/v11i210720,parent,10.56557/ajmab/2026/v11i210720,,2026,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.13140/rg.2.2.34127.38567,parent,10.13140/rg.2.2.34127.38567,,2018,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,Rajasthan,1,located
+doi:10.52635/eamr/14.2.287-293,parent,10.52635/eamr/14.2.287-293,,2024,2018-2026,ZA,human; animal,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,Himachal Pradesh,1,located
+doi:10.18203/2349-3291.ijcp20201151,parent,10.18203/2349-3291.ijcp20201151,,2020,2018-2026,ZA,human; environment,yes,yes,Telangana,1,Telangana,printed,located,Telangana,1,located
+doi:10.1186/s12879-026-14103-x,parent,10.1186/s12879-026-14103-x,,2026,2018-2026,ZA,unspecified,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1016/j.jafr.2024.100973,parent,10.1016/j.jafr.2024.100973,,2024,2018-2026,ZA,unspecified,yes,yes,Delhi; Punjab; Rajasthan; Uttar Pradesh,4,Uttar Pradesh,printed,located,,0,none
+doi:10.25259/jch_15_2024,parent,10.25259/jch_15_2024,,2024,2018-2026,ZA,unspecified,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.37591/rrjomv.v12i3.3031,parent,10.37591/rrjomv.v12i3.3031,,2022,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.12688/f1000research.131679.1,parent,10.12688/f1000research.131679.1,,2023,2018-2026,ZA,food; environment,yes,no,,0,,,not_in_openalex,Gujarat,1,located
+doi:10.1007/s42452-025-06977-4,parent,10.1007/s42452-025-06977-4,,2025,2018-2026,ZA,animal,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.14202/ijoh.2023.166-171,parent,10.14202/ijoh.2023.166-171,,2023,2018-2026,ZA,human; animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1093/jacamr/dlac071,parent,10.1093/jacamr/dlac071,35928476,2022,2018-2026,NA,human; environment,yes,yes,,0,,,foreign_only,,0,none
+doi:10.3390/w18141725,parent,10.3390/w18141725,,2026,2018-2026,ZA,environment,yes,yes,Assam; Uttarakhand,2,Assam,printed,located,,0,none
+ti:aonehealthapproachtofightwaterborneantimicrobialresistanceinindia,parent,,,2025,2018-2026,ZA,unspecified,yes,yes,,0,,,no_institution,,0,none
+ti:antimicrobialresistanceinindiabridgingthegapbetweenpolicyandpracticethroughaonehealthappro,parent,,,2026,2018-2026,ZA,unspecified,yes,yes,Chhattisgarh; Maharashtra,2,Chhattisgarh,printed,located,,0,none
+doi:10.1016/j.onehlt.2026.101380,parent,10.1016/j.onehlt.2026.101380,41953110,2026,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.36062/ijah.2026.spl.06426,parent,10.36062/ijah.2026.spl.06426,,2026,2018-2026,ZA,unspecified,yes,yes,Chhattisgarh,1,Chhattisgarh,printed,located,Chhattisgarh,1,located
+doi:10.18231/j.ajmpr.14612.1776073564,parent,10.18231/j.ajmpr.14612.1776073564,,2026,2018-2026,ZA,animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.22207/jpam.20.2.47,parent,10.22207/jpam.20.2.47,,2026,2018-2026,ZA,environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.2174/0122113525456696260414090002,parent,10.2174/0122113525456696260414090002,,2026,2018-2026,ZA,environment,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,Himachal Pradesh,1,located
+doi:10.1021/acsestwater.5c01393,parent,10.1021/acsestwater.5c01393,,2026,2018-2026,ZA,environment,yes,yes,Assam; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.7324/jabb.2026.319630,parent,10.7324/jabb.2026.319630,,2026,2018-2026,ZA,food,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.1186/s44280-025-00091-1,parent,10.1186/s44280-025-00091-1,,2025,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1098/rstb.2025.0046,parent,10.1098/rstb.2025.0046,42132026,2026,2018-2026,NZ,food; environment,no,yes,Tamil Nadu; Telangana,2,Telangana,printed,located,,0,none
+doi:10.1007/s12571-025-01633-6,parent,10.1007/s12571-025-01633-6,41908078,2026,2018-2026,NZ,food,no,yes,Tamil Nadu; Telangana,2,Telangana,printed,located,,0,none
+doi:10.3389/fmicb.2022.905050,parent,10.3389/fmicb.2022.905050,35783415,2022,2018-2026,"NA,NZ,ZA",animal,yes,yes,Telangana,1,Telangana,printed,located,,0,none
+doi:10.1016/j.jpeds.2021.03.010,parent,10.1016/j.jpeds.2021.03.010,33713662,2021,2018-2026,"NA,NZ,ZA",human,yes,yes,Chandigarh,1,Chandigarh,printed,located,Chandigarh,1,located
+doi:10.1038/s41598-017-14791-1,parent,10.1038/s41598-017-14791-1,29089611,2017,2010-2017,ZA,unspecified,yes,yes,Delhi; Haryana; Karnataka; West Bengal,4,Haryana,printed,located,,0,none
+doi:10.1016/j.envpol.2026.128990,parent,10.1016/j.envpol.2026.128990,42617936,2026,2018-2026,ZA,food; environment,yes,yes,Tamil Nadu,1,Tamil Nadu,institution,located,Tamil Nadu,1,located
+doi:10.1186/s12866-026-05288-x,parent,10.1186/s12866-026-05288-x,42316004,2026,2018-2026,ZA,food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1016/j.micpath.2026.108413,parent,10.1016/j.micpath.2026.108413,41780768,2026,2018-2026,ZA,food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.7759/cureus.102364,parent,10.7759/cureus.102364,41769448,2026,2018-2026,ZA,human,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.1002/bab.2785,parent,10.1002/bab.2785,40395173,2025,2018-2026,ZA,environment,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.1093/jaoacint/qsaf037,parent,10.1093/jaoacint/qsaf037,40249671,2025,2018-2026,ZA,food,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+doi:10.1089/fpd.2023.0017,parent,10.1089/fpd.2023.0017,39761073,2026,2018-2026,ZA,food,yes,yes,Karnataka; Kerala,2,Kerala,printed,located,Assam,1,located
+doi:10.2166/wh.2024.338,parent,10.2166/wh.2024.338,39340373,2024,2018-2026,ZA,food; environment,yes,yes,Goa; Kerala; Tamil Nadu,3,Kerala,printed,located,,0,none
+doi:10.1016/j.diagmicrobio.2024.116354,parent,10.1016/j.diagmicrobio.2024.116354,38776664,2024,2018-2026,ZA,human,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.2166/wh.2024.382,parent,10.2166/wh.2024.382,38678425,2024,2018-2026,ZA,food; environment,yes,yes,Kerala,1,Kerala,printed,located,Andhra Pradesh,1,located
+doi:10.1093/jaoacint/qsae011,parent,10.1093/jaoacint/qsae011,38366611,2024,2018-2026,ZA,environment,yes,yes,Andhra Pradesh; Delhi; Haryana; Kerala; Maharashtra,5,Kerala,printed,located,Andhra Pradesh,1,located
+doi:10.1016/j.jiph.2023.11.002,parent,10.1016/j.jiph.2023.11.002,37977981,2023,2018-2026,ZA,animal; food,yes,yes,Delhi; Punjab,2,Punjab,printed,located,,0,none
+doi:10.1007/s11356-023-29924-5,parent,10.1007/s11356-023-29924-5,37740157,2023,2018-2026,ZA,food,yes,yes,Karnataka; Kerala,2,Karnataka,printed,located,,0,none
+doi:10.1007/s11356-023-25639-9,parent,10.1007/s11356-023-25639-9,36773268,2023,2018-2026,ZA,animal; food; environment,yes,yes,Himachal Pradesh; Uttar Pradesh,2,Himachal Pradesh,printed,located,,0,none
+doi:10.1016/j.jgar.2022.09.014,parent,10.1016/j.jgar.2022.09.014,36216290,2022,2018-2026,ZA,food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1186/s12866-022-02640-9,parent,10.1186/s12866-022-02640-9,36183083,2022,2018-2026,ZA,food,yes,yes,Delhi; Kerala; Maharashtra; Tamil Nadu,4,Kerala,printed,located,,0,none
+doi:10.1016/j.ijmmb.2022.07.015,parent,10.1016/j.ijmmb.2022.07.015,35987666,2022,2018-2026,ZA,unspecified,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.ijid.2022.03.050,parent,10.1016/j.ijid.2022.03.050,35364283,2022,2018-2026,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1111/jam.15209,parent,10.1111/jam.15209,34245665,2022,2018-2026,ZA,animal,yes,yes,Delhi; Uttar Pradesh,2,Delhi,printed,located,,0,none
+doi:10.1016/j.anaerobe.2020.102242,parent,10.1016/j.anaerobe.2020.102242,32682908,2020,2018-2026,ZA,animal,yes,yes,Meghalaya,1,Meghalaya,printed,located,,0,none
+doi:10.1016/j.marpolbul.2020.111171,parent,10.1016/j.marpolbul.2020.111171,32469781,2020,2018-2026,ZA,environment,yes,yes,Maharashtra; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1016/s2542-5196(19)30236-0,parent,10.1016/s2542-5196(19)30236-0,31868596,2019,2018-2026,ZA,animal; food; environment,yes,yes,,0,,,foreign_only,Karnataka,1,located
+doi:10.1371/journal.pone.0223475,parent,10.1371/journal.pone.0223475,31600289,2019,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.1111/lam.13216,parent,10.1111/lam.13216,31506974,2019,2018-2026,ZA,human; animal; environment,yes,yes,Manipur; Mizoram; West Bengal,3,Mizoram,printed,located,,0,none
+doi:10.4103/ijmr.ijmr_1302_17,parent,10.4103/ijmr.ijmr_1302_17,31249207,2019,2018-2026,ZA,unspecified,yes,yes,Delhi,1,Delhi,printed,located,,0,none
+doi:10.1089/mdr.2019.0031,parent,10.1089/mdr.2019.0031,31219408,2019,2018-2026,ZA,food,yes,yes,Delhi; Kerala,2,Delhi,printed,located,,0,none
+doi:10.4103/ijmr.ijmr_2_18,parent,10.4103/ijmr.ijmr_2_18,31219075,2019,2018-2026,ZA,animal,yes,yes,Delhi; Karnataka,2,Delhi,printed,located,,0,none
+doi:10.1099/mgen.0.000275,parent,10.1099/mgen.0.000275,31166889,2019,2018-2026,ZA,unspecified,yes,yes,Chandigarh,1,Chandigarh,printed,located,,0,none
+doi:10.1016/j.jgar.2018.10.004,parent,10.1016/j.jgar.2018.10.004,30312828,2018,2018-2026,ZA,unspecified,yes,yes,Bihar; Karnataka; Uttarakhand,3,Uttarakhand,printed,located,,0,none
+doi:10.4103/ijmm.ijmm_18_236,parent,10.4103/ijmm.ijmm_18_236,30084427,2018,2018-2026,ZA,human; animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.4315/0362-028x.jfp-17-156,parent,10.4315/0362-028x.jfp-17-156,29154715,2017,2010-2017,ZA,human; food,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1099/jmm.0.000390,parent,10.1099/jmm.0.000390,27902389,2016,2010-2017,ZA,human,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1016/j.ijid.2016.11.409,parent,10.1016/j.ijid.2016.11.409,27894983,2017,2010-2017,ZA,human,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.4103/0971-5916.193293,parent,10.4103/0971-5916.193293,27834330,2016,2010-2017,ZA,unspecified,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,,0,none
+doi:10.1093/trstmh/trw051,parent,10.1093/trstmh/trw051,27618918,2016,2010-2017,ZA,human,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1007/s40291-016-0191-6,parent,10.1007/s40291-016-0191-6,26951258,2016,2010-2017,ZA,human,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1093/trstmh/trv036,parent,10.1093/trstmh/trv036,25979527,2015,2010-2017,ZA,unspecified,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.1007/s12038-014-9425-0,parent,10.1007/s12038-014-9425-0,24845506,2014,2010-2017,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.1128/aac.02931-14,parent,10.1128/aac.02931-14,24777098,2014,2010-2017,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.20506/rst.32.2.2213,parent,10.20506/rst.32.2.2213,24761734,2013,2010-2017,ZA,human; animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.1016/j.ijantimicag.2013.01.011,parent,10.1016/j.ijantimicag.2013.01.011,23453618,2013,2010-2017,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1089/mdr.2012.0071,parent,10.1089/mdr.2012.0071,23330551,2013,2010-2017,ZA,unspecified,yes,yes,Chandigarh; Delhi; Punjab,3,Punjab,printed + institution,located,,0,none
+pmid:22885270,parent,,22885270,2012,2010-2017,ZA,human,yes,yes,Andaman and Nicobar Islands,1,Andaman and Nicobar Islands,printed,located,Andaman and Nicobar Islands; Kerala,2,located
+doi:10.4103/0255-0857.93017,parent,10.4103/0255-0857.93017,22361757,2012,2010-2017,ZA,human,yes,yes,Delhi; Uttar Pradesh,2,Delhi,printed,located,,0,none
+doi:10.1111/j.1750-3841.2011.02303.x,parent,10.1111/j.1750-3841.2011.02303.x,21824136,2011,2010-2017,ZA,food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.1080/10495398.2011.570132,parent,10.1080/10495398.2011.570132,21774624,2011,2010-2017,ZA,animal,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+pmid:21537098,parent,,21537098,2011,2010-2017,ZA,human; environment,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.1007/s12223-026-01454-w,parent,10.1007/s12223-026-01454-w,41784906,2026,2018-2026,ZA,human; food,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.3390/antibiotics14111075,parent,10.3390/antibiotics14111075,41301571,2025,2018-2026,ZA,human; food; environment,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1093/ofid/ofae733,parent,10.1093/ofid/ofae733,39822270,2025,2018-2026,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+ti:contaminationoflongtermmanurefertilizedindianpaddysoilswithveterinaryantibioticsimpactonba,parent,,,2023,2018-2026,ZA,animal; environment,yes,yes,Andhra Pradesh; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.22541/au.162418093.30178049/v1,parent,10.22541/au.162418093.30178049/v1,,2021,2018-2026,ZA,animal,yes,yes,Assam; Delhi; Karnataka; Kerala; Meghalaya; Uttar Pradesh,6,Karnataka,printed + institution,located,Delhi,1,located
+ti:highprevalenceofantimicrobialresistanceinescherichiacolisalmonellasppandstaphylococcusaure,parent,,,2020,2018-2026,ZA,human; animal; food,yes,yes,Rajasthan,1,Rajasthan,printed,located,Rajasthan,1,located
+doi:10.1007/s13213-015-1053-x,parent,10.1007/s13213-015-1053-x,,2015,2010-2017,ZA,environment,yes,yes,Kerala,1,Kerala,printed,located,,0,none
+ti:whatsinthemilkaflatoxinandantibioticresiduesincowsmilkinassamnortheastindia,parent,,,2015,2010-2017,"NA,NZ,ZA",animal; food,yes,no,,0,,,not_in_openalex,Assam,1,located
+doi:10.9734/ijpr/2024/v13i4302,parent,10.9734/ijpr/2024/v13i4302,,2024,2018-2026,ZA,animal; environment,yes,yes,Maharashtra; Uttarakhand,2,Maharashtra,printed,located,Kerala; Uttarakhand,2,located
+doi:10.2478/aoas-2025-0060,parent,10.2478/aoas-2025-0060,,2025,2018-2026,ZA,food; environment,yes,yes,Haryana; Kerala,2,Kerala,printed,located,,0,none
+doi:10.1016/j.cegh.2026.102410,parent,10.1016/j.cegh.2026.102410,,2026,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.20546/ijcmas.2018.707.110,parent,10.20546/ijcmas.2018.707.110,,2018,2018-2026,ZA,human; food; environment,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.31080/asmi.2019.02.0315,parent,10.31080/asmi.2019.02.0315,,2019,2018-2026,ZA,food; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.20546/ijcmas.2017.603.262,parent,10.20546/ijcmas.2017.603.262,,2017,2010-2017,ZA,food,yes,yes,Bihar,1,Bihar,printed,located,Bihar,1,located
+doi:10.1080/23311932.2016.1235458,parent,10.1080/23311932.2016.1235458,,2016,2010-2017,ZA,human; animal; food,yes,yes,Telangana; Uttar Pradesh,2,Telangana,printed,located,,0,none
+doi:10.51847/uwgyw11wyg,parent,10.51847/uwgyw11wyg,,2023,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.22207/jpam.20.1.31,parent,10.22207/jpam.20.1.31,,2026,2018-2026,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.56093/ijans.v92i6.96034,parent,10.56093/ijans.v92i6.96034,,2022,2018-2026,ZA,animal,yes,yes,Andhra Pradesh; Delhi; Gujarat; Haryana; Meghalaya; Mizoram; Uttar Pradesh; West Bengal,8,Meghalaya,printed,located,,0,none
+ti:foodsafetyhazardsrelatedtoemergingantibioticresistantbacteriainculturedfreshwaterfishesofk,parent,,,2011,2010-2017,ZA,food; environment,yes,yes,,0,,,no_institution,,0,none
+ti:prevalenceantimicrobialresistanceandvirulenceprofileofsalmonellafromaquaculturefarmsofcent,parent,,,2021,2018-2026,ZA,food; environment,yes,yes,,0,,,no_institution,Kerala,1,located
+doi:10.56557/upjoz/2026/v47i75593,parent,10.56557/upjoz/2026/v47i75593,,2026,2018-2026,ZA,animal,yes,yes,Telangana,1,Telangana,printed,located,Telangana,1,located
+doi:10.5958/0974-0147.2021.00013.1,parent,10.5958/0974-0147.2021.00013.1,,2021,2018-2026,ZA,animal; food,yes,yes,Delhi; Uttar Pradesh; West Bengal,3,Delhi,printed,located,,0,none
+doi:10.1016/j.foodcont.2021.108098,parent,10.1016/j.foodcont.2021.108098,,2021,2018-2026,ZA,food,yes,yes,Karnataka; Kerala,2,Kerala,printed,located,Assam,1,located
+doi:10.1016/j.foohum.2023.08.011,parent,10.1016/j.foohum.2023.08.011,,2023,2018-2026,ZA,food,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.22207/jpam.14.1.18,parent,10.22207/jpam.14.1.18,,2020,2018-2026,ZA,animal; environment,yes,yes,Haryana,1,Haryana,institution,located,,0,none
+doi:10.51244/ijrsi.2026.1315ph00012,parent,10.51244/ijrsi.2026.1315ph00012,,2026,2018-2026,ZA,animal; food,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.2139/ssrn.5335199,parent,10.2139/ssrn.5335199,,2025,2018-2026,ZA,unspecified,yes,yes,Bihar; Gujarat,2,Bihar,printed,located,Tamil Nadu,1,located
+doi:10.13140/rg.2.2.10324.05768,parent,10.13140/rg.2.2.10324.05768,,2025,2018-2026,ZA,animal; environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.51244/ijrsi.2026.1307000355,parent,10.51244/ijrsi.2026.1307000355,,2026,2018-2026,ZA,food,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.24099/vet.arhiv.3074,parent,10.24099/vet.arhiv.3074,,2026,2018-2026,ZA,human; animal; food,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.1186/s12879-019-4501-6,parent,10.1186/s12879-019-4501-6,31791267,2019,2018-2026,ZA,human,yes,yes,Odisha,1,Odisha,printed,located,Odisha,1,located
+doi:10.1016/j.vaccine.2019.12.003,parent,10.1016/j.vaccine.2019.12.003,31883807,2019,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed + institution,located,Delhi; Maharashtra; Odisha; West Bengal,4,located
+doi:10.1128/msphere.00569-20,parent,10.1128/msphere.00569-20,33028681,2020,2018-2026,ZA,unspecified,yes,yes,Delhi; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1101/2021.12.10.21267591,parent,10.1101/2021.12.10.21267591,,2021,2018-2026,ZA,unspecified,yes,no,,0,,,not_in_openalex,,0,none
+doi:10.1007/s13312-011-0018-9,parent,10.1007/s13312-011-0018-9,21317467,2011,2010-2017,NZ,human; food,no,yes,Tamil Nadu,1,Tamil Nadu,printed + institution,located,,0,none
+doi:10.1186/s12879-025-11707-7,parent,10.1186/s12879-025-11707-7,41094671,2025,2018-2026,NA,human,yes,yes,Delhi; Maharashtra,2,Delhi,printed,located,Delhi,1,located
+doi:10.1007/s42770-026-02007-6,parent,10.1007/s42770-026-02007-6,42406231,2026,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.1007/s00438-025-02307-w,parent,10.1007/s00438-025-02307-w,41137939,2025,2018-2026,ZA,food,yes,yes,Karnataka; Kerala; Tamil Nadu,3,Kerala,printed,located,Assam,1,located
+doi:10.25259/ijmr_2080_22,parent,10.25259/ijmr_2080_22,39382469,2024,2018-2026,ZA,human,yes,yes,Chandigarh,1,Chandigarh,printed,located,Chandigarh,1,located
+doi:10.4103/0255-0857.180393,parent,10.4103/0255-0857.180393,27080799,2016,2010-2017,ZA,unspecified,yes,yes,Karnataka; Maharashtra,2,Karnataka,printed,located,,0,none
+doi:10.4103/0255-0857.148413,parent,10.4103/0255-0857.148413,25560018,2015,2010-2017,ZA,environment,yes,yes,Sikkim,1,Sikkim,printed,located,Sikkim,1,located
+doi:10.1097/mjt.0000000000000094,parent,10.1097/mjt.0000000000000094,24987946,2016,2010-2017,ZA,human,yes,yes,Gujarat,1,Gujarat,printed,located,,0,none
+doi:10.3855/jidc.1310,parent,10.3855/jidc.1310,21444993,2011,2010-2017,ZA,unspecified,yes,yes,Himachal Pradesh,1,Himachal Pradesh,printed,located,,0,none
+doi:10.1371/journal.pone.0351661,parent,10.1371/journal.pone.0351661,42348609,2026,2018-2026,ZA,food,yes,yes,Punjab; Tamil Nadu,2,Punjab,printed,located,Punjab,1,located
+doi:10.36062/ijah.2022.14821,parent,10.36062/ijah.2022.14821,,2022,2018-2026,ZA,food,yes,yes,Delhi; Kerala,2,Kerala,printed,located,,0,none
+doi:10.22364/eeb.24.10,parent,10.22364/eeb.24.10,,2026,2018-2026,ZA,animal; environment,yes,yes,Kerala,1,Kerala,institution,located,Kerala,1,located
+doi:10.2196/91579,update,10.2196/91579,42686196,2026,2018-2026,NA,human,yes,yes,Telangana,1,Telangana,printed,located,Telangana,1,located
+doi:10.1016/j.onehlt.2026.101646,update,10.1016/j.onehlt.2026.101646,43041806,2026,2018-2026,ZA,animal,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.1007/s42770-026-02143-z,update,10.1007/s42770-026-02143-z,43013205,2026,2018-2026,ZA,animal; food,yes,yes,West Bengal,1,West Bengal,printed + institution,located,West Bengal,1,located
+doi:10.1099/mgen.0.001872,update,10.1099/mgen.0.001872,42961448,2026,2018-2026,ZA,animal,yes,yes,Gujarat; Tamil Nadu,2,Tamil Nadu,printed,located,,0,none
+doi:10.1016/j.ijantimicag.2026.108051,update,10.1016/j.ijantimicag.2026.108051,42956909,2026,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.1128/spectrum.01471-26,update,10.1128/spectrum.01471-26,42895331,2026,2018-2026,ZA,animal; food; environment,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed,located,,0,none
+doi:10.1007/s00284-026-05188-3,update,10.1007/s00284-026-05188-3,42891841,2026,2018-2026,ZA,food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.25259/ijmr_1311_2025,update,10.25259/ijmr_1311_2025,42851233,2026,2018-2026,ZA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,Maharashtra,1,located
+doi:10.3389/frabi.2026.1875259,update,10.3389/frabi.2026.1875259,42840664,2026,2018-2026,ZA,animal; environment,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.3389/fpubh.2026.1874658,update,10.3389/fpubh.2026.1874658,42827777,2026,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1093/ofid/ofag581,update,10.1093/ofid/ofag581,42780551,2026,2018-2026,ZA,unspecified,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.1016/j.jiph.2026.103361,update,10.1016/j.jiph.2026.103361,42762686,2026,2018-2026,ZA,animal,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.1007/s11274-026-05224-1,update,10.1007/s11274-026-05224-1,42684534,2026,2018-2026,ZA,animal,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+ti:clinicoepidemiologicalprofileandpatternsofantibioticsensitivityofamongpaediatricpatientsdi,update,,,2021,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+doi:10.5005/ijcdas-60-4-227,update,10.5005/ijcdas-60-4-227,,2022,2018-2026,NA,human,yes,yes,Chandigarh,1,Chandigarh,printed,located,,0,none
+doi:10.5005/jp-journals-10081-1464,update,10.5005/jp-journals-10081-1464,,2025,2018-2026,NA,human,yes,yes,Chhattisgarh,1,Chhattisgarh,printed,located,,0,none
+doi:10.56093/ijvasr.v47i5.138008,update,10.56093/ijvasr.v47i5.138008,,2025,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.2754/avb202695030293,update,10.2754/avb202695030293,,2026,2018-2026,ZA,animal,yes,yes,Jammu and Kashmir and Ladakh,1,Jammu and Kashmir and Ladakh,printed + institution,located,,0,none
+doi:10.3923/ajft.2010.260.268,update,10.3923/ajft.2010.260.268,,2010,2010-2017,ZA,animal; food,yes,yes,,0,,,no_institution,,0,none
+doi:10.5958/0974-0147.2025.00013.9,update,10.5958/0974-0147.2025.00013.9,,2025,2018-2026,ZA,animal; food,yes,yes,Karnataka; Uttar Pradesh,2,Uttar Pradesh,printed,located,Uttar Pradesh,1,located
+doi:10.20546/ijcmas.2026.1508.023,update,10.20546/ijcmas.2026.1508.023,,2026,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,Kerala,1,located
+doi:10.25303/2110rjbt064074,update,10.25303/2110rjbt064074,,2026,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,,0,none
+doi:10.3923/ajava.2012.309.317,update,10.3923/ajava.2012.309.317,,2012,2010-2017,ZA,animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.64675/e85tvc64,update,10.64675/e85tvc64,,2026,2018-2026,ZA,animal; food,yes,yes,Haryana; Punjab; Rajasthan,3,Rajasthan,institution,located,Haryana,1,located
+doi:10.3329/bjms.v11i1.9821,update,10.3329/bjms.v11i1.9821,,2012,2010-2017,ZA,human,yes,yes,Maharashtra,1,Maharashtra,printed,located,Delhi; Maharashtra,2,located
+doi:10.1007/s13197-026-06876-5,update,10.1007/s13197-026-06876-5,,2026,2018-2026,ZA,animal,yes,yes,Delhi; Maharashtra,2,Delhi,printed,located,,0,none
+doi:10.56093/ijans.v96i8.176864,update,10.56093/ijans.v96i8.176864,,2026,2018-2026,ZA,animal,yes,yes,Uttarakhand,1,Uttarakhand,printed,located,Uttarakhand,1,located
+doi:10.5281/zenodo.21525411,update,10.5281/zenodo.21525411,,2026,2018-2026,ZA,food,yes,yes,,0,,,no_institution,,0,none
+doi:10.63665/q9caym42,update,10.63665/q9caym42,,2026,2018-2026,ZA,animal; food,yes,yes,Madhya Pradesh,1,Madhya Pradesh,printed,located,,0,none
+doi:10.64442/jvph.22.2.24.23-32,update,10.64442/jvph.22.2.24.23-32,,2024,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed + institution,located,,0,none
+doi:10.70258/vetpr.2026.27.1.24,update,10.70258/vetpr.2026.27.1.24,,2026,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,,0,none
+ti:salmonellasppisolatedfrompoultrymeatandhivinfectedpatientsinhyderabadindiageneticdetermina,update,,,2022,2018-2026,ZA,human; animal; food,yes,yes,,0,,,no_institution,,0,none
+doi:10.26438/ijsrbs/v5i4.8286,update,10.26438/ijsrbs/v5i4.8286,,2018,2018-2026,ZA,food,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.48165/ijvsbt.21.5.02,update,10.48165/ijvsbt.21.5.02,,2025,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.18805/ijar.b-5760,update,10.18805/ijar.b-5760,,2026,2018-2026,ZA,animal; food,yes,yes,,0,,,no_institution,Chhattisgarh,1,located
+doi:10.56557/ajmab/2026/v11i211120,update,10.56557/ajmab/2026/v11i211120,,2026,2018-2026,ZA,animal; environment,yes,yes,Puducherry; Tamil Nadu,2,Puducherry,printed,located,Puducherry,1,located
+doi:10.1900/rqj3mp74,update,10.1900/rqj3mp74,,2025,2018-2026,ZA,animal; environment,yes,yes,,0,,,no_institution,Kerala,1,located
+doi:10.48165/ijvsbt.21.4.05,update,10.48165/ijvsbt.21.4.05,,2025,2018-2026,ZA,food,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.36062/ijah.2025.02624,update,10.36062/ijah.2025.02624,,2025,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.18231/j.ijmr.2025.023,update,10.18231/j.ijmr.2025.023,,2025,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+doi:10.13140/rg.2.2.22347.02088,update,10.13140/rg.2.2.22347.02088,,2026,2018-2026,ZA,animal; environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.62418/ijvph.11.2.2025.32-38,update,10.62418/ijvph.11.2.2025.32-38,,2025,2018-2026,ZA,animal; environment,yes,yes,Madhya Pradesh; West Bengal,2,Madhya Pradesh,printed,located,Madhya Pradesh,1,located
+doi:10.1038/s41598-026-68051-2,update,10.1038/s41598-026-68051-2,,2026,2018-2026,ZA,animal; food,yes,yes,Karnataka,1,Karnataka,printed,located,Karnataka,1,located
+doi:10.55296/jiva/21.3.2023.20-33,update,10.55296/jiva/21.3.2023.20-33,,2023,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+doi:10.17221/90/2026-cjfs,update,10.17221/90/2026-cjfs,,2026,2018-2026,ZA,animal; food; environment,yes,yes,Rajasthan; Uttar Pradesh,2,Uttar Pradesh,printed,located,,0,none
+doi:10.9734/bmrj/2015/12342,update,10.9734/bmrj/2015/12342,,2015,2010-2017,ZA,animal,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.1016/j.onehlt.2026.101660,update,10.1016/j.onehlt.2026.101660,,2026,2018-2026,ZA,unspecified,yes,yes,Chandigarh; Delhi,2,Chandigarh,printed,located,,0,none
+doi:10.48165/ijvsbt.20.2.04,update,10.48165/ijvsbt.20.2.04,,2024,2018-2026,ZA,animal,yes,yes,Telangana; Uttar Pradesh,2,Telangana,printed,located,,0,none
+doi:10.14738/aivp.115.15717,update,10.14738/aivp.115.15717,,2023,2018-2026,ZA,animal; food,yes,yes,Karnataka; Odisha,2,Karnataka,printed,located,,0,none
+ti:foodbornepathogensinstreetvendedfoodinindiaanarrativereviewofprevalenceriskfactorsandpubli,update,,,2026,2018-2026,"NA,NZ,ZA",food; environment,yes,yes,Jharkhand,1,Jharkhand,printed,located,,0,none
+doi:10.22271/veterinary.2026.v11.i10sa.3843,update,10.22271/veterinary.2026.v11.i10sa.3843,,2026,2018-2026,ZA,animal,yes,yes,Uttar Pradesh,1,Uttar Pradesh,printed,located,,0,none
+ti:bacterialcontaminationandantibioticresistancepatternsofpathogensfromrawmilkobtainedfromloc,update,,,2022,2018-2026,ZA,animal; food,yes,yes,Kerala,1,Kerala,printed,located,Kerala,1,located
+doi:10.31080/asmi.2024.07.1391,update,10.31080/asmi.2024.07.1391,,2024,2018-2026,ZA,human; animal; environment,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.66585/ohmi.2026.2.0030,update,10.66585/ohmi.2026.2.0030,,2026,2018-2026,ZA,animal,yes,yes,,0,,,foreign_only,,0,none
+doi:10.48165/ijvsbt.21.6.03,update,10.48165/ijvsbt.21.6.03,,2025,2018-2026,ZA,human; animal; food,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.9734/mrji/2026/v36i111823,update,10.9734/mrji/2026/v36i111823,,2026,2018-2026,ZA,animal; food,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.21276/apjhs.2026.13.3.18,update,10.21276/apjhs.2026.13.3.18,,2026,2018-2026,ZA,human,yes,yes,Karnataka,1,Karnataka,printed,located,,0,none
+doi:10.9734/cjast/2018/43596,update,10.9734/cjast/2018/43596,,2018,2018-2026,ZA,human; animal; food,yes,yes,Meghalaya,1,Meghalaya,printed,located,Meghalaya,1,located
+doi:10.1186/s40550-026-00164-y,update,10.1186/s40550-026-00164-y,,2026,2018-2026,ZA,animal; food,yes,yes,Delhi; Haryana; Karnataka; Madhya Pradesh; Rajasthan,5,Rajasthan,printed,located,,0,none
+ti:adualfocusapproachunveilingdrugconsumptionpatternsandamrreductionstrategiesinindiassmallda,update,,,2024,2018-2026,ZA,animal; food,yes,no,,0,,,not_in_openalex,,0,none
+doi:10.9790/3008-09340104,update,10.9790/3008-09340104,,2014,2010-2017,ZA,human,yes,yes,,0,,,foreign_only,,0,none
+doi:10.52635/eamr/16.1.85-93,update,10.52635/eamr/16.1.85-93,,2026,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed + institution,located,Tamil Nadu,1,located
+doi:10.9734/mrji/2026/v36i111825,update,10.9734/mrji/2026/v36i111825,,2026,2018-2026,ZA,animal; food,yes,yes,Gujarat,1,Gujarat,printed + institution,located,,0,none
+doi:10.14202/vetworld.2014.26-29,update,10.14202/vetworld.2014.26-29,,2014,2010-2017,ZA,animal; food,yes,yes,Punjab,1,Punjab,printed,located,Punjab,1,located
+doi:10.48165/ijvsbt.20.2.02,update,10.48165/ijvsbt.20.2.02,,2024,2018-2026,ZA,human; animal,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,,0,none
+doi:10.4103/atmph.atmph_103_17,update,10.4103/atmph.atmph_103_17,,2017,2010-2017,ZA,human; environment,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.52635/eamr/14(s2)74-80,update,10.52635/eamr/14(s2)74-80,,2024,2018-2026,ZA,animal; food,yes,yes,Haryana,1,Haryana,printed,located,Haryana,1,located
+doi:10.14202/vetworld.2014.635-638,update,10.14202/vetworld.2014.635-638,,2014,2010-2017,ZA,animal,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,,0,none
+ti:impactofenvironmentalfactorsonclostridiumperfringenssporulationisolatedfrompoultrydropping,update,,,2025,2018-2026,ZA,animal; environment,yes,yes,Madhya Pradesh,1,Madhya Pradesh,institution,located,Madhya Pradesh,1,located
+ti:antibioticsinlivestockproductionacomprehensiveexaminationofusageresistanceandregulatoryimp,update,,,2023,2018-2026,"NA,NZ,ZA",animal,yes,yes,,0,,,no_institution,,0,none
+doi:10.56093/ijvasr.v46i5.139242,update,10.56093/ijvasr.v46i5.139242,,2025,2018-2026,ZA,animal; food,yes,yes,Tamil Nadu,1,Tamil Nadu,printed,located,Tamil Nadu,1,located
+doi:10.64252/zfvesy12,update,10.64252/zfvesy12,,2025,2018-2026,ZA,animal; environment,yes,yes,,0,,,no_institution,Kerala,1,located
+doi:10.64442/jvph.22.2.24.8-22,update,10.64442/jvph.22.2.24.8-22,,2024,2018-2026,ZA,animal,yes,yes,Delhi; Meghalaya; Punjab,3,Delhi,printed + institution,located,,0,none
+doi:10.5281/zenodo.22226264,update,10.5281/zenodo.22226264,,2026,2018-2026,ZA,human,yes,yes,,0,,,no_institution,Gujarat,1,located
+doi:10.1016/j.envc.2026.101692,update,10.1016/j.envc.2026.101692,,2026,2018-2026,ZA,environment,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+doi:10.48165/ijvsbt.22.3.03,update,10.48165/ijvsbt.22.3.03,,2026,2018-2026,ZA,food,yes,yes,Andhra Pradesh,1,Andhra Pradesh,printed,located,Andhra Pradesh,1,located
+ti:comparativeanalysisofantimicrobialsusceptibilitypatternsanddemographictrendsofsalmonellais,update,,,2026,2018-2026,ZA,human,yes,yes,Delhi,1,Delhi,printed,located,Delhi,1,located
+ti:aperspectiveoninfectiousetiologyofchronicdiarrhoeainindia,update,,,2017,2010-2017,ZA,human,yes,yes,Chandigarh; Karnataka; Rajasthan,3,Chandigarh,printed,located,,0,none
+doi:10.21276/amit.2026.v13.i2.866,update,10.21276/amit.2026.v13.i2.866,,2026,2018-2026,ZA,human,yes,yes,Punjab,1,Punjab,printed,located,,0,none
+doi:10.2471/blt.26.295696,update,10.2471/blt.26.295696,42820186,2026,2018-2026,ZA,human,yes,yes,Delhi; Maharashtra; Tamil Nadu; Uttar Pradesh,4,Delhi,printed,located,,0,none
+doi:10.33545/26174693.2026.v10.i9w.10129,update,10.33545/26174693.2026.v10.i9w.10129,,2026,2018-2026,ZA,animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.36062/ijah.59.2spl.2020.237-242,update,10.36062/ijah.59.2spl.2020.237-242,,2020,2018-2026,ZA,human; animal,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.18805/ajdfr.dr-2489,update,10.18805/ajdfr.dr-2489,,2026,2018-2026,ZA,human; food,yes,yes,,0,,,no_institution,Delhi,1,located
+doi:10.21088/ijem.2395.311x.2216.7,update,10.21088/ijem.2395.311x.2216.7,,2016,2010-2017,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.14260/jemds/2019/809,update,10.14260/jemds/2019/809,,2019,2018-2026,ZA,human,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.5005/jogi-4-1-36,update,10.5005/jogi-4-1-36,,2014,2010-2017,ZA,food,yes,yes,,0,,,foreign_only,Chandigarh,1,located
+doi:10.22207/jpam.10.4.40,update,10.22207/jpam.10.4.40,,2016,2010-2017,ZA,food; environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.56450/jefi.2026.v4i03.004,update,10.56450/jefi.2026.v4i03.004,,2026,2018-2026,ZA,unspecified,yes,yes,Delhi,1,Delhi,institution,located,,0,none
+ti:presenceofcandidapelliculosaandenterobactercloacaeinstreetfoodofmumbai,update,,,2023,2018-2026,ZA,food,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none
+doi:10.36062/ijah.57.1.2018.51-60,update,10.36062/ijah.57.1.2018.51-60,,2018,2018-2026,ZA,animal,yes,yes,Uttar Pradesh; West Bengal,2,Uttar Pradesh,printed,located,,0,none
+doi:10.5005/jp-journals-10081-1508,update,10.5005/jp-journals-10081-1508,,2026,2018-2026,ZA,human; environment,yes,yes,Uttarakhand,1,Uttarakhand,printed,located,Uttarakhand,1,located
+doi:10.61336/p7sny022,update,10.61336/p7sny022,,2025,2018-2026,ZA,unspecified,yes,yes,,0,,,no_institution,,0,none
+doi:10.22207/jpam.20.3.54,update,10.22207/jpam.20.3.54,,2026,2018-2026,ZA,environment,yes,yes,,0,,,no_institution,,0,none
+doi:10.3389/fitd.2026.1953874,update,10.3389/fitd.2026.1953874,,2026,2018-2026,ZA,food; environment,yes,yes,Gujarat,1,Gujarat,printed,located,Gujarat,1,located
+doi:10.33545/26164485.2026.v10.i10b.3305,update,10.33545/26164485.2026.v10.i10b.3305,,2026,2018-2026,ZA,unspecified,yes,yes,,0,,,no_institution,,0,none
+doi:10.31018/jans.v18i3.7907,update,10.31018/jans.v18i3.7907,,2026,2018-2026,ZA,environment,yes,yes,West Bengal,1,West Bengal,printed,located,,0,none
+doi:10.36713/epra29155,update,10.36713/epra29155,,2026,2018-2026,ZA,animal,yes,yes,Maharashtra,1,Maharashtra,printed,located,,0,none

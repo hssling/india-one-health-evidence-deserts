@@ -21,6 +21,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 matplotlib.rcParams["pdf.fonttype"] = 42
+import matplotlib.patheffects as pe  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 import matplotlib.text  # noqa: E402,F401
 import matplotlib.ticker  # noqa: E402,F401
@@ -28,6 +29,8 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.colors import BoundaryNorm, ListedColormap  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
+from matplotlib.path import Path  # noqa: E402
+from matplotlib.transforms import Bbox  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -38,7 +41,7 @@ SEQ = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7
 DIV = ["#b8292a", "#ec4647", "#f6b0b0", "#efefef", "#9dc8f7", "#338ced", "#1757ac"]   # red = under-researched
 RRI_BINS = [0, 0.25, 0.5, 0.8, 1.25, 2, 4, 1e9]
 RRI_LAB = ["< 0.25", "0.25–0.5", "0.5–0.8", "0.8–1.25", "1.25–2", "2–4", "> 4"]
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7, "axes.edgecolor": INK2, "axes.labelcolor": INK,
+plt.rcParams.update({"font.family": ["Arial", "DejaVu Sans"], "font.size": 8, "axes.edgecolor": INK2, "axes.labelcolor": INK,
                      "xtick.color": INK2, "ytick.color": INK2})
 
 
@@ -76,7 +79,7 @@ def states():
 def fig_maps(T, G):
     m = G.merge(T, on="unit", how="left")
     assert m["research_share_L1"].notna().all()
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 5.0))
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 5.0))
     # (a) research share, sequential bins
     sb = [0, 0.005, 0.01, 0.02, 0.04, 0.08, 1]                                         # top bin not empty
     slab = ["< 0.5%", "0.5–1%", "1–2%", "2–4%", "4–8%", "> 8%"]
@@ -85,12 +88,13 @@ def fig_maps(T, G):
            edgecolor="white", linewidth=0.3)
     for ax_ in axes:                                                           # Delhi is too small to see at this scale
         dp = m[m["unit"] == "Delhi"].geometry.iloc[0].representative_point()
-        ax_.annotate("Delhi", (dp.x, dp.y), xytext=(-28, 14), textcoords="offset points", fontsize=5.6, color=INK,
-                     arrowprops=dict(arrowstyle="-", color=INK, lw=0.5))
+        ax_.annotate("Delhi", (dp.x, dp.y), xytext=(-46, 15), textcoords="offset points", fontsize=7, color=INK,
+                     arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkA=1, shrinkB=3.5,      # label sits off the map;
+                                     path_effects=[pe.withStroke(linewidth=1.6, foreground="white")]))  # halo on dark fills
     axes[0].legend(handles=[Patch(fc=c, ec="none", label=l) for c, l in zip(seq6, slab)], loc="upper center",
-                   bbox_to_anchor=(0.5, -0.01), ncol=4, frameon=False, fontsize=5.8, title="Share of research",
-                   title_fontsize=6.2)
-    axes[0].set_title("(a) Where research is done (affiliation State)", fontsize=7.5, loc="left", color=INK)
+                   bbox_to_anchor=(0.5, -0.01), ncol=4, frameon=False, fontsize=7, title="Share of research",
+                   title_fontsize=7.8)
+    axes[0].set_title("(a) Where research is done (affiliation State)", fontsize=9, loc="left", color=INK)
     # (b) relative research intensity
     m.plot(column="RRI_L1", cmap=ListedColormap(DIV), norm=BoundaryNorm(RRI_BINS, len(DIV)), ax=axes[1],
            edgecolor="white", linewidth=0.3)
@@ -98,12 +102,12 @@ def fig_maps(T, G):
     d.boundary.plot(ax=axes[1], color=INK, linewidth=1.1)
     for _, r in d.iterrows():
         p = r.geometry.representative_point()
-        axes[1].annotate(r["unit"], (p.x, p.y), fontsize=5.6, color=INK, ha="center", va="center",
+        axes[1].annotate(r["unit"], (p.x, p.y), fontsize=7, color=INK, ha="center", va="center",
                          bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.8))
     h = [Patch(fc=c, ec="none", label=l) for c, l in zip(DIV, RRI_LAB)] + [Patch(fc="none", ec=INK, lw=1.1, label="Evidence desert")]
-    axes[1].legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, -0.01), ncol=4, frameon=False, fontsize=5.8,
-                   title="Research share / burden share", title_fontsize=6.2)
-    axes[1].set_title("(b) Research relative to burden", fontsize=7.5, loc="left", color=INK)
+    axes[1].legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, -0.01), ncol=4, frameon=False, fontsize=7,
+                   title="Research share / burden share", title_fontsize=7.8)
+    axes[1].set_title("(b) Research relative to burden", fontsize=9, loc="left", color=INK)
     for ax in axes:
         ax.set_axis_off()
     fig.tight_layout()
@@ -121,8 +125,8 @@ def fig_curve(T, conc):
     mn = lambda v: f"{v:.2f}".replace("-", "\u2212")                                    # noqa: E731
     ci_ = conc["conc_index_L1_ci"]
     ax.text(0.03, 0.97, f"Concentration index {mn(conc['conc_index_L1'])}\n(95% CI {mn(ci_[0])} to {mn(ci_[1])})",
-            transform=ax.transAxes, va="top", fontsize=6.3, color=INK)
-    ax.text(0.62, 0.40, "Research in\nproportion to burden", fontsize=6, color=INK2, rotation=0)
+            transform=ax.transAxes, va="top", fontsize=7.6, color=INK)
+    ax.text(0.62, 0.40, "Research in\nproportion to burden", fontsize=7.2, color=INK2, rotation=0)
     ax.set_xlabel("Cumulative share of burden\n(States ranked from lowest to highest burden)")
     ax.set_ylabel("Cumulative share of research")
     ax.set_xlim(0, 1)
@@ -137,34 +141,58 @@ def fig_curve(T, conc):
 
 
 def place_labels(ax, fig, pts, all_xy=None):
-    """Greedy label placement: each label is a plain text object offset from its point by a fixed number of points;
-    try offsets until the label overlaps no placed label and stays inside the axes; labels moved away from the default
-    position get a thin leader line (drawn as an empty-text annotation, so it never counts as a label)."""
+    """Label placement by search: each label tries positions around its point, nearest first, and takes the first one that
+    stays inside the axes, covers no dot and no other label, and whose leader line crosses no label. If one ordering of
+    the labels leaves a label without a position, the next ordering is tried. Leader lines are empty-text annotations,
+    so they never count as labels."""
     from matplotlib.transforms import offset_copy
     fig.canvas.draw()
     r = fig.canvas.get_renderer()
     axb = ax.get_window_extent(r)
-    placed = []
-    dots = [tuple(ax.transData.transform((px, py))) for px, py in (all_xy or [])]
-    cand = [(5, 3, "left"), (5, -9, "left"), (-5, 3, "right"), (-5, -9, "right"), (5, 11, "left"), (-5, 11, "right"),
-            (5, -17, "left"), (-5, -17, "right"), (12, 18, "left"), (-12, 18, "right"), (12, -24, "left"),
-            (-12, -24, "right"), (20, 28, "left"), (-20, 28, "right"), (20, -32, "left"), (-20, -32, "right")]
-    for x, y, txt in sorted(pts, key=lambda q: -q[1]):
-        for dx, dy, ha in cand:
-            t = ax.text(x, y, txt, transform=offset_copy(ax.transData, fig=fig, x=dx, y=dy, units="points"),
-                        fontsize=5.6, color=INK, ha=ha, va="bottom")
-            bb = t.get_window_extent(r)
-            inside = axb.x0 <= bb.x0 and bb.x1 <= axb.x1 and axb.y0 <= bb.y0 and bb.y1 <= axb.y1
-            pad = bb.expanded(1.0, 1.0).padded(3)
-            covers = any(pad.contains(px, py) for px, py in dots)                  # label must not sit on any dot
-            if inside and not covers and not any(pad.overlaps(o) for o in placed):
-                placed.append(bb)
-                ax.annotate("", xy=(x, y), xytext=(dx, dy), textcoords="offset points",       # every label gets a
-                            arrowprops=dict(arrowstyle="-", color=INK2, lw=0.4, shrinkA=0, shrinkB=2))  # leader line
-                break
-            t.remove()
-        else:
-            raise SystemExit(f"no free position for label {txt}")
+    px = fig.dpi / 72
+    dots = [tuple(ax.transData.transform(q)) for q in (all_xy or [])]
+    cand = [(d * np.cos(t), d * np.sin(t)) for d in range(6, 62, 4) for t in np.deg2rad(np.arange(15, 375, 15))]
+    size = {}
+    for _, _, txt in pts:                                                           # label sizes in pixels
+        t = ax.text(0.5, 0.5, txt, transform=ax.transAxes, fontsize=7)
+        e = t.get_window_extent(r)
+        size[txt] = (e.width, e.height)
+        t.remove()
+
+    def attempt(order):
+        placed, leaders, out = [], [], []
+        for x, y, txt in order:
+            p0, (w, h) = ax.transData.transform((x, y)), size[txt]
+            for dx, dy in cand:
+                p1 = p0 + np.array([dx, dy]) * px                                    # near edge of the label, mid-height
+                bb = Bbox.from_bounds(p1[0] if dx >= 0 else p1[0] - w, p1[1] - h / 2, w, h)
+                line = Path([p0, p1])
+                pad = bb.padded(3)
+                if (axb.x0 <= bb.x0 and bb.x1 <= axb.x1 and axb.y0 <= bb.y0 and bb.y1 <= axb.y1
+                        and not any(pad.contains(*q) for q in dots) and not any(pad.overlaps(o) for o in placed)
+                        and not any(line.intersects_bbox(o.padded(1), filled=False) for o in placed)
+                        and not any(ln.intersects_bbox(bb.padded(1), filled=False) for ln in leaders)
+                        and not any(line.intersects_path(ln, filled=False) for ln in leaders)):
+                    placed.append(bb)
+                    leaders.append(line)
+                    out.append((x, y, txt, dx, dy))
+                    break
+            else:
+                return None
+        return out
+
+    keys = (lambda q: -q[1], lambda q: q[1], lambda q: -q[0], lambda q: q[0])
+    for key in keys:
+        res = attempt(sorted(pts, key=key))
+        if res:
+            break
+    else:
+        raise SystemExit("no label arrangement without overlaps")
+    for x, y, txt, dx, dy in res:
+        ax.text(x, y, txt, transform=offset_copy(ax.transData, fig=fig, x=dx, y=dy, units="points"), fontsize=7,
+                color=INK, ha="left" if dx >= 0 else "right", va="center")
+        ax.annotate("", xy=(x, y), xytext=(dx, dy), textcoords="offset points",
+                    arrowprops=dict(arrowstyle="-", color=INK2, lw=0.4, shrinkA=1, shrinkB=2))
 
 
 def pct(v, _):
@@ -172,7 +200,7 @@ def pct(v, _):
 
 
 def fig_capacity(T):
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.0), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 4.6), sharey=True)
     y = T["records_L1"].clip(lower=0.3)
     cols = np.where(T["desert"], "#ec4647", np.where(T["hub"], "#1757ac", "#9a9a9a"))
     lab = T["desert"] | T["unit"].isin(["Delhi", "Kerala", "Tamil Nadu", "Uttar Pradesh", "Karnataka", "West Bengal", "Maharashtra"])
@@ -184,7 +212,7 @@ def fig_capacity(T):
             ax.scatter(T[xcol][k], y[k], s=22, c=cols[k], edgecolor="white", linewidth=0.5, zorder=z)
         ax.set_xscale("log")
         ax.set_yscale("log")
-        ax.set_xlim(T[xcol][T[xcol] > 0].min() / 2, T[xcol].max() * 6)                 # headroom for labels
+        ax.set_xlim(T[xcol][T[xcol] > 0].min() / 2, T[xcol].max() * 9)                 # headroom for labels
         ax.set_ylim(0.2, y.max() * 2.5)
         ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(pct))
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g}"))
@@ -194,12 +222,12 @@ def fig_capacity(T):
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
     axes[0].text(0.02, 0.02, "States with no located record plotted at 0.3", transform=axes[0].transAxes,
-                 fontsize=5.6, color=INK2)
-    axes[0].set_ylabel("One Health AMR research records (fractional)")
-    axes[0].set_title("(a) Research against burden", fontsize=7.5, loc="left", color=INK)
-    axes[1].set_title("(b) Research against research capacity", fontsize=7.5, loc="left", color=INK)
+                 fontsize=7, color=INK2)
+    axes[0].set_ylabel("Nexus AMR research records (fractional)")
+    axes[0].set_title("(a) Research against burden", fontsize=9, loc="left", color=INK)
+    axes[1].set_title("(b) Research against research capacity", fontsize=9, loc="left", color=INK)
     axes[1].legend(handles=[Patch(fc="#ec4647", label="Evidence desert"), Patch(fc="#1757ac", label="Evidence hub"),
-                            Patch(fc="#9a9a9a", label="Other")], loc="lower right", frameon=False, fontsize=6)
+                            Patch(fc="#9a9a9a", label="Other")], loc="lower right", frameon=False, fontsize=7.2)
     fig.tight_layout()                                            # final layout BEFORE labels are placed
     for ax, xcol in ((axes[0], "burden_composite"), (axes[1], "capacity_share")):
         sel = lab if xcol == "burden_composite" else (T["desert"] | T["unit"].isin(["Delhi", "Kerala"]))   # (b) is dense
@@ -217,14 +245,14 @@ def fig_flows(F, T):
     cmap.set_bad("white")                                                                 # no record: white, not blue
     im = ax.imshow(np.ma.masked_less_equal(M.to_numpy(), 0), cmap=cmap, norm=BoundaryNorm(bins, cmap.N))
     ax.set_xticks(range(len(keep)))
-    ax.set_xticklabels(keep, rotation=90, fontsize=5.5)
+    ax.set_xticklabels(keep, rotation=90, fontsize=6.6)
     ax.set_yticks(range(len(keep)))
-    ax.set_yticklabels(keep, fontsize=5.5)
+    ax.set_yticklabels(keep, fontsize=6.6)
     ax.set_xlabel("Study-site State (title and abstract)")
     ax.set_ylabel("Affiliation State")
     cb = fig.colorbar(im, ax=ax, shrink=0.6, ticks=[1, 2, 5, 10, 20], spacing="uniform")
-    cb.ax.set_yticklabels(["1", "2", "5", "10", "20"], fontsize=6)                         # bin boundaries
-    cb.set_label("Records (fractional; white = none)", fontsize=6)
+    cb.ax.set_yticklabels(["1", "2", "5", "10", "20"], fontsize=7.2)                         # bin boundaries
+    cb.set_label("Records (fractional; white = none)", fontsize=7.2)
     fig.tight_layout()
     save(fig, "Figure_S1_flows")
 

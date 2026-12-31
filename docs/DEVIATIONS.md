@@ -118,3 +118,37 @@ using one burden domain alone as the burden measure: human (population) only, an
 only, to show how far each desert depends on the domains (the plan specified animal burden only). Both are labelled
 post hoc in every output.
 
+**D11 (31 December 2026, logged before the second reading was compared with any code; post hoc).** The plan has one
+person validate the locations. A second reading of the same 60 records was added, from a workbook that shows neither the
+codes nor the first checker's answers. An AI tool (OpenAI Codex) filled the workbook; the second author (SD) reviewed it
+and gave it as her final version. It is descriptive: agreement
+is reported with the author's reading and with the final codes. It does not replace the author's validation, and no code
+is changed on its evidence alone; a disagreement is settled by a person against the article.
+
+**D12 (31 December 2026, after the second reading in D11 was compared with the codes; post hoc, and after a trial
+version showed its likely effect: Delhi's share falls and Telangana moves to the desert threshold). L1 from the printed
+address first.** The second reading showed that L1 often held a State no author's address names. OpenAlex matches an
+address such as "ICAR-Indian Veterinary Research Institute, Kolkata" both to the institute and to its parent body, and
+places the parent at its Delhi headquarters; D7 corrected authorships with one matched institution only. L1 is now read
+address by address, for every record: (a) the State or Union Territory printed in the address; (b) failing that, a
+listed city; (c) failing both, the OpenAlex location of the institutions matched to that address, leaving out any that
+is the parent of another institution matched to the same address. Within one address the last State named is used (roads
+and institutions can carry the name of another State), unless a department, institute, college, hospital or similar
+stands between two State names, which marks two addresses. State names are matched in any case; e-mail addresses are
+removed first; an address in another country is not placed ("Punjab, Pakistan"). The city list gains the towns found in
+addresses that the earlier rule could not place. The rule was fixed from the address strings, without tabulating any
+State's share, and replaces D7 and the text step of D2; it was not changed after the analysis was run. Results before
+D12 are kept in outputs/before_D12/. Accuracy on the 60 validation records is optimistic for this rule, because the same
+records prompted it.
+
+**D11, addition (31 December 2026, after D12 was run; the analysis was not changed).** The two readings of L1 differed for
+15 of the 60 records. D11 said a person would settle each difference against the article. Instead they were settled by a
+further AI-assisted check of the articles (OpenAI Codex, two AI readings), which the first author accepted. Fourteen were
+settled; in one of these (record 54) the two AI readings differed, and an author listed with a city but no institution was
+not counted, following the plan's definition of L1. One (record 38) could not be verified and is counted as wrong under
+both rules. The answers and their basis are in search/location_validation_settled.csv.
+
+**D13 (31 December 2026; reporting only).** Section 7 of the plan said the paper would acknowledge the co-author of the
+parent review. By the first author's decision the paper carries no such acknowledgement; it cites the parent review's
+dataset and states that it reuses the record set. A second author (Sowjanya D) joined the study after the plan was
+deposited.

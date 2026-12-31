@@ -17,3 +17,6 @@ submission/
 __pycache__/
 .pytest_cache/
 .venv/
+
+# 1000-dpi print copies, rebuilt by src/07_figures.py
+outputs/figures/*.tif

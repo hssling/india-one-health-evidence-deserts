@@ -1,0 +1,25 @@
+{
+ "sample": 60,
+ "readings_agree": 45,
+ "open": [],
+ "unresolved": [
+  38
+ ],
+ "first_check_accepted_wrong_code": 12,
+ "l1_planned_rule": {
+  "correct": 39,
+  "pct": 65.0,
+  "ci95": [
+   51.6,
+   76.9
+  ]
+ },
+ "l1_final_rule_optimistic": {
+  "correct": 53,
+  "pct": 88.3,
+  "ci95": [
+   77.4,
+   95.2
+  ]
+ }
+}

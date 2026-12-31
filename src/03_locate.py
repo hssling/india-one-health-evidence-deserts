@@ -4,15 +4,15 @@ parent review's name-matching rule (analysis plan section 3). Coding only: no di
 Records: the parent evidence map's Indian records (Data File S1, sheet S1f_evidence_map) plus, when present, the
 update records the author included (data_local/update/charted_update.csv, written by src/04 after verification).
 
-L1  For each record's OpenAlex work, every authorship institution with country IN is placed in a State from the
-    institution's geo.region and mapped to the 35 analysis units (data/state_units.csv). Fractional weight: 1 divided
+L1  For each record's OpenAlex work, every Indian author address is placed in the State printed in it, else a listed
+    city, else the matched institution's geo.region (deviation D12), mapped to the 35 analysis units (data/state_units.csv). Fractional weight: 1 divided
     equally among the record's distinct units. Also kept: the unit of the first author with an Indian institution
     (sensitivity analysis) and flags for foreign-only and unlocated records.
 L2  The parent review's 'states' field (exact name match in title and abstract), mapped to units; more than five
     units counts as multi-State and is kept out of State shares.
 
 Outputs (data_local/locations/): works.json (OpenAlex cache), institutions.json, record_locations.csv
-Usage:  python -X utf8 -I src/03_locate.py
+Usage:  python -X utf8 -I src/03_locate.py [--offline]
 """
 import json
 import os
@@ -34,7 +34,8 @@ from oa_keys import KeyRing, open_url  # noqa: E402
 import l1_fallback as fb  # noqa: E402  deviations D2 and D3
 JHSR_INCLUDED = r"D:/AI Book and Content Writer/One_Health_Nutrition_AMR_Manuscript/jhsr/search/included_records.csv"  # parent abstracts (local)
 
-KEYS = KeyRing()
+OFFLINE = "--offline" in sys.argv                          # rerun the coding on the cached records, nothing fetched
+KEYS = None if OFFLINE else KeyRing()
 UA = {"User-Agent": "india-one-health-evidence-deserts/0.1 (locations)"}
 
 
@@ -70,6 +71,8 @@ def records():
 def fetch_works(R):
     path = os.path.join(LOC, "works.json")
     works = json.load(open(path)) if os.path.exists(path) else {}
+    if OFFLINE:
+        return works
     sel = "&select=id,doi,ids,authorships,publication_year&per-page=50"
     dois = sorted({d.lower() for d in R["doi"] if d and "doi:" + d.lower() not in works})
     for i in range(0, len(dois), 50):
@@ -90,6 +93,8 @@ def fetch_works(R):
 def fetch_institutions(ids):
     path = os.path.join(LOC, "institutions.json")
     inst = json.load(open(path)) if os.path.exists(path) else {}
+    if OFFLINE:
+        return inst
     todo = sorted(i for i in ids if i not in inst)
     for k in range(0, len(todo), 50):
         j = oa("https://api.openalex.org/institutions?per-page=50&select=id,display_name,geo,type&filter=openalex_id:"
@@ -104,6 +109,8 @@ def fetch_institutions(ids):
 def main():
     os.makedirs(LOC, exist_ok=True)
     R = records()
+    if OFFLINE:
+        print("offline: cached OpenAlex and PubMed records only")
     units = pd.read_csv(os.path.join(REPO, "data", "state_units.csv")).set_index("name")["unit"].to_dict()
     works = fetch_works(R)
 
@@ -113,7 +120,7 @@ def main():
 
     # D2(a): records not in OpenAlex by DOI/PMID are looked up by title (cached, including misses)
     for _, r in R.iterrows():
-        if not work_of(r) and ("title:" + r["dedup_key"]) not in works:
+        if not OFFLINE and not work_of(r) and ("title:" + r["dedup_key"]) not in works:
             works["title:" + r["dedup_key"]] = fb.title_lookup(r.get("title", ""), r["year"], oa) or {}
             time.sleep(0.2)
     json.dump(works, open(os.path.join(LOC, "works.json"), "w"))
@@ -133,7 +140,7 @@ def main():
     def ncbi_post(url, fields):
         req = urllib.request.Request(url, data=urllib.parse.urlencode(fields).encode(), headers=UA)   # no key to NCBI
         return urllib.request.urlopen(req, timeout=120).read().decode("utf-8", "replace")
-    if need:
+    if need and not OFFLINE:
         got = fb.pubmed_affiliations(need, ncbi_post)
         pub.update({p_: got.get(p_, []) for p_ in need})
         json.dump(pub, open(pa_path, "w"))
@@ -148,39 +155,32 @@ def main():
                       pd.read_csv(os.path.join(REPO, "data_local", "update", "new_gate_passing.csv"), dtype=str, keep_default_na=False)[["dedup_key", "title", "abstract"]]]
                      ).fillna("").drop_duplicates("dedup_key").set_index("dedup_key")
     l2_changed = []
-    campus_fix = []
+
+    def region_unit(iid):
+        reg = ((inst.get(iid) or {}).get("geo") or {}).get("region") or ""
+        if reg not in units:
+            unmapped.add(reg)
+        return units.get(reg)
     unmapped = set()
     rows = []
     for _, r in R.iterrows():
         w = work_of(r)
-        l1, first, any_inst, foreign = [], "", False, False
+        l1, first, any_inst, foreign, how = [], "", False, False, set()
         if w:
             for a in w.get("authorships") or []:
-                ins_in = [i for i in a.get("institutions", []) if i.get("country_code") == "IN"]
-                raw_hit = M.units_in_affiliation(" ; ".join(a.get("raw_affiliation_strings") or []))
-                for i in a.get("institutions", []):
+                for i in a.get("institutions") or []:
                     any_inst = True
-                    if i.get("country_code") != "IN":
-                        foreign = True
-                        continue
-                    reg = ((inst.get(i["id"]) or {}).get("geo") or {}).get("region") or ""
-                    u = units.get(reg)
-                    if not u:
-                        unmapped.add(reg)
-                        continue
-                    # D7: OpenAlex places multi-campus bodies at headquarters; when a single-institution authorship's
-                    # own affiliation text names exactly one other State/UT (or mapped city), use that place
-                    if len(ins_in) == 1 and len(raw_hit) == 1 and raw_hit[0] != u:
-                        u = raw_hit[0]
-                        campus_fix.append(r["dedup_key"])
-                    l1.append(u)
-                    first = first or u
+                    foreign = foreign or i.get("country_code") != "IN"
+                got = fb.locate_authorship(a, M, region_unit, r["year"])                 # D12
+                l1 += [u for u, _ in got]
+                how |= {h for _, h in got}
+                first = first or (got[0][0] if got else "")
         l1u = sorted(set(l1))
-        method = "institution" if l1u else ""
+        method = " + ".join(sorted(how, reverse=True)) if l1u else ""
         if not l1u:                                       # D2(b): affiliation text, OpenAlex raw strings then PubMed
             pm = r["pmid"] or str(((w or {}).get("ids") or {}).get("pmid", "")).rsplit("/", 1)[-1]
             affs = fb.raw_affiliations(w) + pub.get(pm, [])
-            hits = [M.units_in_affiliation(a) for a in affs]
+            hits = [M.place(a) for a in affs]
             if r["year"] and int(r["year"]) <= 2014:          # pre-bifurcation Andhra Pradesh (plan s3) on affiliation text
                 hits = [fb.split_old_andhra(a, h) if "Andhra Pradesh" in h else h for a, h in zip(affs, hits)]
             l1u = sorted({u for h in hits for u in h})
@@ -212,12 +212,13 @@ def main():
     if unmapped - {""} or bad:
         raise SystemExit(f"names without a unit - add them to data/state_units.csv: L1 {sorted(unmapped - {''})} L2 {bad}")
     out.to_csv(os.path.join(LOC, "record_locations.csv"), index=False)
+    out.to_csv(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "record_locations.csv"),
+               index=False)                                       # released copy, read by 06_analysis.py
     pd.DataFrame(l2_changed, columns=["dedup_key", "l2_parent_rule", "l2_after_D3"]).to_csv(os.path.join(LOC, "l2_changed_by_D3.csv"), index=False)
     print(f"L2 changed by D3 masking: {len(l2_changed)} records; L1 by method: {out['l1_method'].value_counts().to_dict()}; "
-          f"D7 campus placements: {len(campus_fix)} authorships in {len(set(campus_fix))} records")
-    pd.Series(sorted(set(campus_fix)), name="dedup_key").to_csv(os.path.join(LOC, "d7_campus_records.csv"), index=False)
+          "L1 read by D12")
     print(f"records {len(out)} | OpenAlex matched {(out.openalex_matched == 'yes').sum()} | "
-          f"L1 located {(out.l1_status == 'located').sum()} | L2 located {(out.l2_status == 'located').sum()} | {KEYS.status()}")
+          f"L1 located {(out.l1_status == 'located').sum()} | L2 located {(out.l2_status == 'located').sum()} | {'offline' if OFFLINE else KEYS.status()}")
 
 
 if __name__ == "__main__":

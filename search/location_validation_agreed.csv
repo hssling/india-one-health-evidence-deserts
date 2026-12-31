@@ -1,0 +1,61 @@
+no,dedup_key,l1_planned_rule,l1_final_rule,first_check,second_reading,agreed_l1,status,planned_correct,final_correct
+1,doi:10.1007/s42770-025-01825-4,Delhi; Karnataka; Uttar Pradesh,Karnataka; Maharashtra; Uttar Pradesh,Delhi; Karnataka; Uttar Pradesh,Karnataka; Maharashtra; Uttar Pradesh,Karnataka; Maharashtra; Uttar Pradesh,settled,False,True
+2,doi:10.3390/antibiotics13010063,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,readings agree,True,True
+3,doi:10.1007/s42770-026-01913-z,Delhi; Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,Delhi; Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,settled,False,True
+4,doi:10.7759/cureus.104585,Delhi,Delhi,Delhi,Delhi,Delhi,readings agree,True,True
+5,doi:10.3389/fvets.2025.1699509,Gujarat,Gujarat,Gujarat,Gujarat,Gujarat,readings agree,True,True
+6,doi:10.7759/cureus.100797,Maharashtra,Maharashtra,Maharashtra,Maharashtra,Maharashtra,readings agree,True,True
+7,doi:10.3389/fvets.2025.1672628,NONE,NONE,NONE,NONE,NONE,readings agree,True,True
+8,doi:10.1007/s12088-024-01394-4,Delhi; Himachal Pradesh; Punjab,Himachal Pradesh; Punjab,Delhi; Himachal Pradesh; Punjab,Himachal Pradesh; Punjab,Himachal Pradesh; Punjab,settled,False,True
+9,doi:10.3389/fmicb.2025.1658029,Chandigarh,Chandigarh,Chandigarh,Chandigarh,Chandigarh,readings agree,True,True
+10,doi:10.1089/fpd.2024.0076,Punjab; Uttar Pradesh,Punjab; Uttar Pradesh,Punjab; Uttar Pradesh,Punjab; Uttar Pradesh,Punjab; Uttar Pradesh,readings agree,True,True
+11,doi:10.1186/s12889-024-18007-w,Assam; Delhi; Sikkim; Tripura; West Bengal,Arunachal Pradesh; Assam; Delhi; Sikkim; Tripura; West Bengal,Assam; Delhi; Sikkim; Tripura; West Bengal,Arunachal Pradesh; Assam; Delhi; Sikkim; Tripura; West Bengal,Arunachal Pradesh; Assam; Delhi; Sikkim; Tripura; West Bengal,settled,False,True
+12,doi:10.1128/mbio.01179-23,Delhi; Maharashtra; West Bengal,Delhi; Maharashtra; West Bengal,Delhi; Maharashtra; West Bengal,Delhi; Maharashtra; West Bengal,Delhi; Maharashtra; West Bengal,readings agree,True,True
+13,doi:10.3390/antibiotics11101344,Delhi; Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,Delhi; Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,settled,False,True
+14,doi:10.3390/antibiotics11101342,West Bengal,West Bengal,West Bengal,West Bengal,West Bengal,readings agree,True,True
+15,doi:10.3390/antibiotics11101308,Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,Uttar Pradesh; West Bengal,readings agree,True,True
+16,doi:10.4103/jfmpc.jfmpc_1976_21,Punjab,Punjab; Rajasthan,Punjab,Punjab; Rajasthan,Punjab; Rajasthan,settled,False,True
+17,doi:10.1016/s2666-5247(22)00093-3,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,readings agree,True,True
+18,doi:10.1093/cid/ciab897,Karnataka; Maharashtra,Karnataka; Maharashtra,Karnataka; Maharashtra,Karnataka; Maharashtra,Karnataka; Maharashtra,readings agree,True,True
+19,doi:10.1016/j.marpolbul.2020.111582,Delhi; Tamil Nadu,Andaman and Nicobar Islands; Tamil Nadu,Andaman and Nicobar Islands; Delhi; Tamil Nadu,Andaman and Nicobar Islands; Tamil Nadu,Andaman and Nicobar Islands; Tamil Nadu,settled,False,True
+20,doi:10.14202/vetworld.2019.258-265,Delhi; Haryana; Tamil Nadu,Haryana; Tamil Nadu,Delhi; Haryana; Tamil Nadu,Haryana; Tamil Nadu,Haryana; Tamil Nadu,settled,False,True
+21,doi:10.1093/infdis/jiy502,Haryana,Haryana,Haryana,Haryana,Haryana,readings agree,True,True
+22,doi:10.1177/0049475518758884,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,readings agree,True,True
+23,doi:10.3389/fmicb.2017.02120,Karnataka; Telangana,Karnataka; Telangana,Karnataka; Telangana,Karnataka; Telangana,Karnataka; Telangana,readings agree,True,True
+24,doi:10.4103/ijmr.ijmr_862_14,Chandigarh,Chandigarh,Chandigarh,Chandigarh,Chandigarh,readings agree,True,True
+25,doi:10.1111/jam.13455,Uttar Pradesh,Karnataka; Uttar Pradesh,Uttar Pradesh,Karnataka; Uttar Pradesh,Karnataka; Uttar Pradesh,settled,False,True
+26,doi:10.1016/j.ijmm.2016.11.006,West Bengal,West Bengal,West Bengal,West Bengal,West Bengal,readings agree,True,True
+27,doi:10.3855/jidc.3030,Delhi,Delhi,Delhi,Delhi,Delhi,readings agree,True,True
+28,doi:10.1016/j.puhe.2011.03.015,Kerala,Kerala,Kerala,Kerala,Kerala,readings agree,True,True
+29,doi:10.9734/mrji/2024/v34i121512,NONE,Maharashtra,Maharashtra,Maharashtra,Maharashtra,readings agree,False,True
+30,doi:10.61851/coas.v1i10.01,Maharashtra,Maharashtra,Maharashtra,Maharashtra,Maharashtra,readings agree,True,True
+31,doi:10.4103/0971-5916.184308,Himachal Pradesh,Himachal Pradesh,Himachal Pradesh,Himachal Pradesh,Himachal Pradesh,readings agree,True,True
+32,doi:10.14737/journal.aavs/2014/2.4s.11.16,Uttar Pradesh,Uttar Pradesh,Uttar Pradesh,Chhattisgarh; Uttar Pradesh,Chhattisgarh; Uttar Pradesh,settled,False,False
+33,doi:10.24099/vet.arhiv.3004,Punjab,Punjab,Punjab,Punjab,Punjab,readings agree,True,True
+34,doi:10.33619/2414-2948/124/25,NONE,NONE,NONE,NONE,NONE,readings agree,True,True
+35,doi:10.33545/26174693.2025.v9.i6sc.4525,Karnataka,Karnataka,Karnataka,Karnataka,Karnataka,readings agree,True,True
+36,doi:10.20546/ijcmas.2018.701.415,Haryana,Haryana,Haryana,Haryana,Haryana,readings agree,True,True
+37,doi:10.56093/ijans.v93i04.128844,Jammu and Kashmir and Ladakh,Jammu and Kashmir and Ladakh,Jammu and Kashmir and Ladakh,Jammu and Kashmir and Ladakh,Jammu and Kashmir and Ladakh,readings agree,True,True
+38,ti:behaviouralstudytounderstandtheintentionsofveterinariansandparavetsofpunjabtowardsantimicr,NONE,NONE,Haryana,UNVERIFIED,UNRESOLVED,unresolved,False,False
+39,doi:10.52635/eamr/14(s2)81-85,Madhya Pradesh,Madhya Pradesh,Madhya Pradesh,Madhya Pradesh,Madhya Pradesh,readings agree,True,True
+40,doi:10.18203/2320-6012.ijrms20262329,NONE,Delhi,Delhi,Delhi,Delhi,readings agree,False,True
+41,ti:astudyonefficacyofazithromycininuncomplicatedentericfeverineasternbihar,NONE,Bihar,Bihar,Bihar,Bihar,readings agree,False,True
+42,doi:10.33785/ijds.2024.v77i05.008,Delhi,Delhi; Jammu and Kashmir and Ladakh,Delhi,Jammu and Kashmir and Ladakh; Uttarakhand,Jammu and Kashmir and Ladakh; Uttarakhand,settled,False,False
+43,doi:10.4103/cmrp.cmrp_134_22,Delhi,Delhi,Delhi,Delhi,Delhi,readings agree,True,True
+44,ti:wholegenomesequenceanalysisofndm1cmy4andshv12coproducingsalmonellaentericaserovartyphimuri,NONE,Tamil Nadu; West Bengal,Tamil Nadu; West Bengal,Tamil Nadu; West Bengal,Tamil Nadu; West Bengal,readings agree,False,True
+45,doi:10.1093/jacamr/dlac071,NONE,NONE,NONE,NONE,NONE,readings agree,True,True
+46,doi:10.1021/acsestwater.5c01393,Assam; Uttar Pradesh,Assam; Uttar Pradesh,Assam; Uttar Pradesh,Assam; Uttar Pradesh,Assam; Uttar Pradesh,readings agree,True,True
+47,doi:10.1093/jaoacint/qsaf037,Delhi; Kerala,Kerala,Delhi; Kerala,Kerala,Kerala,settled,False,True
+48,doi:10.1007/s11356-023-29924-5,Karnataka; Kerala,Karnataka; Kerala,Karnataka; Kerala,Karnataka; Kerala,Karnataka; Kerala,readings agree,True,True
+49,doi:10.20506/rst.32.2.2213,NONE,NONE,Jammu and Kashmir and Ladakh,Jammu and Kashmir and Ladakh,Jammu and Kashmir and Ladakh,readings agree,False,False
+50,doi:10.1089/mdr.2012.0071,Chandigarh; Delhi,Chandigarh; Delhi; Punjab,Chandigarh; Delhi,Chandigarh; Delhi,Chandigarh; Delhi,readings agree,True,False
+51,doi:10.1007/s13213-015-1053-x,Kerala,Kerala,Kerala,Kerala,Kerala,readings agree,True,True
+52,doi:10.20546/ijcmas.2017.603.262,NONE,Bihar,Bihar,Bihar,Bihar,readings agree,False,True
+53,doi:10.13140/rg.2.2.10324.05768,NONE,NONE,Delhi; Uttarakhand,Delhi; Uttarakhand,Delhi; Uttarakhand,readings agree,False,False
+54,doi:10.1007/s13312-011-0018-9,Tamil Nadu,Tamil Nadu,Tamil Nadu,Maharashtra; Tamil Nadu,Tamil Nadu,settled,True,True
+55,doi:10.4103/0255-0857.148413,Sikkim,Sikkim,Sikkim,Sikkim,Sikkim,readings agree,True,True
+56,doi:10.1093/ofid/ofag581,Karnataka,Karnataka,Karnataka,Karnataka,Karnataka,readings agree,True,True
+57,doi:10.56093/ijvasr.v47i5.138008,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,Tamil Nadu,readings agree,True,True
+58,doi:10.64252/zfvesy12,NONE,NONE,NONE,Kerala; Tamil Nadu,Kerala; Tamil Nadu,settled,False,False
+59,doi:10.1016/j.envc.2026.101692,Andhra Pradesh,Andhra Pradesh,Andhra Pradesh,Andhra Pradesh,Andhra Pradesh,readings agree,True,True
+60,doi:10.21276/amit.2026.v13.i2.866,Punjab,Punjab,Punjab,Punjab,Punjab,readings agree,True,True

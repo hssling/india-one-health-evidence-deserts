@@ -1,6 +1,6 @@
 """Pre-specified analysis (docs/ANALYSIS_PLAN.md section 5, with deviations D1-D6).
 
-Inputs : data_local/locations/record_locations.csv, data/burden/*.csv
+Inputs : data/record_locations.csv, data/burden/*.csv
 Outputs: outputs/state_table.csv, outputs/classification.csv, outputs/concentration.csv, outputs/association.csv,
          outputs/flows_summary.csv, outputs/flow_matrix.csv, outputs/time.csv, outputs/sensitivity.csv,
          outputs/location_quotient.csv, outputs/summary.json
@@ -112,7 +112,7 @@ def measures(recs, units, Bd, col="l1_units", l2_max=None, **kw):
 def main():
     os.makedirs(OUT, exist_ok=True)
     Bd, units = burden()
-    R = pd.read_csv(os.path.join(REPO, "data_local", "locations", "record_locations.csv"), dtype=str, keep_default_na=False).fillna("")
+    R = pd.read_csv(os.path.join(REPO, "data", "record_locations.csv"), dtype=str, keep_default_na=False).fillna("")
     P = R[R["amr_linked"] == "yes"].reset_index(drop=True)                                 # primary analysis set
     bs = Bd["composite"].to_numpy()
     M1 = weight_matrix(P, "l1_units", units)
